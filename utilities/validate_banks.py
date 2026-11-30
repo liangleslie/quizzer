@@ -19,7 +19,7 @@ VALID_COMPS = {
 }
 
 GLUED_WORD_RE = re.compile(
-    r"\b[a-z]{2,}(?:most|least|best|NOT|ALL|first|primary|methodsto)\b"
+    r"\b(?!almost\b|utmost\b|foremost\b|topmost\b|innermost\b|outermost\b)[a-z]{2,}(?:most|least|best|NOT|ALL|first|primary|methodsto)\b"
     r"|\b(?:most|least|best|is|are|be|the)(?:effective|likely|NOT|ALL|most)\b"
 )
 
@@ -114,6 +114,8 @@ def validate_bank(path: Path, is_2026_mock: bool = False, is_2024_official: bool
                 errors.append(f"{path.name} {qid}: ordering select_count must be null")
             if not isinstance(ans, list) or len(ans) != len(opts) or set(ans) != set(opts):
                 errors.append(f"{path.name} {qid}: ordering correct_answer must be exact permutation of options")
+            elif opts == ans:
+                errors.append(f"{path.name} {qid}: ordering options are already in correct_answer sequence")
 
         dom = q.get("bok_domain")
         if dom not in VALID_DOMAINS:
@@ -145,6 +147,15 @@ def validate_bank(path: Path, is_2026_mock: bool = False, is_2024_official: bool
             errors.append(f"{path.name}: expected >=6 multi_select, got {type_counts['multi_select']}")
         if type_counts["ordering"] < 3:
             errors.append(f"{path.name}: expected >=3 ordering, got {type_counts['ordering']}")
+        single_qs = [q for q in questions if q.get("question_type") == "multiple_choice_single_answer"]
+        if single_qs:
+            pos_counts = Counter(q["options"].index(q["correct_answer"]) for q in single_qs)
+            max_share = max(pos_counts.values()) / len(single_qs)
+            if max_share > 0.35:
+                errors.append(f"{path.name}: single-choice key position skew too high ({dict(pos_counts)})")
+        for q in questions:
+            if q.get("question_type") == "multi_select" and "(Select " not in q.get("question", ""):
+                errors.append(f"{path.name} {q.get('id')}: multi_select stem missing '(Select ...)' guidance")
 
     if is_2024_official:
         if len(questions) != 100:

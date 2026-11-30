@@ -9,23 +9,23 @@
     },
     "S2": {
       "title": "Scenario II",
-      "body": "Easy to Hire is a US-based company that develops products and services to support its client companies in hiring top talents best suited to the clients' specific needs. The company is well known in the US market and would like to expand into the EU market . The first goal in the EU is to commercialize a recruitment software calledHire in One Second,a tool designed to support recruitment teams. This software uses artificial intelligence to support the recruiter in selecting the best applicant for each open position. The recruiter enters the job description for each position within the software, which analyzes it and proposes relevant criteria to assess the applicant's resume. Once the recruiter has validated the criteria, the software will process internal and external data for resumes that match the criteria and score each applicant. The applicants who score below a defined number will automatically receive a refusal, and the applicants who score above the defined number will move forward in the recruitment process. Within the system, the recruiter can also decide to review profiles manually for approval or denial.\n\nHirenow.Inc is a hiring agency established in several markets in Europe; its headquarters is in Germany and it has different establishments, including in France, Spain and Italy. Hirenow.Inc. is specialized in providing short-term hires for hospitals and private clinics that need extra support for less than six months. Through its website, Hirenow.Inc has collected more than 30,000 resumes from medical professionals in Europe. The competition for short -term placement in that sector is very high, and the key distinguishing factor between hiring agencies is the capability to propose the best profile in a very short time. To increase its efficiency, Hirenow.Inc would like to useHire in One Second,proposed by Easy to Hire, to provide profiles to its clients in the most efficient way and supersede its competitors within the market. Healthcare.Gmb, a large network of hospitals and private clinics in Germany, is one of their clients and has used Hirenow.Inc since 2010. The operations director of Hirenow.Inc requests a meeting with Emma, the AI ethics officer of Hirenow.Inc, to introduce her to this new project. During the meeting, the operations director explains to Emma that the system has been set up as follows: the profiles of the applicants who score from 9-15 will have to be reviewed manually by the recruiter, and the profiles scoring higher than 15 will automatically be contacted to record a short introduction video."
+      "body": "Easy to Hire is a US-based company that develops products and services to support its client companies in hiring top talents best suited to the clients' specific needs. The company is well known in the US market and would like to expand into the EU market. The first goal in the EU is to commercialize a recruitment software called Hire in One Second, a tool designed to support recruitment teams. This software uses artificial intelligence to support the recruiter in selecting the best applicant for each open position. The recruiter enters the job description for each position within the software, which analyzes it and proposes relevant criteria to assess the applicant's resume. Once the recruiter has validated the criteria, the software will process internal and external data for resumes that match the criteria and score each applicant. The applicants who score below a defined number will automatically receive a refusal, and the applicants who score above the defined number will move forward in the recruitment process. Within the system, the recruiter can also decide to review profiles manually for approval or denial.\n\nHirenow.Inc is a hiring agency established in several markets in Europe; its headquarters is in Germany and it has different establishments, including in France, Spain and Italy. Hirenow.Inc. is specialized in providing short-term hires for hospitals and private clinics that need extra support for less than six months. Through its website, Hirenow.Inc has collected more than 30,000 resumes from medical professionals in Europe. The competition for short-term placement in that sector is very high, and the key distinguishing factor between hiring agencies is the capability to propose the best profile in a very short time. To increase its efficiency, Hirenow.Inc would like to use Hire in One Second, proposed by Easy to Hire, to provide profiles to its clients in the most efficient way and supersede its competitors within the market. Healthcare.Gmb, a large network of hospitals and private clinics in Germany, is one of their clients and has used Hirenow.Inc since 2010. The operations director of Hirenow.Inc requests a meeting with Emma, the AI ethics officer of Hirenow.Inc, to introduce her to this new project. During the meeting, the operations director explains to Emma that the system has been set up as follows: the profiles of the applicants who score from 9-15 will have to be reviewed manually by the recruiter, and the profiles scoring higher than 15 will automatically be contacted to record a short introduction video."
     },
     "S3": {
       "title": "Scenario III",
-      "body": "Z Corporation has launched a mobile finance application allowing its large base of users in al most every country to see their spending habits, easily transfer money to friends and, primarily for its low-income users, borrow small amounts of money before their next paycheck. The internal app is powered by AI, developed by its small team of software engineers and product designers based in the US The team uses data trained on carefully chosen data fields from the transactions of its New York-based users — where the app was initially launched — across all the users' respective banking applications. Z Corporation has also been considering using a ready-made and pretrained algorithm hosted in the data centers of an AI vendor, O Ltd. O Ltd. is based in a country suspected of disregarding human rights and of hacking other countries' various databases to interfere with their infrastructure and governmental systems.\n\nThe app can generate suggestions for users, including to whom they want to transfer money and how much. When requested by a user, Z Corporation will provide a microloan to the user to pay the recipient instead of transferring money from the user's bank account. These microloans are funded by a fixed number of banks preselected by Z Corporation. Z Corporation wants to remove a user's ability to choose whether to obtain a loan or use funds from their bank account. This will instead be an automated decision made by Z Corporation based on its AI algorithm without a pop-up detailing the financial data used to make the decision. Users have access to a privacy policy outlining the data collected and purposes of processing. Product and managers engineers at Z Corporation will have access to all data to help them improve the application and develop new profit-making features. Foreseeing that new AI rules and guidance will be created in the various countries where it operates, the CEO decides it's time to prepare Z Corporation."
+      "body": "Z Corporation has launched a mobile finance application allowing its large base of users in almost every country to see their spending habits, easily transfer money to friends and, primarily for its low-income users, borrow small amounts of money before their next paycheck. The internal app is powered by AI, developed by its small team of software engineers and product designers based in the US. The team uses data trained on carefully chosen data fields from the transactions of its New York-based users — where the app was initially launched — across all the users' respective banking applications. Z Corporation has also been considering using a ready-made and pretrained algorithm hosted in the data centers of an AI vendor, O Ltd. O Ltd. is based in a country suspected of disregarding human rights and of hacking other countries' various databases to interfere with their infrastructure and governmental systems.\n\nThe app can generate suggestions for users, including to whom they want to transfer money and how much. When requested by a user, Z Corporation will provide a microloan to the user to pay the recipient instead of transferring money from the user's bank account. These microloans are funded by a fixed number of banks preselected by Z Corporation. Z Corporation wants to remove a user's ability to choose whether to obtain a loan or use funds from their bank account. This will instead be an automated decision made by Z Corporation based on its AI algorithm without a pop-up detailing the financial data used to make the decision. Users have access to a privacy policy outlining the data collected and purposes of processing. Product and managers engineers at Z Corporation will have access to all data to help them improve the application and develop new profit-making features. Foreseeing that new AI rules and guidance will be created in the various countries where it operates, the CEO decides it's time to prepare Z Corporation."
     },
     "S4": {
       "title": "Scenario IV",
-      "body": "NMATO, a multinational health care company with a presence in the US, India and Nigeria, has a strong track record of adhering to regulatory requirements and ensuring patient safety. With the increasing integration of AI in health care for diagnostics, personalized treatment and operational efficiency , the organization recognizes the need to enhance its governance processes. NMATO has an enterprise risk management function overseeing privacy and security risk management locally for inhouse and third-party applications across its markets. High-risk scenarios are escalated to headquarters for centralized risk analysis. Despite robust processes, the increasing adoption of AI poses challenges in taking stock of AI and managing AI risks effectively. Senior management is concerned with the potential AI risk but is keenly aware of the benefits of leveraging AI and is under pressure to keep pace with competitors . In response, they appointed Tochi, who has worked for the company for five years in privacy risk management and has a keen interest in AI governance, to lead the AI governance office. Tochi's task is to propose a governance strategy aligning with industry best practices while reflecting NMATO's commitment to transparency, accountability and patient safety. Tochi's proposal should also address the difficulties in tracking all AI applications within the organization, ensuring that the governance strategy provides a framework for identifying, assessing and managing AI risks across NMATO's operations in the US, India and Nigeria. Additionally, the strategy should outline clear guidelines for integrating AI capabilities into existing applications, emphasizing the importance of ethical considerations, patient privacy and regulatory compliance."
+      "body": "NMATO, a multinational health care company with a presence in the US, India and Nigeria, has a strong track record of adhering to regulatory requirements and ensuring patient safety. With the increasing integration of AI in health care for diagnostics, personalized treatment and operational efficiency, the organization recognizes the need to enhance its governance processes. NMATO has an enterprise risk management function overseeing privacy and security risk management locally for inhouse and third-party applications across its markets. High-risk scenarios are escalated to headquarters for centralized risk analysis. Despite robust processes, the increasing adoption of AI poses challenges in taking stock of AI and managing AI risks effectively. Senior management is concerned with the potential AI risk but is keenly aware of the benefits of leveraging AI and is under pressure to keep pace with competitors. In response, they appointed Tochi, who has worked for the company for five years in privacy risk management and has a keen interest in AI governance, to lead the AI governance office. Tochi's task is to propose a governance strategy aligning with industry best practices while reflecting NMATO's commitment to transparency, accountability and patient safety. Tochi's proposal should also address the difficulties in tracking all AI applications within the organization, ensuring that the governance strategy provides a framework for identifying, assessing and managing AI risks across NMATO's operations in the US, India and Nigeria. Additionally, the strategy should outline clear guidelines for integrating AI capabilities into existing applications, emphasizing the importance of ethical considerations, patient privacy and regulatory compliance."
     },
     "S5": {
       "title": "Scenario V",
-      "body": "FinSecure Bank, a reputable institution with a long history of serving the community, recognizes the need to adapt to technological advancements. Traditional mortgage assessment methods, while reliable, can be timeconsuming and prone to human error. By leveraging AI, the bank aims to streamline these processes, making them more efficient and objective.\n\nFinSecure would like to develop an AI-based system that evaluates comprehensive data on potential borrowers, including credit scores, employment history, income stability, debt-to-income ratio and other relevant financial behaviors, ensuring a holistic view of each applicant's financial health. The AI system will aggregate data from multiple sources, including:\n\nCredit Bureaus: To obtain credit scores and credit history. Public Records: Checking for any legal issues or bankruptcy filings. Bank Statements: Analysis of cash flow, savings, and spending habits. Employment Records: Verification of employment status and job stability. The AI will analyze this data using machine learning algorithms to identify patterns and predict the likelihood of loan repayment. This predictive model will be continually refined to improve accuracy and reliability."
+      "body": "FinSecure Bank, a reputable institution with a long history of serving the community, recognizes the need to adapt to technological advancements. Traditional mortgage assessment methods, while reliable, can be time-consuming and prone to human error. By leveraging AI, the bank aims to streamline these processes, making them more efficient and objective.\n\nFinSecure would like to develop an AI-based system that evaluates comprehensive data on potential borrowers, including credit scores, employment history, income stability, debt-to-income ratio and other relevant financial behaviors, ensuring a holistic view of each applicant's financial health. The AI system will aggregate data from multiple sources, including:\n\nCredit Bureaus: To obtain credit scores and credit history. Public Records: Checking for any legal issues or bankruptcy filings. Bank Statements: Analysis of cash flow, savings, and spending habits. Employment Records: Verification of employment status and job stability. The AI will analyze this data using machine learning algorithms to identify patterns and predict the likelihood of loan repayment. This predictive model will be continually refined to improve accuracy and reliability."
     },
     "S6": {
       "title": "Scenario VI",
-      "body": "Sam Simon is charged with implementing an AI governance program at his company, Spenger Incorporated, operating solely in the US Spenger Inc. has implemented some AI systems already but has not considered the risks involved and wants to ensure it has solid procedures and policies in place . Sam researches how to build an AI governance program, including by talking with some of the company's other risk management professionals and legal department to determine the best way to begin."
+      "body": "Sam Simon is charged with implementing an AI governance program at his company, Spenger Incorporated, operating solely in the US. Spenger Inc. has implemented some AI systems already but has not considered the risks involved and wants to ensure it has solid procedures and policies in place. Sam researches how to build an AI governance program, including by talking with some of the company's other risk management professionals and legal department to determine the best way to begin."
     },
     "S7": {
       "title": "Scenario VII",
@@ -33,11 +33,11 @@
     },
     "S8": {
       "title": "Scenario VIII",
-      "body": "Amy is a data scientist who works for a health care company in France. She is asked to develop a plan to build a machine learning model that predicts patient satisfaction with doctors based on an analysis of the doctors' notes. The doctors are from various countries , and the notes are in free-form text, compiled in a database in Germany."
+      "body": "Amy is a data scientist who works for a health care company in France. She is asked to develop a plan to build a machine learning model that predicts patient satisfaction with doctors based on an analysis of the doctors' notes. The doctors are from various countries, and the notes are in free-form text, compiled in a database in Germany."
     },
     "S9": {
       "title": "Scenario IX",
-      "body": "ABC Corp. has purchased a software tool from Phlunk, Inc. that will analyze application logs for threats in their network. ABC has over 1 million log patterns that it has manually labeled as either “threat” and “non-threat.” ABC has trained a model extensively in their development environment with very strong F1 scores. After deploying their model into their production environment to classify incoming log patterns as threats or nonthreats, they have found it generates too many false positives, drowning their security team in wasted effort. It has also been found that the model is generating false negatives , ie, not finding threats."
+      "body": "ABC Corp. has purchased a software tool from Phlunk, Inc. that will analyze application logs for threats in their network. ABC has over 1 million log patterns that it has manually labeled as either “threat” or “non-threat.” ABC has trained a model extensively in their development environment with very strong F1 scores. After deploying their model into their production environment to classify incoming log patterns as threats or nonthreats, they have found it generates too many false positives, drowning their security team in wasted effort. It has also been found that the model is generating false negatives, i.e., not finding threats."
     }
   },
   "questions": [
@@ -73,7 +73,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "You are tasked with designing an AI system to predict customer attrition for a telecommunications company. During the design phase, you are focusing on developing the data strategy. Which of the following statements best describes the critical importance of data gathering in this phase?",
+      "question": "You are tasked with designing an AI system to predict customer attrition for a telecommunications company. During the design phase, you are focusing on developing the data strategy. Which of the following statements BEST describes the critical importance of data gathering in this phase?",
       "options": [
         "It primarily aims to reduce data storage costs, prioritizing low-cost repositories over data quality or relevance.",
         "It ensures the AI system has access to high-quality and relevant data, which is the fuel for training effective models.",
@@ -94,7 +94,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "A US manufacturing company is implementing an algorithm-based system to assist with screening job applicants and making hiring decisions. Which of the following is least likely to provide guidance on minimizing potential discrimination and bias with this system?",
+      "question": "A US manufacturing company is implementing an algorithm-based system to assist with screening job applicants and making hiring decisions. Which of the following is LEAST likely to provide guidance on minimizing potential discrimination and bias with this system?",
       "options": [
         "Fair Credit Reporting Act (FCRA).",
         "American with Disabilities Act (ADA).",
@@ -102,7 +102,7 @@
         "Equal Employment Opportunity Commission (EEOC) enforcement actions."
       ],
       "correct_answer": "National Artificial Intelligence Initiative Act (NAIIA).",
-      "explanation": "The correct answer is C. The National Artificial Intelligence Initiative Act of 2020 establishes a national initiative to advance AI research and development. It does not provideguidanceon minimizing potential discrimination and bias, although these are considerations for the various committees formed thereunder to address. The ADA has direct application to the use of software algorithms to make employment decisions. The FCRA imposes certain obligations on an organization using credit reporting information for employment purposes and adverse employment actions based on credit reporting information. While EEOC enforcement actions are not binding legal standards beyond the target company, enforcement actions for alleged discrimination and bias related to AI and automated decision-making systems provides direct evidence of the EEOC's view on how such systems may result in discrimination and bias. Body of Knowledge Domain II, Competency B"
+      "explanation": "The correct answer is C. The National Artificial Intelligence Initiative Act of 2020 establishes a national initiative to advance AI research and development. It does not provide guidance on minimizing potential discrimination and bias, although these are considerations for the various committees formed thereunder to address. The ADA has direct application to the use of software algorithms to make employment decisions. The FCRA imposes certain obligations on an organization using credit reporting information for employment purposes and adverse employment actions based on credit reporting information. While EEOC enforcement actions are not binding legal standards beyond the target company, enforcement actions for alleged discrimination and bias related to AI and automated decision-making systems provides direct evidence of the EEOC's view on how such systems may result in discrimination and bias. Body of Knowledge Domain II, Competency B"
     },
     {
       "id": "IAPP24-Q4",
@@ -199,7 +199,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": "S1",
       "select_count": 1,
-      "question": "Which of the following strategies would be most effective for AlphaTech to ensure privacy compliance when integrating AI into its operations?",
+      "question": "Which of the following strategies would be MOST effective for AlphaTech to ensure privacy compliance when integrating AI into its operations?",
       "options": [
         "Delegate all the AI decisions to an automated algorithm.",
         "Implement a privacy training program for all employees.",
@@ -262,7 +262,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "Consider you are a privacy consultant with a tech company developing an AI-driven health-monitoring application. The application collects user data to provide personalized health insights. The company is dedicated to ensuring user privacy and seeks your advice. In the context of developing a privacy-enhanced AI health-monitoring application, which of the following measures would be most effective in aligning with privacy standards?",
+      "question": "Consider you are a privacy consultant with a tech company developing an AI-driven health-monitoring application. The application collects user data to provide personalized health insights. The company is dedicated to ensuring user privacy and seeks your advice. In the context of developing a privacy-enhanced AI health-monitoring application, which of the following measures would be MOST effective in aligning with privacy standards?",
       "options": [
         "Implementing user consent mechanisms and anonymizing collected data to protect user identities.",
         "Utilizing social media integration to enrich user profiles with additional lifestyle information and offers.",
@@ -291,7 +291,7 @@
         "Understanding the AI use case and the data type."
       ],
       "correct_answer": "Understanding the AI use case and the data type.",
-      "explanation": "The correct answer is D. The AI use case and the data type involved in system errors will guide the method of mitigation needed. This allows for an appropriate response and helps to guide any updates or changes needed to avoid similar issues in the future . Body of Knowledge Domain III, Competency A"
+      "explanation": "The correct answer is D. The AI use case and the data type involved in system errors will guide the method of mitigation needed. This allows for an appropriate response and helps to guide any updates or changes needed to avoid similar issues in the future. Body of Knowledge Domain III, Competency A"
     },
     {
       "id": "IAPP24-Q13",
@@ -325,7 +325,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "In the design phase of AI development, privacy-enhancing technologies play a critical role in addressing data privacy concerns. Among these technologies, differential privacy and federated learning are significant. Given this context, which of the followingbestillustrates the application of differential privacy in the AI design phase?",
+      "question": "In the design phase of AI development, privacy-enhancing technologies play a critical role in addressing data privacy concerns. Among these technologies, differential privacy and federated learning are significant. Given this context, which of the following BEST illustrates the application of differential privacy in the AI design phase?",
       "options": [
         "An AI model is trained in a centralized dataset in which individual data points are anonymized before being added to the dataset.",
         "An AI system enables multiple models to learn from separate datasets, then combines them to improve the overall model without sharing individual data points.",
@@ -367,7 +367,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "The Voter Registration Department of a state agency has implemented an AI tool to scan and crossreference driver's license information and voter registration application information to detect fraud and identity theft. In assessing the effectiveness of the AI tool, which of the following is NOT a key assessment activity?",
+      "question": "The Voter Registration Department of a state agency has implemented an AI tool to scan and cross-reference driver's license information and voter registration application information to detect fraud and identity theft. In assessing the effectiveness of the AI tool, which of the following is NOT a key assessment activity?",
       "options": [
         "Auditing for bias and discrimination across multiple demographic groups.",
         "Confirming that all counties have analyzed the same number of voter registration applications.",
@@ -375,7 +375,7 @@
         "Collecting feedback from users to identify errors or aspects of the AI tool that need to be improved."
       ],
       "correct_answer": "Confirming that all counties have analyzed the same number of voter registration applications.",
-      "explanation": "The correct answer is B. In assessing an AI tool after deployment, it is important to determine error rates by testing and by collecting feedback from users and stakeholders. With an AI tool that could potentially discriminate and exclude persons from voting, bias testing is also important. Answer C is not a key assessment task because different counties may have different populations. Also, the number of applications analyzed by each county does not directly relate to the tool's performance or effectiveness. Body of Knowledge Domain IV, Competency B"
+      "explanation": "The correct answer is B. In assessing an AI tool after deployment, it is important to determine error rates by testing and by collecting feedback from users and stakeholders. With an AI tool that could potentially discriminate and exclude persons from voting, bias testing is also important. Answer B is not a key assessment task because different counties may have different populations. Also, the number of applications analyzed by each county does not directly relate to the tool's performance or effectiveness. Body of Knowledge Domain IV, Competency B"
     },
     {
       "id": "IAPP24-Q17",
@@ -417,7 +417,7 @@
         "Easy to Hire and its distribution network."
       ],
       "correct_answer": "Easy to Hire and its distribution network.",
-      "explanation": "The correct answer is D. The EU AI Act defines providers and users of AI systems. The provider is the entity which develops the AI system and makes it available through the market (supplying of an AI system for distribution or use in the EU ). The deployer is the organization or individual that utilizes the AI system for specific purposes. Among other names, deployers may be referred to as importers, distributors and operators. Body of Knowledge Domain II, Competency C"
+      "explanation": "The correct answer is D. The EU AI Act defines providers and users of AI systems. The provider is the entity which develops the AI system and makes it available through the market (supplying of an AI system for distribution or use in the EU). The deployer is the organization or individual that utilizes the AI system for specific purposes. Among other names, deployers may be referred to as importers, distributors and operators. Body of Knowledge Domain II, Competency C Note (2026): Under the adopted EU AI Act (Regulation (EU) 2024/1689), \"importers\" and \"distributors\" are distinct supply-chain roles (Arts. 23–24) rather than alternate names for \"deployers,\" and \"operators\" is the umbrella term (Art. 3(8)) covering providers, deployers, importers, and distributors; a distributor becomes a provider under Art. 25 only if it places its own name/trademark on the high-risk AI system, modifies its intended purpose, or makes a substantial modification."
     },
     {
       "id": "IAPP24-Q19",
@@ -438,7 +438,7 @@
         "The Singapore AI Governance Framework."
       ],
       "correct_answer": "The European AI Act.",
-      "explanation": "The correct answer is A. The only binding instrument within the choices listed is the European AI Act. The OECD Guidelines on AI from 2019, the Blueprint for an AI Bill of Rights adopted by the White House in 2021 and the Singapore AI Governance Framework of 2019 are guidelines and part of the plethora of frameworks published in the last few years to aid organizations in building AI ethically. Body of Knowledge Domain II, Competency C"
+      "explanation": "The correct answer is A. The only binding instrument within the choices listed is the European AI Act. The OECD Guidelines on AI from 2019, the Blueprint for an AI Bill of Rights adopted by the White House in 2021 and the Singapore AI Governance Framework of 2019 are guidelines and part of the plethora of frameworks published in the last few years to aid organizations in building AI ethically. Body of Knowledge Domain II, Competency C Note (2026): Under the adopted EU AI Act (Regulation (EU) 2024/1689), AI \"users\" are formally termed \"deployers.\""
     },
     {
       "id": "IAPP24-Q20",
@@ -451,7 +451,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "When assessing the success of an AI system meeting its objectives, which of the following approaches best aligns with the requirement to ensure a comprehensive evaluation while avoiding automation bias?",
+      "question": "When assessing the success of an AI system meeting its objectives, which of the following approaches BEST aligns with the requirement to ensure a comprehensive evaluation while avoiding automation bias?",
       "options": [
         "Evaluate and align predefined benchmarks that will provide evidence of having achieved your system goals.",
         "Rely on the AI system's output to determine if the goals were achieved, as this will provide a reliable and objective measure.",
@@ -508,7 +508,7 @@
         "Identify gaps and risks to the use cases system",
         "Identify necessary data for the AI system"
       ],
-      "explanation": "The correct answer is BDAE C. While there are other steps involved in planning to introduce an AI system to an organization, and some steps may occur more than once, the general order of those listed is: Determine the business problem Determine specific use case(s) Identify laws that apply Identify use case gaps and risks Identify the data that will be needed By having a defined process, beginning with whether the AI tool solves a specific business issue, you help to guide responsible and appropriate AI use within your organization. Body of Knowledge Domain III, Competency A"
+      "explanation": "The correct answer is BDAEC. While there are other steps involved in planning to introduce an AI system to an organization, and some steps may occur more than once, the general order of those listed is: Determine the business problem Determine specific use case(s) Identify laws that apply Identify use case gaps and risks Identify the data that will be needed By having a defined process, beginning with whether the AI tool solves a specific business issue, you help to guide responsible and appropriate AI use within your organization. Body of Knowledge Domain III, Competency A"
     },
     {
       "id": "IAPP24-Q23",
@@ -563,7 +563,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "A regulator has ruled that the AI model used by some features of your product should not be used in its jurisdiction. What is themostrobust way of reacting to this situation?",
+      "question": "A regulator has ruled that the AI model used by some features of your product should NOT be used in its jurisdiction. What is the MOST robust way of reacting to this situation?",
       "options": [
         "Shut down the service in the jurisdiction to pressure the regulator to change its position.",
         "Create a second, separate version of the application and deploy it to users in the jurisdiction.",
@@ -626,7 +626,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": "S3",
       "select_count": 1,
-      "question": "Which of the following Asilomar AI principles aremostrelevant to Z Corporation when it's considering whether to remove users' ability to obtain a loan or use funds from their account?",
+      "question": "Which of the following Asilomar AI principles are MOST relevant to Z Corporation when it's considering whether to remove users' ability to obtain a loan or use funds from their account?",
       "options": [
         "Importance, risks, research goal.",
         "Safety, judicial transparency, shared benefit.",
@@ -634,7 +634,7 @@
         "Failure transparency, human control, personal privacy."
       ],
       "correct_answer": "Failure transparency, human control, personal privacy.",
-      "explanation": "The correct answer is D. If the feature determines to offer a loan when it is not beneficial to the user, this is likely to subvert the principle that the human user should decide whether to delegate a decision to an AI algorithm (human control ). The user must have the right to access and control the personal data used in that decision (personal privacy). If the user wanted to challenge the automated decision, the user would not be able to ascertain why (failure transparency) the decision was made. The other answers are less suitable because the principles are less relevant. For example, the question does not ask about research (research goal or research culture) or use of AI by judges (judicial transparency). Body of Knowledge Domain III, Competency A"
+      "explanation": "The correct answer is D. If the feature determines to offer a loan when it is not beneficial to the user, this is likely to subvert the principle that the human user should decide whether to delegate a decision to an AI algorithm (human control). The user must have the right to access and control the personal data used in that decision (personal privacy). If the user wanted to challenge the automated decision, the user would not be able to ascertain why (failure transparency) the decision was made. The other answers are less suitable because the principles are less relevant. For example, the question does not ask about research (research goal or research culture) or use of AI by judges (judicial transparency). Body of Knowledge Domain III, Competency A"
     },
     {
       "id": "IAPP24-Q29",
@@ -655,7 +655,7 @@
         "Sustainable development and well-being."
       ],
       "correct_answer": "Sustainable development and well-being.",
-      "explanation": "The correct answer is D. While all the principles should be considered, there is little in the question which focuses on growth, prosperity and global development objectives (sustainable development and well-being). The use of O Ltd. could present concerns about the rule of law, human rights, democratic values (humancentered value and fairness), and privacy and digital security (robustness, security and safety). Using a pretrained algorithm would present concerns around the factors and logic used to make the decisions (transparency and explainability). Body of Knowledge Domain II, Competency D"
+      "explanation": "The correct answer is D. While all the principles should be considered, there is little in the question which focuses on growth, prosperity and global development objectives (sustainable development and well-being). The use of O Ltd. could present concerns about the rule of law, human rights, democratic values (human-centered values and fairness), and privacy and digital security (robustness, security and safety). Using a pretrained algorithm would present concerns around the factors and logic used to make the decisions (transparency and explainability). Body of Knowledge Domain II, Competency D"
     },
     {
       "id": "IAPP24-Q30",
@@ -668,7 +668,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "Which of the following is themosteffective way for an AI developer to mitigate the risk of copyright infringement in developing and training an AI system?",
+      "question": "Which of the following is the MOST effective way for an AI developer to mitigate the risk of copyright infringement in developing and training an AI system?",
       "options": [
         "Confirm that any picture of a person the system generates does not resemble a living person.",
         "Confirm that the output is factually accurate and fully responds to each of the training prompts.",
@@ -676,7 +676,7 @@
         "Confirm that consent to use personal information to train the model has been obtained from the relevant individuals."
       ],
       "correct_answer": "Confirm that all the data in the foundational model and used for training constitutes a fair use of any existing work.",
-      "explanation": "The correct answer is C. Copyright law recognizes that a \"fair use\" of existing copyright material is permissible and does not constitute copyright infringement. By ensuring that all material used for training constitutes a \"fair use\" of existing work, the developer can most effectively mitigate its potential for copyright infringement. While the other options may be relevant considerations in developing and training an AI model, they do not implicit or bear upon whether the developer may be liable for copyright infringement. Body of Knowledge Domain II, Competency B"
+      "explanation": "The correct answer is C. Copyright law recognizes that a \"fair use\" of existing copyright material is permissible and does not constitute copyright infringement. By ensuring that all material used for training constitutes a \"fair use\" of existing work, the developer can most effectively mitigate its potential for copyright infringement. While the other options may be relevant considerations in developing and training an AI model, they do not implicit or bear upon whether the developer may be liable for copyright infringement. Body of Knowledge Domain II, Competency B Note (2026): Fair use is a U.S.-specific doctrine; under the EU AI Act (Art. 53) and EU Copyright Directive (DSM Directive Art. 4), developers must also respect text-and-data-mining (TDM) opt-outs and licensing requirements."
     },
     {
       "id": "IAPP24-Q31",
@@ -731,7 +731,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "When considering the implementation of AI systems, how should companies educate users to best address their concerns?",
+      "question": "When considering the implementation of AI systems, how should companies educate users to BEST address their concerns?",
       "options": [
         "Abort the AI system to avoid addressing user concerns.",
         "Assume that users will self-educate through online resources.",
@@ -773,7 +773,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "Alex is working for a public transit agency that is building out its AI program. He is collaborating with a local university to work on an AI project that involves what the NIST AI Risk Management Framework defines as social responsibility. Which proposal belowbestaligns with the concepts of social responsibility?",
+      "question": "Alex is working for a public transit agency that is building out its AI program. He is collaborating with a local university to work on an AI project that involves what the NIST AI Risk Management Framework defines as social responsibility. Which proposal below BEST aligns with the concepts of social responsibility?",
       "options": [
         "Using AI-assisted software to analyze anonymized ridership data to fulfill government reporting requirements.",
         "Attaching sensors on buses to determine and assess heavy traffic periods on specific routes to provide accurate travel time to passengers.",
@@ -781,7 +781,7 @@
         "Developing an AI-based mobile application that provides pseudonymized assistance to disabled customers booking point-to-point ride services."
       ],
       "correct_answer": "Developing an AI-based mobile application that provides pseudonymized assistance to disabled customers booking point-to-point ride services.",
-      "explanation": "The correct answer is D. NIST refers to the organization's social responsibility as considering the “impacts of its decisions and activities on society and the environment through transparent and ethical behavior.” While each of these are important or useful in one way or another , providing ride assistance to disabled customers meets the goal of ethical social behavior. By pseudonymizing the information and the service itself, the company is providing a socially responsible service that protects the individual. Body of Knowledge Domain II, Competency D"
+      "explanation": "The correct answer is D. NIST refers to the organization's social responsibility as considering the “impacts of its decisions and activities on society and the environment through transparent and ethical behavior.” While each of these are important or useful in one way or another, providing ride assistance to disabled customers meets the goal of ethical social behavior. By pseudonymizing the information and the service itself, the company is providing a socially responsible service that protects the individual. Body of Knowledge Domain II, Competency D"
     },
     {
       "id": "IAPP24-Q36",
@@ -815,7 +815,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": "S4",
       "select_count": 1,
-      "question": "What is a primary consideration for Tochi when tailoring AI governance to the organization?",
+      "question": "What is a PRIMARY consideration for Tochi when tailoring AI governance to the organization?",
       "options": [
         "The availability and expertise of the organization's IT team.",
         "The organization's budget constraints and financial resources.",
@@ -878,7 +878,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "ABC Corp is negotiating a contract with a vendor for a generative AI system to be used by ABC Corp's marketing team. Which of the following would be ofleastconcern to ABC Corp when negotiating the agreement?",
+      "question": "ABC Corp is negotiating a contract with a vendor for a generative AI system to be used by ABC Corp's marketing team. Which of the following would be of LEAST concern to ABC Corp when negotiating the agreement?",
       "options": [
         "ABC Corp not having copyright in the output generated by the vendor's AI system.",
         "ABC Corp not having a patent in order to use the algorithms of the vendor's AI system.",
@@ -899,15 +899,15 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "Brad is the Chief Technology Officer for Chip Zone, a chip manufacturer for the video game industry. The business has grown dramatically over the past two years and Brad needs an additional engineer to keep up with demand for new gaming chips. Brad prompts ChatGPT to draft a job description for his talent recruiters to use in advertising the engineering position. Which of the following results should BradNOT include in the job description?",
+      "question": "Brad is the Chief Technology Officer for Chip Zone, a chip manufacturer for the video game industry. The business has grown dramatically over the past two years and Brad needs an additional engineer to keep up with demand for new gaming chips. Brad prompts ChatGPT to draft a job description for his talent recruiters to use in advertising the engineering position. Which of the following results should Brad NOT include in the job description?",
       "options": [
-        "The successful applicant will be a collaborative team player, detail-oriented, with creative problemsolving skills. They must provide two verifiable references from an employer or a recognized educator in the field.",
+        "The successful applicant will be a collaborative team player, detail-oriented, with creative problem-solving skills. They must provide two verifiable references from an employer or a recognized educator in the field.",
         "The successful applicant must demonstrate appropriate skills in chip design and engineering with a minimum of two years' experience and must be able to work 40 hours per week onsite at the ChipZone headquarters.",
         "The successful applicant will demonstrate skills in chip design and engineering, including at least two years' experience in integrated circuitry design and experience with CAD simulation tools, and must be able to work collaboratively.",
         "The successful applicant must have two years' experience in chip design. He should be a highly energetic “rock star” in the field, and a have graduated from a top 10 computer engineering university program within the United States."
       ],
       "correct_answer": "The successful applicant must have two years' experience in chip design. He should be a highly energetic “rock star” in the field, and a have graduated from a top 10 computer engineering university program within the United States.",
-      "explanation": "The correct answer is D. The response in D violates the policy against bias and discrimination because it is male gender-specific and uses slang in such a way that could be viewed as discriminatory against women, non- binary individuals and older applicants. It also discriminates against applicants who may be equally qualified but received education at a lower-ranked school or a school outside of the United States, which may indicate ethnic discrimination. Body of Knowledge Domain I, Competency C"
+      "explanation": "The correct answer is D. The response in D violates the policy against bias and discrimination because it is male gender-specific and uses slang in such a way that could be viewed as discriminatory against women, non-binary individuals and older applicants. It also discriminates against applicants who may be equally qualified but received education at a lower-ranked school or a school outside of the United States, which may indicate ethnic discrimination. Body of Knowledge Domain I, Competency C"
     },
     {
       "id": "IAPP24-Q42",
@@ -941,7 +941,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "EuDizzy sells polyester toys in its shop aimed at children. The toys can respond to questions from the children via a wifi connection to an AI system on EuDizzy's servers. To maximize profits the toys are sold in the shop at prices based on an stuff algorithm which considers what the child looks like and what similar customers were willing to pay for it previously. Which pair of laws will EuDizzy need to considermostwhen designing and selling the toys?",
+      "question": "EuDizzy sells polyester toys in its shop aimed at children. The toys can respond to questions from the children via a wifi connection to an AI system on EuDizzy's servers. To maximize profits the toys are sold in the shop at prices based on an algorithm which considers what the child looks like and what similar customers were willing to pay for it previously. Which pair of laws will EuDizzy need to consider MOST when designing and selling the toys?",
       "options": [
         "Child labor laws; copyright laws.",
         "Manufacturing laws; medical device laws.",
@@ -1012,7 +1012,7 @@
         "What the audit and review process will be."
       ],
       "correct_answer": "What laws and regulations will apply.",
-      "explanation": "The correct answer is B. Prior to incorporating AI into existing functions, the organization should determine which laws and regulations apply and assess the AI technology's compliance with those laws and regulations. Depending on the AI function and use case, the organization should consider the applicability of privacy, security, safety, employment discrimination and intellectual property laws and regulations. The user interface appearance might be considered during the planning process but is not a requirement. The impact to employees and audit and review processes occurs later in the AI lifecycle . Body of Knowledge Domain IV, Competency B"
+      "explanation": "The correct answer is B. Prior to incorporating AI into existing functions, the organization should determine which laws and regulations apply and assess the AI technology's compliance with those laws and regulations. Depending on the AI function and use case, the organization should consider the applicability of privacy, security, safety, employment discrimination and intellectual property laws and regulations. The user interface appearance might be considered during the planning process but is not a requirement. The impact to employees and audit and review processes occurs later in the AI lifecycle. Body of Knowledge Domain IV, Competency B"
     },
     {
       "id": "IAPP24-Q47",
@@ -1025,7 +1025,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "Which aspect of AI development is most likelyto be affected by existing data privacy laws such as the GDPR or CCPA?",
+      "question": "Which aspect of AI development is MOST likely to be affected by existing data privacy laws such as the GDPR or CCPA?",
       "options": [
         "The efficiency of the AI algorithms.",
         "The physical location of AI infrastructure.",
@@ -1046,7 +1046,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": "S5",
       "select_count": 1,
-      "question": "FinSecure knows that it needs toconduct periodic activities to assess the AI model's performance, reliability and safety. Which of the following activities would assist with these efforts and involvesimulating potential attacks and adversarial scenarios to identify vulnerabilities and weaknesses that could be exploited in realworld environments?",
+      "question": "FinSecure knows that it needs to conduct periodic activities to assess the AI model's performance, reliability and safety. Which of the following activities would assist with these efforts and involve simulating potential attacks and adversarial scenarios to identify vulnerabilities and weaknesses that could be exploited in real-world environments?",
       "options": [
         "Risk Audits.",
         "Red Teaming.",
@@ -1088,7 +1088,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": "S5",
       "select_count": 1,
-      "question": "FinSecure had enormous success with its AI system for several years but has now detected performance inconsistent with the intended use. After investigation, which of the following reasons would indicate that FinSecure could continue to use the system and not deactivate/decommission it?",
+      "question": "FinSecure had enormous success with its AI system for several years but has now detected performance inconsistent with the intended use. After investigation, which of the following reasons would indicate that FinSecure could continue to use the system and NOT deactivate/decommission it?",
       "options": [
         "Detected or identified risks do not align with new tolerance thresholds.",
         "Feasible mitigation was identified and implemented in a timely fashion.",
@@ -1130,7 +1130,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "A newly developed AI system in your organization is al most ready to deploy. The engineers who collaborated on the project are the most appropriate personnel to ensure which of the following is in place before the system is deployed?",
+      "question": "A newly developed AI system in your organization is almost ready to deploy. The engineers who collaborated on the project are the MOST appropriate personnel to ensure which of the following is in place before the system is deployed?",
       "options": [
         "A change management plan to support widespread internal adoption.",
         "A new company policy to address AI developer, deployer and user risks.",
@@ -1138,7 +1138,7 @@
         "A set of documented roles and responsibilities for an AI governance program."
       ],
       "correct_answer": "A method for continuous monitoring for issues that affect performance.",
-      "explanation": "The correct answer is C. This is the only option that describes one of the four key steps in the implementation phase:monitoring.The prompt states the actors involved are engineers who worked directly on the project. These engineers can be assumed to have the technical and project knowledge necessary to establish continuous monitoring for deviations in accuracy or irregular decisions made by the model. The other options listed should also be in place before the system is deployed but are best addressed by the chief privacy officer, AI governance committee, office for responsible AI, ethics board or other steering groups. Body of Knowledge Domain III, Competency C"
+      "explanation": "The correct answer is C. This is the only option that describes one of the four key steps in the implementation phase: monitoring. The prompt states the actors involved are engineers who worked directly on the project. These engineers can be assumed to have the technical and project knowledge necessary to establish continuous monitoring for deviations in accuracy or irregular decisions made by the model. The other options listed should also be in place before the system is deployed but are best addressed by the chief privacy officer, AI governance committee, office for responsible AI, ethics board or other steering groups. Body of Knowledge Domain III, Competency C"
     },
     {
       "id": "IAPP24-Q53",
@@ -1201,7 +1201,7 @@
         "Personalization."
       ],
       "correct_answer": "Recognition.",
-      "explanation": "The correct answer is B. The system needs to recognize and identify the item shown in the customer's picture to match it with products in the company recognition catalog. Recognition models are also used for tasks like facial, identification of defects in manufacturing, and deepfake detection. Body of Knowledge Domain IV, Competency A"
+      "explanation": "The correct answer is B. The system needs to recognize and identify the item shown in the customer's picture to match it with products in the company recognition catalog. Recognition models are also used for tasks like facial recognition, identification of defects in manufacturing, and deepfake detection. Body of Knowledge Domain IV, Competency A"
     },
     {
       "id": "IAPP24-Q56",
@@ -1256,7 +1256,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "The recruiting department for Company X wants to use AI to help it identify the best external candidates and fast-track the hiring process for open positions. It trains the AI program using the resumes of topperforming software engineers across the company. The AI determines that men between the ages of 25 and 35 are the best candidates. This is an example of what type of bias in the AI system?",
+      "question": "The recruiting department for Company X wants to use AI to help it identify the best external candidates and fast-track the hiring process for open positions. It trains the AI program using the resumes of top-performing software engineers across the company. The AI determines that men between the ages of 25 and 35 are the best candidates. This is an example of what type of bias in the AI system?",
       "options": [
         "Sampling bias.",
         "Temporal bias.",
@@ -1264,7 +1264,7 @@
         "Confirmation bias."
       ],
       "correct_answer": "Sampling bias.",
-      "explanation": "The correct answer is A. The data is skewed toward a subset of individuals due to the limited group selected (internal employees) to train the program — the sample. The sample data should be broader than just those individuals currently employed by the company . The larger the sample, the more diverse the results will be. Temporal bias does not apply because the biased outcome is not due to unbalanced data sampling over time. Confirmation bias does not apply because the recruiters did not seek out information to confirm existing beliefs , but trained the AI using performance statistics. Projection bias does not apply as this type of bias is based on assuming others share our preferences, beliefs and attitudes, and there is no indication that this is the case. Body of Knowledge Domain III, Competency B"
+      "explanation": "The correct answer is A. The data is skewed toward a subset of individuals due to the limited group selected (internal employees) to train the program — the sample. The sample data should be broader than just those individuals currently employed by the company. The larger the sample, the more diverse the results will be. Temporal bias does not apply because the biased outcome is not due to unbalanced data sampling over time. Confirmation bias does not apply because the recruiters did not seek out information to confirm existing beliefs, but trained the AI using performance statistics. Projection bias does not apply as this type of bias is based on assuming others share our preferences, beliefs and attitudes, and there is no indication that this is the case. Body of Knowledge Domain III, Competency B"
     },
     {
       "id": "IAPP24-Q59",
@@ -1327,7 +1327,7 @@
         "His human resources business partner."
       ],
       "correct_answer": "Privacy and security experts.",
-      "explanation": "The correct answer is A. Privacy and security experts are core stakeholders in building an AI governance program and will be key to identifying and mitigating AI-related risks specific to Spenger Inc. The stakeholder list may need to be fluid as Sam scopes out AI dependencies across Spencer Inc. and discovers additional uses and interactions with AI systems across teams. Other stakeholders may be consulted during the process; however, privacy and security experts will always need to be involved. Body of Knowledge Domain I, Competency B"
+      "explanation": "The correct answer is A. Privacy and security experts are core stakeholders in building an AI governance program and will be key to identifying and mitigating AI-related risks specific to Spenger Inc. The stakeholder list may need to be fluid as Sam scopes out AI dependencies across Spenger Inc. and discovers additional uses and interactions with AI systems across teams. Other stakeholders may be consulted during the process; however, privacy and security experts will always need to be involved. Body of Knowledge Domain I, Competency B"
     },
     {
       "id": "IAPP24-Q62",
@@ -1340,7 +1340,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": "S6",
       "select_count": 1,
-      "question": "Sam knows an algorithmic impact assessment is necessary to manage AI risks and adopt responsible, ethical AI practices, but he is not sure where to begin. Which of the following options is thebeststarting point for an algorithmic impact assessment?",
+      "question": "Sam knows an algorithmic impact assessment is necessary to manage AI risks and adopt responsible, ethical AI practices, but he is not sure where to begin. Which of the following options is the BEST starting point for an algorithmic impact assessment?",
       "options": [
         "Confirming whether the AI system is approved by applicable regulators.",
         "Leveraging an applicable PIA or DPIA and tailoring it to cover any gaps for AI.",
@@ -1369,7 +1369,7 @@
         "The organization will not be able to respond to auditors appropriately."
       ],
       "correct_answer": "The system is used for something not considered and approved.",
-      "explanation": "The correct answer is A. To limit potential misuse and liability of an AI system, an organization must properly document the decisions made regarding an AI system. Otherwise, it is easy for the system to be used for a purpose not considered and approved . Body of Knowledge Domain I, Competency B"
+      "explanation": "The correct answer is A. To limit potential misuse and liability of an AI system, an organization must properly document the decisions made regarding an AI system. Otherwise, it is easy for the system to be used for a purpose not considered and approved. Body of Knowledge Domain I, Competency B"
     },
     {
       "id": "IAPP24-Q64",
@@ -1466,7 +1466,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "Your company is developing an AI system for global markets. This system involves personal data processing and some decision-making that may affect rights of the individuals. Part of your role as an AI governance professional is to ensure that the AI system complies with various international regulatory requirements. Which of the following approachesbestaligns with a comprehensive understanding of and compliance with AI regulatory requirements in this situation?",
+      "question": "Your company is developing an AI system for global markets. This system involves personal data processing and some decision-making that may affect rights of the individuals. Part of your role as an AI governance professional is to ensure that the AI system complies with various international regulatory requirements. Which of the following approaches BEST aligns with a comprehensive understanding of and compliance with AI regulatory requirements in this situation?",
       "options": [
         "Focus on the EU AI Act, as it is the most comprehensive regulation, since compliance with it will ensure compliance with all other international regulations that apply to AI.",
         "Develop a compliance strategy based on the strictest requirements in various regulations, including the EU AI Act, GDPR and HIPAA, then harmonize it into a unified compliance framework.",
@@ -1495,7 +1495,7 @@
         "It is developed internally by companies without review of existing technologies and without collaboration with external technologists."
       ],
       "correct_answer": "It is designed with a focus on human input, providing an approach that addresses human needs and experiences.",
-      "explanation": "The correct answer is C. Human-centric AI is AI designed to put humans before the machine by acknowledging human abilities and ingenuity. HCAI is AI that enhances and augments human abilities rather than displacing them. HCAI aims to preserve human control to ensure that AI meets human needs. “Human centeredness asserts firstly, that we must always put people before machines, however complex or elegant that machine might be, and, secondly, it marvels and delights at the ability and ingenuity of human beings. In the Human Centered System, there exists a symbiotic relation between the human and the machine, in which the human being would handle the qualitative subjective judgments and the machine the quantitative elements. It involves a radical redesign of the interface technologies and at a philosophical level, the objective is to provide tools (in the Heidegger sense) which would support human skill and ingenuity rather than machines which would objectivize that knowledge.” Mike Cooley,On Human-Machine Symbiosis,2008. Body of Knowledge Domain I, Competency A"
+      "explanation": "The correct answer is C. Human-centric AI is AI designed to put humans before the machine by acknowledging human abilities and ingenuity. HCAI is AI that enhances and augments human abilities rather than displacing them. HCAI aims to preserve human control to ensure that AI meets human needs. “Human centeredness asserts firstly, that we must always put people before machines, however complex or elegant that machine might be, and, secondly, it marvels and delights at the ability and ingenuity of human beings. In the Human Centered System, there exists a symbiotic relation between the human and the machine, in which the human being would handle the qualitative subjective judgments and the machine the quantitative elements. It involves a radical redesign of the interface technologies and at a philosophical level, the objective is to provide tools (in the Heidegger sense) which would support human skill and ingenuity rather than machines which would objectivize that knowledge.” Mike Cooley, On Human-Machine Symbiosis, 2008. Body of Knowledge Domain I, Competency A"
     },
     {
       "id": "IAPP24-Q70",
@@ -1516,7 +1516,7 @@
         "Semi-supervised."
       ],
       "correct_answer": "Supervised.",
-      "explanation": "The correct answer is A. In this situation, where the financial institution has a labeled dataset with instances of fraud and non-fraud clearly identified, the appropriate machine learning technique is supervised learning. In supervised learning, the model is trained on labeled data, and it learns to make predictions or classifications based on the provided labels. The goal is to identify patterns in the labeled data that can be used to accurately predict the labels for new, unseen instances . Body of Knowledge Domain I, Competency A"
+      "explanation": "The correct answer is A. In this situation, where the financial institution has a labeled dataset with instances of fraud and non-fraud clearly identified, the appropriate machine learning technique is supervised learning. In supervised learning, the model is trained on labeled data, and it learns to make predictions or classifications based on the provided labels. The goal is to identify patterns in the labeled data that can be used to accurately predict the labels for new, unseen instances. Body of Knowledge Domain I, Competency A"
     },
     {
       "id": "IAPP24-Q71",
@@ -1529,7 +1529,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "Supermarket Limited is a global supermarket chain and is rapidly introducing AI systems into its business to drive efficiency and quality. Its human resources, marketing and quality control departments are the priority. Supermarket Limited's AI Officer is putting together a cross-functional team of lawyers to help advise on the AI aspects of these projects, but due to budgetary constraints the team can only consist of three lawyers. Which of the following disciplines would bemostappropriate for the AI Officer to focus on?",
+      "question": "Supermarket Limited is a global supermarket chain and is rapidly introducing AI systems into its business to drive efficiency and quality. Its human resources, marketing and quality control departments are the priority. Supermarket Limited's AI Officer is putting together a cross-functional team of lawyers to help advise on the AI aspects of these projects, but due to budgetary constraints the team can only consist of three lawyers. Which of the following disciplines would be MOST appropriate for the AI Officer to focus on?",
       "options": [
         "Employment, patents, anti-trust.",
         "Litigation, healthcare, product safety.",
@@ -1550,7 +1550,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": "S8",
       "select_count": 1,
-      "question": "Which of the following is thebestanswer for what Amy's first step should be?",
+      "question": "Which of the following is the BEST answer for what Amy's FIRST step should be?",
       "options": [
         "Clean the data to remove any outliers and missing values.",
         "Perform a data lineage analysis to determine where the data originated.",
@@ -1571,7 +1571,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": "S8",
       "select_count": 1,
-      "question": "Assuming Amy has complied with all privacy and data protection laws, what type of machine learning is Amy most likelyto use to predict patient satisfaction?",
+      "question": "Assuming Amy has complied with all privacy and data protection laws, what type of machine learning is Amy MOST likely to use to predict patient satisfaction?",
       "options": [
         "Regression.",
         "Decision tree.",
@@ -1592,7 +1592,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "When initiating an AI governance program, which of the following statementsbestreflects a strategic approach to effectively engaging leadership?",
+      "question": "When initiating an AI governance program, which of the following statements BEST reflects a strategic approach to effectively engaging leadership?",
       "options": [
         "Identify leaders already using AI who see opportunities for differentiation through improved governance.",
         "Postpone leadership engagement until the AI program is fully implemented to avoid an overly complicated journey.",
@@ -1613,7 +1613,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "The EU AI Act and NIST AI Risk Management Framework are both pursuing the dual purposes of promoting the uptake of AI and addressing the risks associated with its use. Which of the following is one of themain differences between the EU AI Act and NIST AI RMF?",
+      "question": "The EU AI Act and NIST AI Risk Management Framework are both pursuing the dual purposes of promoting the uptake of AI and addressing the risks associated with its use. Which of the following is one of the MAIN differences between the EU AI Act and NIST AI RMF?",
       "options": [
         "The EU AI Act is underpinned by a risk-based approach, while the NIST AI RMF is a horizontal regulation.",
         "The EU AI Act is applicable to EU-based companies only, while the NIST AI RMF has an extraterritorial effect.",
@@ -1621,7 +1621,7 @@
         "The EU AI Act imposes mandatory compliance requirements, while NIST AI RMF is a voluntary AI governance framework."
       ],
       "correct_answer": "The EU AI Act imposes mandatory compliance requirements, while NIST AI RMF is a voluntary AI governance framework.",
-      "explanation": "The correct answer is D. The NIST AI Risk Management Framework is intended for voluntary use and to improve the ability to incorporate trustworthiness considerations into the design, development, use and evaluation of AI products, services and systems. The EU AI Act imposes comprehensive mandatory compliance requirements on high-risk AI with respect to, among other things, risk mitigation, data governance, detailed documentation, human oversight, transparency, robustness, accuracy and cybersecurity. The EU AI Act requires mandatory conformity assessments and fundamental rights impact assessments .It also provides a right for citizens to launch complaints about AI systems and receive explanations about decisions based on high-risk AI systems that impact their rights. Body of Knowledge Domain II, Competency C"
+      "explanation": "The correct answer is D. The NIST AI Risk Management Framework is intended for voluntary use and to improve the ability to incorporate trustworthiness considerations into the design, development, use and evaluation of AI products, services and systems. The EU AI Act imposes comprehensive mandatory compliance requirements on high-risk AI with respect to, among other things, risk mitigation, data governance, detailed documentation, human oversight, transparency, robustness, accuracy and cybersecurity. The EU AI Act requires mandatory conformity assessments and fundamental rights impact assessments. It also provides a right for citizens to launch complaints about AI systems and receive explanations about decisions based on high-risk AI systems that impact their rights. Body of Knowledge Domain II, Competency C"
     },
     {
       "id": "IAPP24-Q76",
@@ -1676,7 +1676,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "Company N works in the field of disability benefits and wants to use AI to determine who is most likelyto benefit from its services by filtering applications. Company N's privacy officer is concerned about unintended serious impacts of filtering applications. What is a negative impact the privacy officer should consider when analyzing the proposed project?",
+      "question": "Company N works in the field of disability benefits and wants to use AI to determine who is most likely to benefit from its services by filtering applications. Company N's privacy officer is concerned about unintended serious impacts of filtering applications. What is a negative impact the privacy officer should consider when analyzing the proposed project?",
       "options": [
         "Impacting an employee's job.",
         "Making individuals uncomfortable.",
@@ -1705,7 +1705,7 @@
         "Developing comprehensive AI risk assessment frameworks."
       ],
       "correct_answer": "Promoting a culture of innovation and experimentation.",
-      "explanation": "The correct answer is C. While innovation and experimentation are essential for AI development, they should be balanced with robust governance to ensure ethical and responsible AI practices. The other options (A, B and C) are all critical components of AI governance , as they provide oversight, risk management and compliance. A culture of innovation without proper governance can lead to unintended consequences, such as biased models or privacy breaches. Body of Knowledge Domain I, Competency C"
+      "explanation": "The correct answer is C. While innovation and experimentation are essential for AI development, they should be balanced with robust governance to ensure ethical and responsible AI practices. The other options (A, B and D) are all critical components of AI governance, as they provide oversight, risk management and compliance. A culture of innovation without proper governance can lead to unintended consequences, such as biased models or privacy breaches. Body of Knowledge Domain I, Competency C"
     },
     {
       "id": "IAPP24-Q80",
@@ -1733,13 +1733,13 @@
       "question_number": "Q81",
       "source_file": "aigp questions.pdf",
       "section": "IAPP Official AIGP Practice Exam",
-      "module": "General",
-      "bok_domain": "General",
-      "bok_competency": null,
+      "module": "Module 7",
+      "bok_domain": "Domain IV",
+      "bok_competency": "IV.B",
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "An organization is in the process of integrating an open-source AI model into its operations and needs to evaluate the vendor agreement. Which of the following considerations ismostcritical for ensuring that the organization understands potential risks and obligations related to data privacy and intellectual property?",
+      "question": "An organization is in the process of integrating an open-source AI model into its operations and needs to evaluate the vendor agreement. Which of the following considerations is MOST critical for ensuring that the organization understands potential risks and obligations related to data privacy and intellectual property?",
       "options": [
         "Evaluate the compliance of the AI model with existing organizational policies to ensure consistency with internal practices and procedures.",
         "Review the license type of the open-source AI model to ensure it aligns with the organization's commercial goals and does not impose restrictions on distribution.",
@@ -1747,7 +1747,7 @@
         "Assess whether the agreement includes clauses for liability limitations, as these can impact the organization's recourse in the event of a data breach or model malfunction."
       ],
       "correct_answer": "Examine the terms regarding the model's training data, including ownership, usage rights and any obligations for sharing derivative works based on the open-source model.",
-      "explanation": "The correct answer is C. Understanding the terms regarding the model's training data is essential for assessing data privacy risks, potential intellectual property issues, and compliance with data protection regulations. Ownership and usage rights of training data can significantly impact the organization's obligations and rights, especially in relation to user data and the use of derivative works from the model. While reviewing the license type is important, it focuses more on distribution and commercial goals rather than the immediate risks associated with data privacy and intellectual property, which are paramount when integrating an AI model that handles sensitive data. Liability limitations are also important, but this option does not directly address the critical elements of data usage and ownership, which are vital for privacy compliance and the ethical use of AI. And while alignment with internal policies is beneficial, it does not address the external risks tied to data privacy and intellectual property outlined in the vendor or open- source agreement. By focusing on C, organizations can better safeguard their interests and comply with relevant laws and regulations when leveraging open-source AI technologies. Body of Knowledge Domain IV Competency B"
+      "explanation": "The correct answer is C. Understanding the terms regarding the model's training data is essential for assessing data privacy risks, potential intellectual property issues, and compliance with data protection regulations. Ownership and usage rights of training data can significantly impact the organization's obligations and rights, especially in relation to user data and the use of derivative works from the model. While reviewing the license type is important, it focuses more on distribution and commercial goals rather than the immediate risks associated with data privacy and intellectual property, which are paramount when integrating an AI model that handles sensitive data. Liability limitations are also important, but this option does not directly address the critical elements of data usage and ownership, which are vital for privacy compliance and the ethical use of AI. And while alignment with internal policies is beneficial, it does not address the external risks tied to data privacy and intellectual property outlined in the vendor or open-source agreement. By focusing on C, organizations can better safeguard their interests and comply with relevant laws and regulations when leveraging open-source AI technologies. Body of Knowledge Domain IV Competency B"
     },
     {
       "id": "IAPP24-Q82",
@@ -1760,7 +1760,7 @@
       "question_type": "multi_select",
       "scenario_id": null,
       "select_count": 3,
-      "question": "Which of the following outline some of the necessary components of creating an AI governance structure?",
+      "question": "Which of the following outline some of the necessary components of creating an AI governance structure? (Select THREE.)",
       "options": [
         "Identify an executive champion",
         "Identify applicable laws",
@@ -1794,7 +1794,7 @@
         "AI Risk Assessment Framework."
       ],
       "correct_answer": "AI Risk Assessment Framework.",
-      "explanation": "The correct answer is D. The NIST ARIA program (Artificial Intelligence Risk Assessment) is primarily focused on assessing and managing risks associated with AI systems. The AI Risk Assessment Framework is a central component of this program, providing a structured approach to identifying , assessing and mitigating risks. While the other options (AI Safety Assurance Framework, AI Ethics Guidelines and AI Governance Framework) are also important aspects of AI safety, they are not the central focus of the NIST ARIA program. Body of Knowledge Domain II, Competency D"
+      "explanation": "The correct answer is D. The NIST ARIA program (Artificial Intelligence Risk Assessment) is primarily focused on assessing and managing risks associated with AI systems. The AI Risk Assessment Framework is a central component of this program, providing a structured approach to identifying, assessing and mitigating risks. While the other options (AI Safety Assurance Framework, AI Ethics Guidelines and AI Governance Framework) are also important aspects of AI safety, they are not the central focus of the NIST ARIA program. Body of Knowledge Domain II, Competency D Note (2026): NIST's ARIA program stands for \"Assessing Risks and Impacts of AI\" (launched in 2024 to evaluate AI system risks and societal impacts)."
     },
     {
       "id": "IAPP24-Q84",
@@ -1836,7 +1836,7 @@
         "Require the company to appoint an EU representative to handle queries from the EU market."
       ],
       "correct_answer": "Require the company to perform a detailed conformity assessment.",
-      "explanation": "The correct answer is C. Under the EU AI Act, high-risk AI systems (like systems dealing with recruitment) would require a detailed conformity assessment before being deployed in the EU market. This assessment ensures that the AI system complies with all relevant regulations and standards, addressing potential risks related to privacy, security and discrimination. Body of Knowledge Domain IV, Competency B"
+      "explanation": "The correct answer is C. Under the EU AI Act, high-risk AI systems (like systems dealing with recruitment) would require a detailed conformity assessment before being deployed in the EU market. This assessment ensures that the AI system complies with all relevant regulations and standards, addressing potential risks related to privacy, security and discrimination. Body of Knowledge Domain IV, Competency B Note (2026): Under the adopted EU AI Act, a non-EU provider of a high-risk AI system (such as recruitment under Annex III) must perform a conformity assessment (Art. 43), register the system in the EU database (Art. 49), and appoint an authorised representative in the EU (Art. 22)."
     },
     {
       "id": "IAPP24-Q86",
@@ -1899,7 +1899,7 @@
         "A policy for personal data use."
       ],
       "correct_answer": "A targeted mitigation plan.",
-      "explanation": "The correct answer is A. Both assessments should involve an assessment of risks, as well as a plan to mitigate such risks. Consent and anonymization may be needed depending on the process or system involved. While personal data is a component of a DPIA , it may or may not be for an AI conformity assessment. Body of Knowledge Domain II, Competency C"
+      "explanation": "The correct answer is A. Both assessments should involve an assessment of risks, as well as a plan to mitigate such risks. Consent and anonymization may be needed depending on the process or system involved. While personal data is a component of a DPIA, it may or may not be for an AI conformity assessment. Body of Knowledge Domain II, Competency C"
     },
     {
       "id": "IAPP24-Q89",
@@ -1938,10 +1938,10 @@
         "To discourage the development and adoption of AI systems.",
         "To increase the legal risks and costs associated with AI systems.",
         "To reduce the legal certainty for developers and users of AI systems.",
-        "To change the governing rules accountability for damages caused by AI systems."
+        "To change the governing rules of accountability for damages caused by AI systems."
       ],
-      "correct_answer": "To change the governing rules accountability for damages caused by AI systems.",
-      "explanation": "The correct answer is D. Liability reform is the process of changing the legal rules and principles that govern the responsibility and accountability of parties who cause or contribute to damage or harm through AI systems. Body of Knowledge Domain II, Competency B"
+      "correct_answer": "To change the governing rules of accountability for damages caused by AI systems.",
+      "explanation": "The correct answer is D. Liability reform is the process of changing the legal rules and principles that govern the responsibility and accountability of parties who cause or contribute to damage or harm through AI systems. Body of Knowledge Domain II, Competency B Note (2026): In the EU, the revised Product Liability Directive (Directive (EU) 2024/2853) entered into force in December 2024 (transposition deadline December 2026), while the European Commission withdrew the proposed AI Liability Directive in February 2025."
     },
     {
       "id": "IAPP24-Q91",
@@ -2004,7 +2004,7 @@
         "The existing privacy breach response tools in your organization need to be reused, as the data privacy team should be the reporting body overseeing all data-related incidents."
       ],
       "correct_answer": "The third-party tools that are integrated into your system should be identified because, in the case of an incident, you might need to notify those third parties.",
-      "explanation": "The correct answer is B. To understand third-party risk in the organization, it is necessary to identify all third- party tools that are integrated in the system. If there is an incident, the organization might need to notify the user of these third-party tools, as the incident might not only impact the tool owned by the organization. Body of Knowledge Domain I, Competency C"
+      "explanation": "The correct answer is B. To understand third-party risk in the organization, it is necessary to identify all third-party tools that are integrated in the system. If there is an incident, the organization might need to notify the user of these third-party tools, as the incident might not only impact the tool owned by the organization. Body of Knowledge Domain I, Competency C"
     },
     {
       "id": "IAPP24-Q94",
@@ -2025,7 +2025,7 @@
         "Inform appropriate national authorities of the Member States of all the risk mitigations taken as soon as the tool is in use."
       ],
       "correct_answer": "Perform a data protection impact assessment to determine the impact to personal data before launching the tool.",
-      "explanation": "The correct answer is C. CompanyX is an EU-based AI user and, therefore, it will need to comply with the requirements of the EU AI Act. The EU AI Act classifies AI systems used in employment and worker management as high risk and imposes rigorous obligations on the providers of high-risk AI systems. Users of high-risk AI tools must comply with less stringent requirements, such as using the product according to provider instructions; conducting impact assessments, including data protection impact assessments; monitoring the operation of the system; and informing the provider or distributor of system malfunctions. Carrying out a data protection impact assessment in this context is a GDPR requirement since the type of processing activity described creates a likelihood of a high-risk outcome to the rights and freedoms of the employees. Body of Knowledge Domain II, Competency C"
+      "explanation": "The correct answer is C. CompanyX is an EU-based AI user and, therefore, it will need to comply with the requirements of the EU AI Act. The EU AI Act classifies AI systems used in employment and worker management as high risk and imposes rigorous obligations on the providers of high-risk AI systems. Users of high-risk AI tools must comply with less stringent requirements, such as using the product according to provider instructions; conducting impact assessments, including data protection impact assessments; monitoring the operation of the system; and informing the provider or distributor of system malfunctions. Carrying out a data protection impact assessment in this context is a GDPR requirement since the type of processing activity described creates a likelihood of a high-risk outcome to the rights and freedoms of the employees. Body of Knowledge Domain II, Competency C Note (2026): Under the adopted EU AI Act, \"users\" are termed \"deployers\" (Art. 26), and Article 26(9) explicitly requires deployers to use provider-supplied information to comply with GDPR DPIA obligations."
     },
     {
       "id": "IAPP24-Q95",
@@ -2038,7 +2038,7 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": "S9",
       "select_count": 1,
-      "question": "Which of the followingbestdescribes why ABC Corp. had these issues?",
+      "question": "Which of the following BEST describes why ABC Corp. had these issues?",
       "options": [
         "The model suffers from concept drift.",
         "Their training data was improperly labeled.",
@@ -2053,13 +2053,13 @@
       "question_number": "Q96",
       "source_file": "aigp questions.pdf",
       "section": "IAPP Official AIGP Practice Exam",
-      "module": "General",
-      "bok_domain": "General",
-      "bok_competency": null,
+      "module": "Module 6",
+      "bok_domain": "Domain III",
+      "bok_competency": "III.C",
       "question_type": "multiple_choice_single_answer",
       "scenario_id": "S9",
       "select_count": 1,
-      "question": "To mitigate the false negatives issue, ABC Corp. has decided it wants to increase the accuracy of its model to account for potentially unknown threats. Which of the following approaches is thebestsolution?",
+      "question": "To mitigate the false negatives issue, ABC Corp. has decided it wants to increase the accuracy of its model to account for potentially unknown threats. Which of the following approaches is the BEST solution?",
       "options": [
         "Synthetic data.",
         "Data minimization.",
@@ -2067,7 +2067,7 @@
         "Probabilistic graphical models."
       ],
       "correct_answer": "Synthetic data.",
-      "explanation": "The correct answer is A. Synthetic data is specifically used to increase the accuracy of models. Using agentbased modeling, this process generates possible new threats that mimic real data. Effective AI requires a significant amount of data, so data minimization is not a good solution. Federated learning is a technique used to assist with training on private or sensitive data in a way that is compliant with privacy laws. It has nothing to do with finding unknown threats. Probabilistic graphical models are used to represent dependencies and correlations between features . It has no applicability in this context. Body of Knowledge, Domain III, Competency C"
+      "explanation": "The correct answer is A. Synthetic data is specifically used to increase the accuracy of models. Using agent-based modeling, this process generates possible new threats that mimic real data. Effective AI requires a significant amount of data, so data minimization is not a good solution. Federated learning is a technique used to assist with training on private or sensitive data in a way that is compliant with privacy laws. It has nothing to do with finding unknown threats. Probabilistic graphical models are used to represent dependencies and correlations between features. It has no applicability in this context. Body of Knowledge, Domain III, Competency C"
     },
     {
       "id": "IAPP24-Q97",

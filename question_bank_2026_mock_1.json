@@ -54,12 +54,12 @@
       "select_count": 1,
       "question": "Based on MedScan Diagnostics GmbH's organizational profile in Scenario I, which approach is MOST appropriate for establishing its initial AI governance program?",
       "options": [
-        "Fold AI risk screening and compliance workflows into existing privacy and legal oversight functions using adapted checklists",
-        "Establish a standalone Chief AI Officer office with dedicated regional ethics boards across all EU member states",
-        "Issue a company-wide moratorium on all machine learning development until the startup reaches 250 employees",
-        "Apply identical full-scale adversarial audits to internal administrative tools and clinical diagnostic models alike"
+        "Apply the same full-scale conformity and adversarial audits to back-office tools and PulmoSight",
+        "Suspend all model updates until the startup hires a dedicated regulatory affairs department",
+        "Fold AI risk screening into existing privacy and legal oversight using adapted checklists",
+        "Appoint a full-time Chief AI Officer and establish a separate ethics board before clinical launch"
       ],
-      "correct_answer": "Fold AI risk screening and compliance workflows into existing privacy and legal oversight functions using adapted checklists",
+      "correct_answer": "Fold AI risk screening into existing privacy and legal oversight using adapted checklists",
       "explanation": "The correct answer is to fold AI risk screening and compliance workflows into existing privacy and legal oversight functions using adapted checklists. AI governance must be tailored to company size, maturity, and industry; a 38-employee startup with an existing DPO and legal counsel should leverage current structures rather than building heavy, disproportionate bureaucracy. Establishing a standalone CAIO office with regional boards is excessive for a small startup, a moratorium stalls business viability, and applying identical controls regardless of risk violates proportional governance. Body of Knowledge Domain I, Competency B"
     },
     {
@@ -75,12 +75,12 @@
       "select_count": 1,
       "question": "Under the EU AI Act, why is MedScan's PulmoSight system classified as a high-risk AI system?",
       "options": [
-        "It is a safety component of an Annex I product that requires a third-party conformity assessment under EU harmonization legislation",
-        "All healthcare-related AI systems are automatically categorized as prohibited unless exempted by the European Commission",
-        "It processes chest X-rays, which qualifies as remote biometric identification under Annex III",
-        "Any CNN-based computer vision model placed on the EU market is classified as high-risk regardless of use case"
+        "Healthcare diagnostic systems are classified as high-risk by default under Annex III regardless of medical device rules",
+        "Convolutional neural networks deployed in clinical settings automatically trigger high-risk status under Article 6(2)",
+        "Analyzing chest X-rays constitutes biometric categorization of sensitive health attributes under Annex III",
+        "It is a safety component of an Annex I product requiring third-party conformity assessment under EU harmonization law"
       ],
-      "correct_answer": "It is a safety component of an Annex I product that requires a third-party conformity assessment under EU harmonization legislation",
+      "correct_answer": "It is a safety component of an Annex I product requiring third-party conformity assessment under EU harmonization law",
       "explanation": "The correct answer is that it is a safety component of an Annex I product requiring a third-party conformity assessment under EU harmonization legislation. Under EU AI Act Article 6(1) and Annex I, an AI system is high-risk if it is a safety component of a product covered by listed EU harmonization laws (such as the Medical Devices Regulation) and requires third-party conformity assessment. Healthcare AI is not automatically prohibited, chest X-ray triage is not remote biometric identification, and model architecture alone does not dictate risk tier. Body of Knowledge Domain II, Competency C"
     },
     {
@@ -96,12 +96,12 @@
       "select_count": 1,
       "question": "In Scenario I, what is the legal consequence under the EU AI Act when Charite Regional Clinic retrains PulmoSight to perform automated tuberculosis screening?",
       "options": [
-        "Charite assumes the legal obligations of a Provider because it modified the system's intended purpose and made a substantial modification",
-        "MedScan remains solely responsible as the Provider because its original CE marking covers all downstream clinical uses",
-        "Charite remains solely a Deployer and only needs to update its internal workplace notice",
-        "PulmoSight is automatically downgraded to a limited-risk transparency system because it is used internally by a hospital"
+        "Charite remains a Deployer and must update its Fundamental Rights Impact Assessment prior to clinical deployment",
+        "Charite assumes Provider obligations because it changed the system's intended purpose and made a substantial modification",
+        "PulmoSight becomes an internal-use-only tool exempt from EU AI Act high-risk requirements at the clinic",
+        "MedScan retains full Provider liability because its original CE marking governs all downstream clinical adaptations"
       ],
-      "correct_answer": "Charite assumes the legal obligations of a Provider because it modified the system's intended purpose and made a substantial modification",
+      "correct_answer": "Charite assumes Provider obligations because it changed the system's intended purpose and made a substantial modification",
       "explanation": "The correct answer is that Charite assumes the legal obligations of a Provider because it modified the system's intended purpose and made a substantial modification. Under EU AI Act Article 25, a deployer or third party becomes a Provider of a high-risk AI system if it makes a substantial modification affecting compliance or modifies the intended purpose of a system in a way that affects its high-risk compliance. MedScan is not liable for unauthorized modifications, Charite's duties exceed simple deployer notices, and internal hospital use does not downgrade high-risk status. Body of Knowledge Domain II, Competency C"
     },
     {
@@ -117,12 +117,12 @@
       "select_count": 1,
       "question": "Regarding the EU applicants in Scenario II, which statement BEST reflects ApexLend Financial's obligations under the GDPR?",
       "options": [
-        "Pseudonymized training data remains personal data under GDPR, and solely automated loan denials require an Article 22 exception plus human intervention and contestation rights",
-        "Pseudonymization removes CreditPulse's training data from GDPR scope, leaving only U.S. credit laws applicable",
-        "Article 22 imposes an absolute ban on automated credit scoring, even if the loan contract requires automated processing",
-        "ApexLend may deny human review so long as CreditPulse achieves higher statistical accuracy than human underwriters"
+        "Pseudonymizing EU resident records removes CreditPulse's training data from GDPR scope, leaving only U.S. law applicable",
+        "Article 22 prohibits automated credit scoring even when the processing is necessary for entering into a loan contract",
+        "Pseudonymized training data remains under GDPR, and automated denials require an Article 22 exception plus safeguards",
+        "ApexLend may withhold human review if it demonstrates CreditPulse outperforms human underwriters on accuracy metrics"
       ],
-      "correct_answer": "Pseudonymized training data remains personal data under GDPR, and solely automated loan denials require an Article 22 exception plus human intervention and contestation rights",
+      "correct_answer": "Pseudonymized training data remains under GDPR, and automated denials require an Article 22 exception plus safeguards",
       "explanation": "The correct answer is that pseudonymized training data remains personal data under GDPR, and solely automated loan denials require an Article 22 exception plus human intervention and contestation rights. Under GDPR Recital 26, only truly anonymized data exits GDPR scope; pseudonymized data remains regulated. Furthermore, Article 22 is not an outright ban—it permits solely automated decisions with legal or similarly significant effects under narrow exceptions (such as contract necessity) provided safeguards like human intervention, contestation, and logic transparency are guaranteed. High accuracy does not waive Article 22 rights. Body of Knowledge Domain II, Competency A"
     },
     {
@@ -138,12 +138,12 @@
       "select_count": 1,
       "question": "How do U.S. federal credit and lending laws apply to ApexLend's refusal to explain CreditPulse's adverse credit decisions?",
       "options": [
-        "Under ECOA, FCRA, and CFPB guidance, creditors must provide specific, accurate reasons for adverse actions and cannot use black-box model opacity as an excuse",
-        "Proprietary trade secret protections under U.S. law exempt machine learning credit models from issuing adverse action notices",
-        "ECOA and FCRA apply only to traditional linear credit scorecards and do not cover gradient-boosted decision trees",
-        "CFPB permits lenders to withhold adverse action reasons if the model relies on alternative behavioral data rather than bureau scores"
+        "Federal trade secret protections exempt proprietary machine learning models from issuing adverse action notices",
+        "ECOA, FCRA, and CFPB guidance require specific adverse action reasons and reject black-box opacity as an excuse",
+        "ECOA and FCRA disclosure rules govern traditional linear scorecards rather than gradient-boosted decision trees",
+        "CFPB guidance allows lenders to withhold specific denial reasons when models rely on alternative behavioral data"
       ],
-      "correct_answer": "Under ECOA, FCRA, and CFPB guidance, creditors must provide specific, accurate reasons for adverse actions and cannot use black-box model opacity as an excuse",
+      "correct_answer": "ECOA, FCRA, and CFPB guidance require specific adverse action reasons and reject black-box opacity as an excuse",
       "explanation": "The correct answer is that under ECOA, FCRA, and CFPB guidance, creditors must provide specific, accurate reasons for adverse actions and cannot use black-box model opacity as an excuse. Existing sectoral laws continue to apply when AI performs regulated functions; the CFPB has explicitly affirmed that creditors cannot hide behind algorithmic complexity or trade secrets to avoid explaining credit denials. ECOA and FCRA apply regardless of model architecture or whether alternative data is used. Body of Knowledge Domain II, Competency B"
     },
     {
@@ -159,13 +159,13 @@
       "select_count": 1,
       "question": "Which U.S. regulatory guidance directly addresses ApexLend's failure to conduct independent validation and ongoing monitoring of CreditPulse?",
       "options": [
+        "SEC Regulation S-P on Financial Privacy and Incident Response (17 CFR 248)",
         "Federal Reserve and OCC Supervisory Guidance on Model Risk Management (SR 11-7)",
-        "California Transparency in Frontier Artificial Intelligence Act (SB 53)",
-        "U.S. Copyright Office Guidance on Human Authorship",
-        "HHS OCR Section 1557 Nondiscrimination Final Rule"
+        "CFPB Circular 2022-03 on Adverse Action Notification Requirements (Reg B)",
+        "FTC Safeguards Rule on Customer Financial Information Security (16 CFR 314)"
       ],
       "correct_answer": "Federal Reserve and OCC Supervisory Guidance on Model Risk Management (SR 11-7)",
-      "explanation": "The correct answer is Federal Reserve and OCC Supervisory Guidance on Model Risk Management (SR 11-7). SR 11-7 establishes rigorous expectations for U.S. financial institutions regarding model development, independent validation, effective challenge, and ongoing monitoring. California SB 53 targets frontier AI catastrophic risks, USCO guidance governs copyright, and HHS Section 1557 applies to healthcare nondiscrimination. Body of Knowledge Domain II, Competency B"
+      "explanation": "The correct answer is Federal Reserve and OCC Supervisory Guidance on Model Risk Management (SR 11-7). SR 11-7 establishes expectations for U.S. financial institutions regarding model development, independent conceptual soundness validation, effective challenge, and ongoing monitoring. CFPB Circular 2022-03 addresses adverse action notices rather than validation, the FTC Safeguards Rule governs information security programs, and SEC Regulation S-P covers customer financial privacy and breach notification. Body of Knowledge Domain II, Competency B"
     },
     {
       "id": "MK1-Q007",
@@ -180,12 +180,12 @@
       "select_count": 1,
       "question": "How is TalentBridge Global's video-interview 'enthusiasm and cultural fit' module classified under the EU AI Act?",
       "options": [
-        "Prohibited under Article 5(1)(f) as emotion recognition in the workplace, because it infers emotional states from facial micro-expressions in an employment context",
-        "Minimal risk, provided candidates click a consent banner before starting the recorded video interview",
-        "Permitted as a limited-risk system so long as French employers notify candidates of AI interaction under Article 50",
-        "Exempt under Article 6(3) because it merely assists human recruiters in preparing interview shortlists"
+        "Minimal risk, provided job candidates give explicit consent before beginning the recorded video interview",
+        "Prohibited under Article 5(1)(f) as workplace emotion recognition inferring emotional states from micro-expressions",
+        "Limited risk, permitted so long as French employers provide Article 50 AI interaction notices to candidates",
+        "High-risk under Annex III, eligible for an Article 6(3) exemption if it only assists human shortlist review"
       ],
-      "correct_answer": "Prohibited under Article 5(1)(f) as emotion recognition in the workplace, because it infers emotional states from facial micro-expressions in an employment context",
+      "correct_answer": "Prohibited under Article 5(1)(f) as workplace emotion recognition inferring emotional states from micro-expressions",
       "explanation": "The correct answer is prohibited under Article 5(1)(f) as emotion recognition in the workplace. The EU AI Act bans AI systems that infer emotions of natural persons in workplace and educational institutions, except for medical or safety reasons. Neither candidate consent nor Article 50 transparency notices can legalize a prohibited Article 5 practice, and Article 6(3) derogations apply only to Annex III high-risk systems, never to prohibited practices. Body of Knowledge Domain II, Competency C"
     },
     {
@@ -201,12 +201,12 @@
       "select_count": 1,
       "question": "Under the South Korea AI Basic Act, what structural obligation applies to TalentBridge Global despite having no physical office in Seoul?",
       "options": [
-        "It must appoint a written domestic agent or representative in South Korea if it meets statutory thresholds, and fulfill high-impact AI duties for employment use",
-        "It is exempt from the Act because South Korea's law applies exclusively to domestic AI Development Business Operators",
-        "It must obtain a CE marking from the Korean Ministry of Science and ICT (MSIT) before offering SaaS access",
-        "It only needs to comply with South Korea's voluntary guidelines, as the AI Basic Act carries no administrative fines"
+        "Appoint a written domestic representative in South Korea if thresholds are met, and fulfill high-impact AI duties",
+        "Register as a domestic AI Development Business Operator only if it establishes a local subsidiary in South Korea",
+        "Obtain a pre-market high-impact AI certification from the Ministry of Science and ICT prior to SaaS onboarding",
+        "Publish voluntary transparency notices for Korean users, as foreign SaaS vendors are exempt from high-impact rules"
       ],
-      "correct_answer": "It must appoint a written domestic agent or representative in South Korea if it meets statutory thresholds, and fulfill high-impact AI duties for employment use",
+      "correct_answer": "Appoint a written domestic representative in South Korea if thresholds are met, and fulfill high-impact AI duties",
       "explanation": "The correct answer is that it must appoint a written domestic agent or representative in South Korea if it meets statutory thresholds, and fulfill high-impact AI duties for employment use. The South Korea AI Basic Act applies extraterritorially when Korean users or markets are affected, classifies employment AI among its 11 high-impact categories, and requires qualifying foreign operators to designate a written domestic agent, with fines up to 30 million KRW for noncompliance. CE marking is an EU requirement, not South Korean. Body of Knowledge Domain II, Competency C"
     },
     {
@@ -222,10 +222,10 @@
       "select_count": 1,
       "question": "Which pair of international ISO/IEC standards BEST supports TalentBridge Global's goal of building a unified AI management system and impact assessment process across France and South Korea?",
       "options": [
-        "ISO/IEC 42001 (AI Management System) and ISO/IEC 42005 (AI System Impact Assessments)",
-        "ISO/IEC 22989 (AI Terminology) and ISO/IEC 38505 (Data Governance) alone",
-        "ISO/IEC 27001 (Information Security) and OECD Privacy Guidelines (1980) alone",
-        "ISO/IEC 12792 (Transparency Taxonomy) and IEEE 7000-2021 alone"
+        "ISO/IEC 22989 (AI Concepts and Terminology) and ISO/IEC 38505 (Data Governance)",
+        "ISO/IEC 27001 (Information Security) and ISO/IEC 27701 (Privacy Information Management)",
+        "ISO/IEC 12792 (Transparency Taxonomy) and IEEE 7000 (Ethical System Design)",
+        "ISO/IEC 42001 (AI Management System) and ISO/IEC 42005 (AI System Impact Assessments)"
       ],
       "correct_answer": "ISO/IEC 42001 (AI Management System) and ISO/IEC 42005 (AI System Impact Assessments)",
       "explanation": "The correct answer is ISO/IEC 42001 and ISO/IEC 42005. ISO/IEC 42001 provides the overarching, risk-based AI Management System (AIMS) framework for lifecycle governance and supplier controls, while ISO/IEC 42005:2025 provides structured guidance for conducting AI System Impact Assessments (AIIAs) covering human rights, fairness, and safety. Terminology (22989), transparency taxonomy (12792), and general InfoSec (27001) do not provide the complete management system plus impact assessment pairing. Body of Knowledge Domain II, Competency D"
@@ -243,12 +243,12 @@
       "select_count": 1,
       "question": "In Scenario IV, why does OmniCorp's strategy of deploying OmniAssist alongside a centralized inventory and acceptable use policy outperform a blanket ban on generative AI?",
       "options": [
-        "Blanket bans drive shadow AI underground, whereas providing sanctioned fit-for-purpose tools with low-friction intake restores visibility and governance",
-        "Blanket bans are illegal under EU AI Act Article 4, which requires employers to provide free public chatbots to all staff",
-        "Sanctioned RAG assistants automatically eliminate all intellectual property and hallucination risks without further oversight",
-        "Centralized AI inventories transfer legal liability for employee misuse from OmniCorp to the underlying LLM vendor"
+        "Blanket bans violate EU AI Act Article 4, which requires employers to supply generative AI tools to employees",
+        "Centralized AI inventories shift legal liability for employee data misuse onto the underlying model provider",
+        "Sanctioned RAG architectures eliminate copyright infringement and hallucination risks without ongoing review",
+        "Blanket bans push shadow AI underground, whereas sanctioned tools with low-friction intake restore visibility"
       ],
-      "correct_answer": "Blanket bans drive shadow AI underground, whereas providing sanctioned fit-for-purpose tools with low-friction intake restores visibility and governance",
+      "correct_answer": "Blanket bans push shadow AI underground, whereas sanctioned tools with low-friction intake restore visibility",
       "explanation": "The correct answer is that blanket bans drive shadow AI underground, whereas providing sanctioned fit-for-purpose tools with low-friction intake restores visibility and governance. Shadow AI is typically driven by productivity incentives and friction in approved pathways. Providing a secure, sanctioned alternative paired with an inventory, acceptable use policy, and discovery controls brings usage into governed channels. Blanket bans are not illegal under Article 4, RAG does not eliminate all risks, and inventories do not shift liability to vendors. Body of Knowledge Domain I, Competency C"
     },
     {
@@ -264,12 +264,12 @@
       "select_count": 1,
       "question": "Under OmniCorp's new AI Acceptable Use Policy in Scenario IV, when should employees receive training on permissible uses, sensitive data restrictions, and LLM hallucinations?",
       "options": [
-        "Before being granted access to OmniAssist, with ongoing refreshers to reinforce verification of AI outputs as first drafts",
-        "Only after an employee triggers a data-leakage incident or violates the acceptable use policy",
-        "Exclusively during annual cybersecurity awareness week for IT administrators, excluding legal and engineering staff",
-        "Six months after enterprise-wide deployment so employees can first experiment freely with CAD specifications"
+        "Prior to granting access to OmniAssist, reinforced with ongoing refreshers on output verification",
+        "Upon onboarding for engineering and IT administrators, while legal staff rely on general NDA terms",
+        "After employees complete their first 30 days using OmniAssist so training addresses real edge cases",
+        "During annual enterprise compliance week, following the initial 90-day pilot rollout to all staff"
       ],
-      "correct_answer": "Before being granted access to OmniAssist, with ongoing refreshers to reinforce verification of AI outputs as first drafts",
+      "correct_answer": "Prior to granting access to OmniAssist, reinforced with ongoing refreshers on output verification",
       "explanation": "The correct answer is before being granted access to OmniAssist, with ongoing refreshers to reinforce verification of AI outputs as first drafts. Best practice requires training employees on permissible uses, data-entry restrictions, and hallucination risks prior to granting AI tool access, especially given OmniCorp's 40% shadow AI rate involving CAD specs and PII. Reactive, IT-only, or delayed training leaves sensitive data exposed. Body of Knowledge Domain I, Competency C"
     },
     {
@@ -285,12 +285,12 @@
       "select_count": 1,
       "question": "Within OmniCorp's Two-Dimensional Control Framework in Scenario IV, how should the team classify input PII redaction, RAG grounding checks, and versioned rollback mechanisms?",
       "options": [
-        "Input PII redaction is a Preventive control, RAG grounding checks support Detection/Output verification, and rollback mechanisms are a Response control",
-        "All three are Governance-layer policies that require no technical implementation in the application stack",
-        "Rollback mechanisms are Preventive controls, while input PII redaction is strictly a post-incident Response control",
-        "RAG grounding checks replace the need for human review by guaranteeing deterministic factual accuracy"
+        "Versioned rollback is a Preventive control, while input PII redaction functions as a post-incident Response control",
+        "Input PII redaction is Preventive, RAG grounding checks are Detective, and versioned rollback is a Response control",
+        "All three are Governance-layer policy controls implemented through staff attestation rather than runtime code",
+        "RAG grounding checks are Preventive controls that guarantee deterministic factual accuracy without human review"
       ],
-      "correct_answer": "Input PII redaction is a Preventive control, RAG grounding checks support Detection/Output verification, and rollback mechanisms are a Response control",
+      "correct_answer": "Input PII redaction is Preventive, RAG grounding checks are Detective, and versioned rollback is a Response control",
       "explanation": "The correct answer is that input PII redaction is a Preventive control, RAG grounding checks support Detection/Output verification, and rollback mechanisms are a Response control. In the Two-Dimensional Control Framework, Dimension 1 maps functional roles across Prevention (limiting what the system can do), Detection (surfacing emerging risks/ungrounded outputs), and Response (limiting harm after materialization via escalation and tested rollbacks). These are technical/procedural controls, and RAG does not guarantee deterministic accuracy. Body of Knowledge Domain III, Competency A"
     },
     {
@@ -304,13 +304,13 @@
       "question_type": "multi_select",
       "scenario_id": null,
       "select_count": 3,
-      "question": "Which THREE unique characteristics of modern AI distinguish it from traditional deterministic software and necessitate comprehensive governance? (Select THREE)",
+      "question": "Which THREE unique characteristics of modern AI distinguish it from traditional deterministic software and necessitate comprehensive governance? (Select THREE.)",
       "options": [
-        "Opacity ('black box' reasoning scattered across mathematical weights)",
-        "Probabilistic outputs that vary based on statistical likelihoods",
         "Data dependency across upstream and downstream supply chains",
+        "Probabilistic outputs that vary based on statistical likelihoods",
         "Strict adherence to fixed, human-coded step-by-step logic",
-        "Inability to operate at scale without manual human execution of each calculation"
+        "Opacity ('black box' reasoning scattered across mathematical weights)",
+        "Deterministic reproducibility where identical inputs always yield identical outputs"
       ],
       "correct_answer": [
         "Opacity ('black box' reasoning scattered across mathematical weights)",
@@ -332,12 +332,12 @@
       "select_count": 1,
       "question": "A vendor pitches a frontier multimodal large language model (MLLM) to an enterprise governance board, claiming it has achieved Artificial General Intelligence (AGI) and therefore requires no task-specific constraints. How should the governance lead classify this system?",
       "options": [
-        "Artificial Narrow Intelligence (ANI), or Broad AI when combined into coordinated agentic workflows, because AGI does not yet exist",
-        "Artificial General Intelligence (AGI), because multimodal models can process text, images, and audio simultaneously",
-        "Artificial Superintelligence (ASI), because the model outperforms humans on specialized coding benchmarks",
-        "Symbolic AI, because the model uses an inference engine and static human-crafted knowledge base"
+        "Artificial Superintelligence (ASI), because the model exceeds human performance on coding benchmarks",
+        "Artificial General Intelligence (AGI), because multimodal models process text, images, and audio together",
+        "Artificial Narrow Intelligence (ANI), or Broad AI in agentic workflows, as AGI does not yet exist",
+        "Symbolic AI, because the model relies on an inference engine and a static human-crafted knowledge base"
       ],
-      "correct_answer": "Artificial Narrow Intelligence (ANI), or Broad AI when combined into coordinated agentic workflows, because AGI does not yet exist",
+      "correct_answer": "Artificial Narrow Intelligence (ANI), or Broad AI in agentic workflows, as AGI does not yet exist",
       "explanation": "The correct answer is Artificial Narrow Intelligence (ANI), or Broad AI when combined into coordinated agentic workflows, because AGI does not yet exist. All existing AI systems—including frontier LLMs and MLLMs—fall within ANI (or Broad AI as a sub-tier of coordinated ANI systems). Neither AGI (human-level cross-domain generalization) nor ASI exists yet, and MLLMs are deep learning models rather than rule-based Symbolic AI. Body of Knowledge Domain I, Competency A"
     },
     {
@@ -353,10 +353,10 @@
       "select_count": 1,
       "question": "A global bank wants an internal compliance assistant that answers employee questions using daily-updated regulatory manuals and provides verifiable source citations without retraining model weights. Which approach is MOST effective?",
       "options": [
-        "Retrieval-Augmented Generation (RAG)",
-        "Full supervised fine-tuning of a base model each night",
+        "Prompt engineering alone without external document retrieval",
         "Unsupervised clustering of historical compliance emails",
-        "Prompt engineering alone without external document retrieval"
+        "Full supervised fine-tuning of a base model each night",
+        "Retrieval-Augmented Generation (RAG)"
       ],
       "correct_answer": "Retrieval-Augmented Generation (RAG)",
       "explanation": "The correct answer is Retrieval-Augmented Generation (RAG). RAG retrieves trusted, up-to-date external or proprietary documents at query time to ground responses and provide traceable citations without the high cost of retraining weights. Fine-tuning is better suited for customizing tone, style, or format and produces static knowledge; unsupervised clustering does not answer Q&A; and prompt engineering alone cannot inject daily-updated manuals. Body of Knowledge Domain I, Competency A"
@@ -374,9 +374,9 @@
       "select_count": 1,
       "question": "An orchestrator AI agent delegates a customer refund request to a billing subagent, which invokes an external payment API via the Model Context Protocol (MCP) and triggers an unauthorized payout. Which governance concept BEST describes the difficulty in tracing blame across this delegation chain?",
       "options": [
-        "The 'many-hands problem' in Multi-Agent Systems (MAS)",
         "Catastrophic forgetting in continuous-learning models",
         "Overfitting during supervised regression training",
+        "The 'many-hands problem' in Multi-Agent Systems (MAS)",
         "Underfitting in rule-based expert systems"
       ],
       "correct_answer": "The 'many-hands problem' in Multi-Agent Systems (MAS)",
@@ -395,10 +395,10 @@
       "select_count": 1,
       "question": "A tenant-screening algorithm systematically rejects qualified applicants from minority neighborhoods, while a separate generative image tool consistently depicts corporate executives as men. How should these two harms be classified?",
       "options": [
-        "Tenant rejection is an allocative harm; stereotypical executive depiction is a representational harm",
-        "Tenant rejection is a representational harm; stereotypical executive depiction is a quality-of-service harm",
-        "Both are subjective privacy harms under Ryan Calo's taxonomy",
-        "Both are exclusively environmental and ecosystem harms"
+        "Tenant rejection is a quality-of-service harm; stereotypical depiction is an environmental harm",
+        "Tenant rejection is a representational harm; stereotypical depiction is a quality-of-service harm",
+        "Both are subjective privacy harms resulting from unauthorized behavioral profiling under Calo",
+        "Tenant rejection is an allocative harm; stereotypical executive depiction is a representational harm"
       ],
       "correct_answer": "Tenant rejection is an allocative harm; stereotypical executive depiction is a representational harm",
       "explanation": "The correct answer is that tenant rejection is an allocative harm and stereotypical executive depiction is a representational harm. Under the Sociotechnical Harms of Algorithmic Systems taxonomy, allocative harm involves unfairly withholding opportunities or resources (housing, loans, jobs), whereas representational harm reinforces stereotypes or demeans specific groups. Calo's subjective privacy harm refers to internal psychological anxiety from surveillance. Body of Knowledge Domain I, Competency A"
@@ -416,12 +416,12 @@
       "select_count": 1,
       "question": "Under the Georgetown CSET AI Harm Taxonomy, an autonomous vehicle's camera sensor fails due to a routine battery wiring short-circuit unrelated to the AI model's software or behavior, causing a minor collision. Does this incident qualify as an AI harm?",
       "options": [
-        "No, because all four CSET elements must be present, including a direct link to the behavior of an AI system",
-        "Yes, because any physical property damage involving a vehicle that contains AI qualifies as an AI harm",
-        "Yes, provided the driver experienced subjective anxiety after the collision",
-        "No, because physical collisions are excluded from harms taxonomies regardless of cause"
+        "No, because physical vehicle collisions are categorized solely under automotive safety law",
+        "No, because CSET requires a direct link between the harm event and the AI system's behavior",
+        "Yes, because physical property damage involving an AI-equipped vehicle qualifies as AI harm",
+        "Yes, provided the driver experienced subjective psychological distress after the collision"
       ],
-      "correct_answer": "No, because all four CSET elements must be present, including a direct link to the behavior of an AI system",
+      "correct_answer": "No, because CSET requires a direct link between the harm event and the AI system's behavior",
       "explanation": "The correct answer is no, because all four CSET elements must be present, including a direct link to the behavior of an AI system. CSET defines an AI harm only when: (1) an entity experienced, (2) a harm event or issue, (3) directly linked to a consequence of behavior, (4) of an AI system. A routine hardware electrical failure unrelated to AI behavior fails element (3). Body of Knowledge Domain I, Competency A"
     },
     {
@@ -435,13 +435,13 @@
       "question_type": "multi_select",
       "scenario_id": null,
       "select_count": 3,
-      "question": "Which THREE strategies are MOST effective for an AI governance practitioner seeking to secure executive buy-in for a new responsible AI program? (Select THREE)",
+      "question": "Which THREE strategies are MOST effective for an AI governance practitioner seeking to secure executive buy-in for a new responsible AI program? (Select THREE.)",
       "options": [
         "Identify senior leaders already sponsoring AI initiatives who need structured guardrails",
-        "Position responsible AI and transparency as competitive market differentiators that build customer trust",
         "Demonstrate how governance mitigates regulatory, legal, and reputational risks",
         "Assure executives that existing privacy and security policies already cover all AI risks without updates",
-        "Propose halting all commercial AI projects for two years until international standards stabilize"
+        "Require every business unit to achieve ISO/IEC 42001 certification prior to running any internal AI pilot",
+        "Position responsible AI and transparency as competitive market differentiators that build customer trust"
       ],
       "correct_answer": [
         "Identify senior leaders already sponsoring AI initiatives who need structured guardrails",
@@ -463,9 +463,9 @@
       "select_count": 1,
       "question": "A multinational financial conglomerate needs an AI governance operating model that enforces consistent enterprise-wide risk standards while allowing regional business units to adapt to local regulations. Which model is BEST suited for this organization?",
       "options": [
-        "Hybrid (hub-and-spoke) governance model",
+        "Purely centralized model where one corporate committee approves all regional use cases",
         "Purely decentralized ('local') governance model with no central oversight",
-        "Single-person centralized model where one compliance officer manually approves every global prompt",
+        "Hybrid (hub-and-spoke) governance model",
         "External advisory council model with binding operational veto power"
       ],
       "correct_answer": "Hybrid (hub-and-spoke) governance model",
@@ -484,12 +484,12 @@
       "select_count": 1,
       "question": "Which responsibility BEST reflects a Board of Directors' fiduciary Duty of Care and Duty of Loyalty regarding AI governance?",
       "options": [
-        "Ensuring prudent oversight of AI strategy, risk integration, and incident escalation paths without managing day-to-day operations",
-        "Personally conducting hyperparameter tuning and bias testing on all high-risk machine learning models",
-        "Approving every individual AI vendor invoice and employee prompt template",
-        "Delegating all AI risk visibility to external auditors with no internal board reporting"
+        "Overseeing AI strategy, risk integration, and escalation paths without managing daily operations",
+        "Directly reviewing model validation metrics and approving high-risk technical architectures",
+        "Delegating all AI risk oversight to external auditors without internal board reporting",
+        "Executing vendor contract negotiations and signing off on departmental AI procurement budgets"
       ],
-      "correct_answer": "Ensuring prudent oversight of AI strategy, risk integration, and incident escalation paths without managing day-to-day operations",
+      "correct_answer": "Overseeing AI strategy, risk integration, and escalation paths without managing daily operations",
       "explanation": "The correct answer is ensuring prudent oversight of AI strategy, risk integration, and incident escalation paths without managing day-to-day operations. Boards are bound by fiduciary Duty of Care (informed, prudent oversight) and Duty of Loyalty (long-term enterprise value over short-term competitive pressure), and they must never run day-to-day technical or procurement operations. Body of Knowledge Domain I, Competency B"
     },
     {
@@ -506,9 +506,9 @@
       "question": "How does an internal AI Governance Committee differ from an external AI Advisory Council?",
       "options": [
         "An internal committee is operational and holds decision-making authority, whereas an external advisory council is consultative only",
+        "Both bodies hold identical statutory enforcement authority under the EU AI Act",
         "An external advisory council holds binding veto power over product launches, whereas an internal committee only drafts educational newsletters",
-        "An internal committee is restricted to outside academics, whereas an external council consists of company engineers",
-        "Both bodies hold identical statutory enforcement authority under the EU AI Act"
+        "An internal committee is restricted to outside academics, whereas an external council consists of company engineers"
       ],
       "correct_answer": "An internal committee is operational and holds decision-making authority, whereas an external advisory council is consultative only",
       "explanation": "The correct answer is that an internal committee is operational and holds decision-making authority, whereas an external advisory council is consultative only. Internal cross-functional committees operate under a formal charter governing intake, risk classification, and approvals; external advisory bodies provide independent ethical and societal challenge without decision rights. Body of Knowledge Domain I, Competency B"
@@ -526,12 +526,12 @@
       "select_count": 1,
       "question": "Why must an organization establish cross-functional collaboration even when its AI governance program is anchored in the Chief Privacy Officer's (CPO) or Chief Legal Officer's (CLO) team?",
       "options": [
-        "Single-function ownership creates predictable blind spots, such as a CPO over-indexing on data minimization at the expense of model accuracy or a CLO over-indexing on risk avoidance",
-        "Cross-functional teams are required by law to replace the Board of Directors in all AI-related matters",
-        "Technical engineers are prohibited from communicating with legal teams unless mediated by a third-party auditor",
-        "Cross-functional collaboration eliminates the need for an AI acceptable use policy or risk register"
+        "Single-function ownership creates blind spots, such as over-indexing on data minimization or risk avoidance",
+        "Cross-functional alignment eliminates the need for separate intake gates or technical model documentation",
+        "EU AI Act Article 14 requires every enterprise to seat engineering, legal, and HR leads on one board",
+        "Privacy and legal teams lack statutory authority to review vendor contracts without IT co-sponsorship"
       ],
-      "correct_answer": "Single-function ownership creates predictable blind spots, such as a CPO over-indexing on data minimization at the expense of model accuracy or a CLO over-indexing on risk avoidance",
+      "correct_answer": "Single-function ownership creates blind spots, such as over-indexing on data minimization or risk avoidance",
       "explanation": "The correct answer is that single-function ownership creates predictable blind spots, such as a CPO over-indexing on data minimization at the expense of model accuracy or a CLO over-indexing on risk avoidance. Similarly, a CIO may prioritize performance over legal duties, and a CISO may focus on cyber threats while missing broader societal impacts. Cross-functional collaboration balances these perspectives. Body of Knowledge Domain I, Competency B"
     },
     {
@@ -547,12 +547,12 @@
       "select_count": 1,
       "question": "During a fast-tracked procurement, a high-risk AI vendor refuses to share ML development and fine-tuning documentation, offering instead full contractual indemnification and a high-level summary of a prior-year third-party audit (without work papers). What should the governance reviewer do?",
       "options": [
-        "Decline to approve on the spot and escalate to the CAIO or governance leadership, noting that warranties and audit summaries do not satisfy documentation requirements",
-        "Approve the purchase immediately because full contractual indemnification transfers all regulatory and reputational risk to the vendor",
-        "Accept the prior-year audit summary as legally equivalent to internal technical documentation and model cards",
-        "Proceed with production deployment and schedule a documentation request for the next annual contract renewal"
+        "Accept the prior-year audit summary as equivalent to internal technical documentation and model cards",
+        "Decline spot approval and escalate to leadership, as warranties and audit summaries lack required details",
+        "Approve procurement immediately because full indemnification transfers regulatory liability to the vendor",
+        "Authorize production deployment now and schedule a technical documentation review at annual renewal"
       ],
-      "correct_answer": "Decline to approve on the spot and escalate to the CAIO or governance leadership, noting that warranties and audit summaries do not satisfy documentation requirements",
+      "correct_answer": "Decline spot approval and escalate to leadership, as warranties and audit summaries lack required details",
       "explanation": "The correct answer is to decline to approve on the spot and escalate to the CAIO or governance leadership. Contractual warranties, indemnification, and high-level audit summaries without underlying work papers or fine-tuning details are insufficient for regulated deployers and do not transfer accountability. Bypassing policy for speed violates lifecycle governance. Body of Knowledge Domain I, Competency C"
     },
     {
@@ -566,13 +566,13 @@
       "question_type": "multi_select",
       "scenario_id": null,
       "select_count": 3,
-      "question": "Which THREE elements belong in comprehensive organizational policies governing the AI lifecycle? (Select THREE)",
+      "question": "Which THREE elements belong in comprehensive organizational policies governing the AI lifecycle? (Select THREE.)",
       "options": [
-        "Standardized use-case intake forms and risk classification before approval",
         "Strict separation of training, validation, and testing datasets with documented data lineage",
-        "Incident management channels for error reporting, root-cause analysis, and regulatory escalation",
-        "Prohibition against documenting model limitations so competitors cannot copy them",
-        "Elimination of human-in-the-loop review for all high-risk decisions to maximize inference speed"
+        "Uniform technical audit requirements applied identically regardless of system risk tier",
+        "Standardized use-case intake forms and risk classification before approval",
+        "Delegation of all vendor risk assessments to procurement without governance sign-off",
+        "Incident management channels for error reporting, root-cause analysis, and regulatory escalation"
       ],
       "correct_answer": [
         "Standardized use-case intake forms and risk classification before approval",
@@ -594,12 +594,12 @@
       "select_count": 1,
       "question": "A company embeds safety filters into its consumer chatbot prior to launch, but months later users bypass those safeguards during extended multi-turn conversations. Which governance principle was neglected?",
       "options": [
-        "Continuous Ethics by Design, which requires ongoing post-deployment re-evaluation as user behaviors and model interactions evolve",
-        "One-time pre-launch certification, which permanently guarantees safety once initial unit tests pass",
-        "Data persistence, which requires retaining all user chat histories indefinitely",
-        "Algorithmic collusion, which restricts competitors from sharing safety benchmarks"
+        "Indefinite data retention, requiring full archival of all user chat histories for model training",
+        "Continuous Ethics by Design, requiring ongoing post-deployment monitoring as interactions evolve",
+        "Algorithmic transparency, requiring disclosure of safety filter weights to end-user customers",
+        "Static pre-launch certification, which assumes safety benchmarks hold across all future prompts"
       ],
-      "correct_answer": "Continuous Ethics by Design, which requires ongoing post-deployment re-evaluation as user behaviors and model interactions evolve",
+      "correct_answer": "Continuous Ethics by Design, requiring ongoing post-deployment monitoring as interactions evolve",
       "explanation": "The correct answer is Continuous Ethics by Design, which requires ongoing post-deployment re-evaluation as user behaviors and model interactions evolve. Safeguards that pass single-turn pre-launch tests can degrade across long or multi-turn conversations (as seen in real-world 2025 chatbot safety incidents), making continuous monitoring and iterative guardrail updates essential. Body of Knowledge Domain I, Competency C"
     },
     {
@@ -615,12 +615,12 @@
       "select_count": 1,
       "question": "When drafting AI governance accountability policies, how should an organization distinguish between responsibility, accountability, and liability?",
       "options": [
-        "Responsibility is pre-deployment assignment of obligations; accountability is post-deployment duty to explain and justify; liability is legal penalties or damages",
-        "Responsibility applies only to third-party vendors; accountability applies only to end users; liability applies only to open-source developers",
-        "Accountability occurs before deployment, whereas responsibility is triggered only after a regulatory fine is issued",
-        "All three terms are legally synonymous and can be used interchangeably in vendor contracts"
+        "Responsibility applies to vendors; accountability applies to deployers; liability applies only to open-source developers",
+        "Responsibility and accountability are legally synonymous terms used interchangeably in enterprise vendor contracts",
+        "Responsibility is pre-deployment duty assignment; accountability is post-deployment justification; liability is legal penalty",
+        "Accountability is established pre-deployment, whereas responsibility is triggered only after a regulatory fine"
       ],
-      "correct_answer": "Responsibility is pre-deployment assignment of obligations; accountability is post-deployment duty to explain and justify; liability is legal penalties or damages",
+      "correct_answer": "Responsibility is pre-deployment duty assignment; accountability is post-deployment justification; liability is legal penalty",
       "explanation": "The correct answer is that responsibility is pre-deployment assignment of obligations, accountability is the post-deployment duty to explain and justify how obligations were met, and liability refers to legally enforceable consequences such as fines or damages. Distinguishing these three concepts prevents governance gaps across the lifecycle. Body of Knowledge Domain I, Competency C"
     },
     {
@@ -636,10 +636,10 @@
       "select_count": 1,
       "question": "With a limited compliance budget, how should an AI governance leader allocate testing, review, and monitoring resources across an enterprise portfolio of 50 AI use cases?",
       "options": [
-        "Apply a proportional, risk-based approach that concentrates the majority of resources on high-risk systems",
         "Distribute governance resources equally across every AI system, from spam filters to credit underwriting",
         "Focus resources exclusively on low-risk internal tools because they are faster to audit",
-        "Eliminate all pre-deployment reviews and rely solely on post-incident customer complaints"
+        "Apply a proportional, risk-based approach that concentrates the majority of resources on high-risk systems",
+        "Prioritize governance reviews chronologically by project submission date rather than impact severity"
       ],
       "correct_answer": "Apply a proportional, risk-based approach that concentrates the majority of resources on high-risk systems",
       "explanation": "The correct answer is to apply a proportional, risk-based approach that concentrates the majority of resources on high-risk systems. Because organizational resources are finite, governance treats risk tolerance as a calibrated dial rather than an on/off switch, prioritizing high-impact use cases over minimal-risk tools like spam filters. Body of Knowledge Domain I, Competency C"
@@ -657,12 +657,12 @@
       "select_count": 1,
       "question": "Which foundational organizational control is MOST effective for evaluating ethical gray areas and mitigating bias in high-risk AI use cases?",
       "options": [
-        "Implementing a cross-functional, demographically diverse oversight body that verifies policy effectiveness with metrics",
-        "Restricting AI ethics reviews solely to the lead machine learning engineer who built the model",
-        "Avoiding external or internal audits to prevent creating discoverable compliance records",
-        "Relying exclusively on model accuracy scores without evaluating subgroup or societal impacts"
+        "A cross-functional, diverse oversight body that verifies policy effectiveness using metrics",
+        "Adopting a single global ethics checklist without ongoing measurement of policy outcomes",
+        "Relying on standardized technical accuracy benchmarks without evaluating subgroup impacts",
+        "Delegating ethical gray-area reviews to the lead machine learning engineer who built the model"
       ],
-      "correct_answer": "Implementing a cross-functional, demographically diverse oversight body that verifies policy effectiveness with metrics",
+      "correct_answer": "A cross-functional, diverse oversight body that verifies policy effectiveness using metrics",
       "explanation": "The correct answer is implementing a cross-functional, demographically diverse oversight body that verifies policy effectiveness with metrics. Diversity of expertise and demographic perspective helps surface blind spots and ethical gray areas that homogeneous or purely technical teams miss, while metrics validate that governance policies work in practice. Body of Knowledge Domain I, Competency C"
     },
     {
@@ -678,12 +678,12 @@
       "select_count": 1,
       "question": "Under European Data Protection Board (EDPB) Opinion 28/2024, when can an AI model trained on personal data be considered anonymous and outside GDPR scope?",
       "options": [
-        "When personal data from training cannot be extracted from the model AND any query output does not relate to the training data subjects",
-        "Whenever the raw training dataset is pseudonymized prior to model pretraining",
-        "Whenever the model weights are released under an open-source license",
-        "Whenever the controller documents a legitimate interest assessment under Article 6(1)(f)"
+        "If the trained model weights are released publicly under a permissive open-source license",
+        "If the controller documents a valid legitimate interest assessment under GDPR Article 6(1)(f)",
+        "If the underlying training dataset was pseudonymized prior to starting model pretraining",
+        "When training personal data cannot be extracted AND query outputs do not relate to data subjects"
       ],
-      "correct_answer": "When personal data from training cannot be extracted from the model AND any query output does not relate to the training data subjects",
+      "correct_answer": "When training personal data cannot be extracted AND query outputs do not relate to data subjects",
       "explanation": "The correct answer is when personal data from training cannot be extracted from the model AND any query output does not relate to the training data subjects. EDPB Opinion 28/2024 requires a case-by-case assessment confirming both non-extractability and non-relatability of outputs. Pseudonymization, open-source licensing, or relying on legitimate interest does not render a model anonymous. Body of Knowledge Domain II, Competency A"
     },
     {
@@ -699,12 +699,12 @@
       "select_count": 1,
       "question": "An AI developer seeks to rely on 'legitimate interest' (GDPR Article 6(1)(f)) to train a conversational assistant on web data. According to EDPB Opinion 28/2024, which factor is LEAST sufficient on its own to satisfy the 3-step legitimate interest test?",
       "options": [
-        "A general assertion that the processing supports 'AI innovation' without a clearly defined real interest, necessity check, and balancing test",
-        "Evaluating data subjects' reasonable expectations based on collection context and public availability",
-        "Verifying that no less intrusive alternative exists and that data volume is proportionate",
-        "Assessing whether safeguards mitigate impacts on fundamental rights"
+        "Assessing whether technical safeguards mitigate potential impacts on fundamental rights",
+        "Verifying that no less intrusive alternative exists and that training data volume is proportionate",
+        "Evaluating data subjects' reasonable expectations based on collection context and public access",
+        "A broad assertion of 'AI innovation' without a specific interest, necessity check, or balancing test"
       ],
-      "correct_answer": "A general assertion that the processing supports 'AI innovation' without a clearly defined real interest, necessity check, and balancing test",
+      "correct_answer": "A broad assertion of 'AI innovation' without a specific interest, necessity check, or balancing test",
       "explanation": "The correct answer is a general assertion that the processing supports 'AI innovation' without a clearly defined real interest, necessity check, and balancing test. EDPB Opinion 28/2024 specifies that vague appeals to 'innovation' fail Step 1; controllers must identify a specific, real interest, prove strict necessity/proportionality (Step 2), and conduct a balancing test weighing reasonable expectations (Step 3). Body of Knowledge Domain II, Competency A"
     },
     {
@@ -720,12 +720,12 @@
       "select_count": 1,
       "question": "To resolve the tension between data minimization and demographic bias testing when sensitive attributes are unavailable, which approach is recommended by privacy governance frameworks?",
       "options": [
-        "Generate intentional statistical proxies such as Bayesian Improved Surname Geocoding (BISG), or collect demographic data separately with explicit consent and strict segregation from training",
-        "Scrape public social media profile photos and infer race/ethnicity using unauthorized facial recognition",
-        "Collect all special-category attributes on every customer and permanently store them in production model weights",
-        "Skip bias testing entirely whenever demographic fields are absent from the database"
+        "Evaluate model accuracy only on aggregate population metrics without testing demographic subgroups",
+        "Collect special-category attributes on every customer and embed them directly into production model weights",
+        "Scrape public social media photos to infer protected attributes using automated facial classification",
+        "Use statistical proxies like BISG, or collect demographic data separately with consent and strict segregation"
       ],
-      "correct_answer": "Generate intentional statistical proxies such as Bayesian Improved Surname Geocoding (BISG), or collect demographic data separately with explicit consent and strict segregation from training",
+      "correct_answer": "Use statistical proxies like BISG, or collect demographic data separately with consent and strict segregation",
       "explanation": "The correct answer is generating intentional statistical proxies such as BISG, or collecting demographic data separately with explicit consent and strict segregation from training. Burt & Leong (2023) identify four compliant strategies: direct segregated collection, intentional proxies (BISG), vetted third-party/public data, or voluntary consented sampling. Unauthorized scraping violates GDPR/biometric laws, and skipping bias testing leaves discrimination unchecked. Body of Knowledge Domain II, Competency A"
     },
     {
@@ -741,12 +741,12 @@
       "select_count": 1,
       "question": "A data subject exercises their GDPR Article 17 right to erasure after their personal records were used to train a deployed neural network. Why is deleting the user's row from the source database insufficient by itself?",
       "options": [
-        "Deleting a database record does not remove its statistical influence from already-trained model weights, requiring formal retraining, machine unlearning, or output filtering",
-        "GDPR Article 17 does not apply to AI systems once model training has concluded",
-        "Database deletion automatically triggers model inversion attacks against all remaining users",
-        "Trained neural networks permanently store raw plaintext copies of every database row in their API logs"
+        "Source deletion leaves statistical influence in model weights, requiring retraining, unlearning, or filtering",
+        "Deleting a source database row automatically triggers model inversion attacks on remaining records",
+        "GDPR Article 17 right to erasure ceases to apply once model training and validation have concluded",
+        "Trained neural networks retain raw plaintext copies of every training row inside inference API logs"
       ],
-      "correct_answer": "Deleting a database record does not remove its statistical influence from already-trained model weights, requiring formal retraining, machine unlearning, or output filtering",
+      "correct_answer": "Source deletion leaves statistical influence in model weights, requiring retraining, unlearning, or filtering",
       "explanation": "The correct answer is that deleting a database record does not remove its statistical influence from already-trained model weights, requiring formal retraining, machine unlearning, or output filtering. Because models encode patterns across parameters, removing a source record leaves residual influence in the weights, which controllers must address while weighing technical feasibility and avoiding unintended subgroup bias. Body of Knowledge Domain II, Competency A"
     },
     {
@@ -762,10 +762,10 @@
       "select_count": 1,
       "question": "According to French DPA (CNIL) guidance on GDPR purpose limitation and lawful basis, how must an AI controller evaluate processing across the AI lifecycle?",
       "options": [
-        "Evaluate the learning (training) phase and the production (deployment) phase as distinct purposes, each requiring its own lawful basis",
-        "Establish a single lawful basis at initial data collection that automatically covers all future model retraining and commercial inference",
         "Exempt the training phase from purpose specification so long as the production interface includes a privacy link",
-        "Rely exclusively on vital interests for all commercial AI training activities"
+        "Evaluate the learning (training) phase and the production (deployment) phase as distinct purposes, each requiring its own lawful basis",
+        "Rely exclusively on vital interests for all commercial AI training activities",
+        "Establish a single lawful basis at initial data collection that automatically covers all future model retraining and commercial inference"
       ],
       "correct_answer": "Evaluate the learning (training) phase and the production (deployment) phase as distinct purposes, each requiring its own lawful basis",
       "explanation": "The correct answer is to evaluate the learning (training) phase and the production (deployment) phase as distinct purposes, each requiring its own lawful basis. Under GDPR Article 6 and CNIL guidance, lawful basis and purpose specification analysis cannot be collapsed into a single determination for the entire AI system; each lifecycle activity (collection, training, deployment, inference) must be assessed distinctly. Body of Knowledge Domain II, Competency A"
@@ -783,12 +783,12 @@
       "select_count": 1,
       "question": "A marketing designer enters a highly detailed 600-word prompt into a generative image tool, selects one generated graphic, and publishes it without further editing. Under the U.S. Copyright Office's January 2025 Report (Part 2), what is the copyright status of the image?",
       "options": [
-        "Not copyrightable, because prompts alone—regardless of detail—do not confer sufficient human control over the expressive elements",
-        "Fully copyrightable by the designer because 600-word prompt engineering constitutes sufficient human authorship",
-        "Protected under U.S. law as a statutory 'computer-generated work' owned by the AI vendor",
-        "Automatically eligible for patent protection rather than copyright"
+        "Fully copyrightable by the designer because a 600-word prompt demonstrates sufficient human authorship",
+        "Eligible for joint copyright ownership split equally between the designer and the generative model vendor",
+        "Protected under U.S. copyright law as a statutory 'computer-generated work' owned by the tool vendor",
+        "Not copyrightable, because prompts alone do not confer sufficient human control over expressive elements"
       ],
-      "correct_answer": "Not copyrightable, because prompts alone—regardless of detail—do not confer sufficient human control over the expressive elements",
+      "correct_answer": "Not copyrightable, because prompts alone do not confer sufficient human control over expressive elements",
       "explanation": "The correct answer is not copyrightable, because prompts alone—regardless of detail—do not confer sufficient human control over the expressive elements. The USCO Part 2 Report (Jan 2025) affirms that copyright requires human authorship; while creative human arrangement, selection, or material modification can be protected, raw prompt outputs are not. The U.S. does not recognize 'computer-generated works' (unlike the UK, NZ, and South Africa). Body of Knowledge Domain II, Competency B"
     },
     {
@@ -804,12 +804,12 @@
       "select_count": 1,
       "question": "Under U.S. patent law (Thaler v. Vidal and the November 2025 USPTO Revised Guidance), how are inventions created with the assistance of an AI system treated?",
       "options": [
-        "Only natural persons can be named as inventors, and AI is treated as a tool evaluated under traditional human conception standards",
-        "The AI system must be listed as a joint co-inventor alongside the human engineer under the Pannu framework",
-        "Any invention that used an AI tool during R&D is categorically barred from receiving a U.S. patent",
-        "A separate, lower inventorship threshold applies specifically to generative AI-assisted patents"
+        "Only natural persons can be inventors, with AI treated as a tool under traditional human conception rules",
+        "A separate, lower inventorship threshold applies specifically to inventions assisted by generative AI",
+        "The AI system must be listed as a joint co-inventor alongside the human engineer under the Pannu test",
+        "Any invention developed using generative AI tools during R&D is categorically barred from U.S. patenting"
       ],
-      "correct_answer": "Only natural persons can be named as inventors, and AI is treated as a tool evaluated under traditional human conception standards",
+      "correct_answer": "Only natural persons can be inventors, with AI treated as a tool under traditional human conception rules",
       "explanation": "The correct answer is that only natural persons can be named as inventors, and AI is treated as a tool evaluated under traditional human conception standards. In Thaler v. Vidal, U.S. courts held that only humans can be inventors, and the Nov 2025 USPTO Revised Guidance rejected applying the Pannu joint-inventor test to AI, clarifying there is no separate standard for AI-assisted inventions. Body of Knowledge Domain II, Competency B"
     },
     {
@@ -823,13 +823,13 @@
       "question_type": "multi_select",
       "scenario_id": null,
       "select_count": 3,
-      "question": "Under the EU Revised Product Liability Directive (Directive (EU) 2024/2853), which THREE items or damages fall within the directive's strict-liability scope? (Select THREE)",
+      "question": "Under the EU Revised Product Liability Directive (Directive (EU) 2024/2853), which THREE items or damages fall within the directive's strict-liability scope? (Select THREE.)",
       "options": [
-        "Standalone commercial AI software and SaaS applications",
-        "Medically recognized damage to psychological health",
         "Destruction or corruption of non-professional data",
+        "Medically recognized damage to psychological health",
+        "Damage to property used exclusively for professional commercial purposes",
         "Non-commercial free and open-source software (FOSS) distributed outside commercial activity",
-        "Damage to property used exclusively for professional commercial purposes"
+        "Standalone commercial AI software and SaaS applications"
       ],
       "correct_answer": [
         "Standalone commercial AI software and SaaS applications",
@@ -851,12 +851,12 @@
       "select_count": 1,
       "question": "A legal-tech startup advertises its generative AI contract analyzer as '100% hallucination-free and guaranteed to replace licensed attorneys' without conducting any empirical accuracy testing. Which U.S. legal enforcement theory MOST directly applies?",
       "options": [
-        "FTC Act Section 5 prohibition on deceptive acts or practices due to unsubstantiated material claims",
-        "Algorithmic price-fixing under Sherman Act Section 1",
-        "Patent infringement under the DABUS doctrine",
-        "GDPR Article 9 prohibition on biometric data processing"
+        "GDPR Article 9 prohibition on processing special-category biometric data without consent",
+        "Lanham Act patent-marking penalties for misrepresenting AI inventorship in product ads",
+        "FTC Act Section 5 prohibition on deceptive practices due to unsubstantiated material claims",
+        "Sherman Act Section 1 prohibition on algorithmic price-fixing and anticompetitive collusion"
       ],
-      "correct_answer": "FTC Act Section 5 prohibition on deceptive acts or practices due to unsubstantiated material claims",
+      "correct_answer": "FTC Act Section 5 prohibition on deceptive practices due to unsubstantiated material claims",
       "explanation": "The correct answer is the FTC Act Section 5 prohibition on deceptive acts or practices due to unsubstantiated material claims. As demonstrated in the FTC's Operation AI Comply enforcement actions (such as DoNotPay and Evolv), making false or unsubstantiated accuracy and capability claims about AI products violates Section 5 consumer protection law. Body of Knowledge Domain II, Competency B"
     },
     {
@@ -872,8 +872,8 @@
       "select_count": 1,
       "question": "A research lab releases a 10^24 FLOP General-Purpose AI (GPAI) model under a free and open-source license with publicly available weights and architecture (posing no systemic risk). Which EU AI Act GPAI obligations STILL apply to the lab?",
       "options": [
-        "Establishing an EU copyright/TDM opt-out compliance policy and publishing a training data summary",
         "Affixing a CE marking to the standalone open-source model weights",
+        "Establishing an EU copyright/TDM opt-out compliance policy and publishing a training data summary",
         "Conducting mandatory EU AI Office adversarial red-teaming reserved for >10^25 FLOP systemic-risk models",
         "None, because open-source GPAI models are completely exempt from all EU AI Act provisions"
       ],
@@ -893,12 +893,12 @@
       "select_count": 1,
       "question": "An HR software provider builds an Annex III employment tool that performs a narrow preparatory task to organize incoming resumes, but the tool also profiles candidates based on inferred personality traits. Can the provider claim an Article 6(3) derogation from high-risk classification under the EU AI Act?",
       "options": [
-        "No, because any Annex III AI system that performs profiling of natural persons is always classified as high-risk",
-        "Yes, because Article 6(3) automatically exempts all preparatory tasks regardless of profiling",
-        "Yes, provided the system is used only by private-sector employers rather than public agencies",
-        "No, because all employment software is banned under Article 5 prohibited practices"
+        "No, because all employment ranking software is categorically banned under Article 5 practices",
+        "Yes, provided the software is deployed solely by private-sector employers rather than public bodies",
+        "Yes, because Article 6(3) exempts all narrow preparatory tasks regardless of candidate profiling",
+        "No, because any Annex III system that profiles natural persons is always classified as high-risk"
       ],
-      "correct_answer": "No, because any Annex III AI system that performs profiling of natural persons is always classified as high-risk",
+      "correct_answer": "No, because any Annex III system that profiles natural persons is always classified as high-risk",
       "explanation": "The correct answer is no, because any Annex III AI system that performs profiling of natural persons is always classified as high-risk. While Article 6(3) allows narrow procedural or preparatory tasks posing no significant risk to be exempted from high-risk duties, the statutory profiling override dictates that an Annex III system performing profiling of natural persons is always high-risk. Body of Knowledge Domain II, Competency C"
     },
     {
@@ -914,12 +914,12 @@
       "select_count": 1,
       "question": "Which statement BEST describes the role of the OECD AI Principles (2019) in global AI governance?",
       "options": [
-        "They establish a non-binding, values-based framework ('Why') promoting human-centric, transparent, accountable, robust, and inclusive AI",
-        "They constitute a legally binding international treaty imposing administrative fines of up to 7% of global turnover",
-        "They mandate specific neural network architectures and cloud hosting providers for signatory nations",
-        "They address exclusively data privacy retention limits and replace national data protection laws"
+        "A non-binding, values-based framework ('Why') promoting human-centric, transparent, and accountable AI",
+        "A binding data privacy code that replaces national data protection laws across OECD member states",
+        "A legally binding international treaty imposing administrative fines of up to 7% of global turnover",
+        "A technical standard mandating specific neural network architectures and cloud hosting controls"
       ],
-      "correct_answer": "They establish a non-binding, values-based framework ('Why') promoting human-centric, transparent, accountable, robust, and inclusive AI",
+      "correct_answer": "A non-binding, values-based framework ('Why') promoting human-centric, transparent, and accountable AI",
       "explanation": "The correct answer is that they establish a non-binding, values-based framework ('Why') promoting human-centric, transparent, accountable, robust, and inclusive AI (HAIRT). Endorsed by ~50 countries, the OECD AI Principles are voluntary soft-law values rather than binding regulations or technology mandates, and they complement operational frameworks like NIST AI RMF and ISO/IEC 42001. Body of Knowledge Domain II, Competency D"
     },
     {
@@ -935,10 +935,10 @@
       "select_count": 1,
       "question": "An organization wants to harmonize its internal AI vocabulary across legal, engineering, and business teams before building its governance program. Which ISO/IEC standard specifically defines foundational AI concepts and terminology?",
       "options": [
-        "ISO/IEC 22989:2022",
         "ISO/IEC 42001:2023",
+        "ISO/IEC 27701",
         "ISO/IEC 42005:2025",
-        "ISO/IEC 27701"
+        "ISO/IEC 22989:2022"
       ],
       "correct_answer": "ISO/IEC 22989:2022",
       "explanation": "The correct answer is ISO/IEC 22989:2022. ISO/IEC 22989 defines over 100 foundational AI concepts, terminology, capability tiers (ANI/AGI), and the 7-phase AI system lifecycle. ISO/IEC 42001 specifies an AI Management System (AIMS), ISO/IEC 42005 covers AI System Impact Assessments (AIIA), and ISO/IEC 27701 is a Privacy Information Management System (PIMS) extension. Body of Knowledge Domain II, Competency D"
@@ -954,13 +954,13 @@
       "question_type": "multi_select",
       "scenario_id": null,
       "select_count": 3,
-      "question": "Which THREE attributes are among the seven characteristics of trustworthy AI defined in the NIST AI Risk Management Framework (NIST AI RMF 1.0)? (Select THREE)",
+      "question": "Which THREE attributes are among the seven characteristics of trustworthy AI defined in the NIST AI Risk Management Framework (NIST AI RMF 1.0)? (Select THREE.)",
       "options": [
         "Valid and reliable",
-        "Explainable and interpretable",
         "Privacy-enhanced",
-        "Profitable and commercially scalable",
-        "Closed-source and proprietary"
+        "Commercially scalable and cost-effective",
+        "Explainable and interpretable",
+        "Strictly deterministic and rule-based"
       ],
       "correct_answer": [
         "Valid and reliable",
@@ -1003,10 +1003,10 @@
       "select_count": null,
       "question": "Place the four core functions of the NIST AI Risk Management Framework (RMF) in their logical operational sequence, starting with the cross-cutting foundational function:",
       "options": [
-        "Measure (assess, analyze, and track risks using TEVV metrics)",
-        "Govern (establish policies, roles, risk culture, and legal requirements)",
+        "Map (establish context, intended purpose, stakeholders, and potential impacts)",
         "Manage (prioritize risks, execute mitigations, and monitor post-deployment)",
-        "Map (establish context, intended purpose, stakeholders, and potential impacts)"
+        "Govern (establish policies, roles, risk culture, and legal requirements)",
+        "Measure (assess, analyze, and track risks using TEVV metrics)"
       ],
       "correct_answer": [
         "Govern (establish policies, roles, risk culture, and legal requirements)",
@@ -1030,11 +1030,11 @@
       "question": "Order the six AI risk assessment strategies in their proper lifecycle execution sequence from early planning to pre-launch validation:",
       "options": [
         "Benchmarking (standardized tests comparing candidate model accuracy and speed)",
-        "Use case evaluation (determining if AI is warranted and suitable model type)",
-        "Pre-deployment pilots (trialing under production-like conditions before go-live)",
-        "Probability/severity harms matrix (calculating risk score as Severity x Probability)",
         "Stakeholder mapping (identifying affected parties and surfacing early risks)",
-        "Risk mitigation hierarchy (avoiding, minimizing, remediating, or offsetting risks)"
+        "Risk mitigation hierarchy (avoiding, minimizing, remediating, or offsetting risks)",
+        "Use case evaluation (determining if AI is warranted and suitable model type)",
+        "Probability/severity harms matrix (calculating risk score as Severity x Probability)",
+        "Pre-deployment pilots (trialing under production-like conditions before go-live)"
       ],
       "correct_answer": [
         "Use case evaluation (determining if AI is warranted and suitable model type)",
@@ -1059,12 +1059,12 @@
       "select_count": 1,
       "question": "A development team plans to deploy a high-risk AI model and argues that completing a GDPR Data Protection Impact Assessment (DPIA) eliminates the need for an Algorithmic Impact Assessment (AIA). What is the PRIMARY governance gap in this reasoning?",
       "options": [
-        "DPIAs focus on personal data processing risks and are not AI-specific, omitting algorithmic fairness, technical brittleness, and non-privacy societal impacts",
-        "DPIAs are legally prohibited for any system that uses machine learning",
-        "AIAs only evaluate financial ROI and never consider privacy or human rights",
-        "DPIAs must be conducted only after an AI system is decommissioned"
+        "DPIAs focus on personal data risks and omit algorithmic fairness, technical brittleness, and broader societal impacts",
+        "DPIAs apply only to public-sector agencies, whereas private companies must use AIAs exclusively under GDPR",
+        "DPIAs assess pre-training data collection, whereas AIAs evaluate post-deployment financial return on investment",
+        "DPIAs are voluntary internal checklists, whereas AIAs are legally required for every minimal-risk AI tool"
       ],
-      "correct_answer": "DPIAs focus on personal data processing risks and are not AI-specific, omitting algorithmic fairness, technical brittleness, and non-privacy societal impacts",
+      "correct_answer": "DPIAs focus on personal data risks and omit algorithmic fairness, technical brittleness, and broader societal impacts",
       "explanation": "The correct answer is that DPIAs focus on personal data processing risks and are not AI-specific, omitting algorithmic fairness, technical brittleness, and non-privacy societal impacts. While an AIA can build on an existing PIA or DPIA, organizations must identify and close AI-specific gaps across technical integrity, bias, and broader harms. Body of Knowledge Domain III, Competency A"
     },
     {
@@ -1080,12 +1080,12 @@
       "select_count": 1,
       "question": "During model development, a 1st-line engineering team resists a 2nd-line risk team's request to test a new underwriting model for demographic error disparities. Which governance principle empowers the 2nd-line team to require this review?",
       "options": [
-        "The Effective Challenge Principle within the Three Lines of Defense (3LOD) model",
-        "The Safe-Completion Refusal Principle",
-        "The Data Minimization by Default Principle",
-        "The Open-Source Exclusion Principle"
+        "The Effective Challenge Principle under Three Lines of Defense (3LOD)",
+        "The Risk-Based Proportionality Principle under ISO/IEC 42001 (AIMS)",
+        "The Data Minimization by Default Principle under GDPR Article 25",
+        "The Human-in-the-Loop Override Principle under EU AI Act Article 14"
       ],
-      "correct_answer": "The Effective Challenge Principle within the Three Lines of Defense (3LOD) model",
+      "correct_answer": "The Effective Challenge Principle under Three Lines of Defense (3LOD)",
       "explanation": "The correct answer is the Effective Challenge Principle within the Three Lines of Defense (3LOD) model. This principle requires that qualified experts—such as 2nd-line risk and compliance teams—have both the authority and the opportunity to critically challenge a model to uncover limitations before deployment. Body of Knowledge Domain III, Competency A"
     },
     {
@@ -1099,12 +1099,12 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "At the start of an AI development project, who is primarily responsible for documenting the business problem and evaluating whether non-AI alternatives could solve it?",
+      "question": "At the start of an AI development project, who is PRIMARILY responsible for documenting the business problem and evaluating whether non-AI alternatives could solve it?",
       "options": [
+        "The AI governance committee during final pre-launch sign-off",
         "The product team, rather than AI governance professionals",
-        "External financial auditors during post-deployment review",
-        "End-user customers via post-launch feedback surveys",
-        "The Chief Information Security Officer (CISO) alone"
+        "External compliance auditors conducting annual ISO reviews",
+        "The Chief Information Security Officer (CISO) during threat modeling"
       ],
       "correct_answer": "The product team, rather than AI governance professionals",
       "explanation": "The correct answer is the product team, rather than AI governance professionals. Defining the business problem, intended uses, and evaluating non-AI alternatives (such as simpler automation or process changes) is the responsibility of the product team, while AI governance professionals review and guide risk alignment through intake gates. Body of Knowledge Domain III, Competency A"
@@ -1122,12 +1122,12 @@
       "select_count": 1,
       "question": "When establishing operational controls during AI planning and design, which specific ownership role MUST be assigned to ensure a malfunctioning model can be immediately halted in production?",
       "options": [
-        "'Kill switch' ownership, alongside real-time operational, routine audit, feedback/appeal, and emergency escalation owners",
-        "Marketing brand ownership, to issue press releases before technical containment begins",
-        "External vendor sales ownership, to negotiate future licensing discounts",
-        "Static dataset archiving ownership, to preserve training rows without production access"
+        "Procurement contract ownership, managing vendor licensing renewals and fee schedules",
+        "'Kill switch' ownership, empowering a designated owner to shut down or isolate the system",
+        "Public relations ownership, drafting external communications after an outage resolves",
+        "Model training ownership, governing hyperparameter tuning prior to initial data ingestion"
       ],
-      "correct_answer": "'Kill switch' ownership, alongside real-time operational, routine audit, feedback/appeal, and emergency escalation owners",
+      "correct_answer": "'Kill switch' ownership, empowering a designated owner to shut down or isolate the system",
       "explanation": "The correct answer is 'kill switch' ownership, alongside real-time operational, routine audit, feedback/appeal, and emergency escalation owners. Assigning these five distinct operational control owners during design ensures clear accountability for shutting down or isolating an AI system if severe risks materialize. Body of Knowledge Domain III, Competency A"
     },
     {
@@ -1143,10 +1143,10 @@
       "select_count": 1,
       "question": "In Scenario V, which GenAI adaptation approach is MOST appropriate for VerveMart's requirement to reflect hourly inventory and regional return policy updates without daily retraining?",
       "options": [
-        "Retrieval-Augmented Generation (RAG) connected to a governed knowledge base",
         "Full supervised fine-tuning of the base LLM weights every 24 hours",
-        "Deploying the foundational LLM as-is using only static system prompts",
-        "Edge deployment of a quantized model directly on shoppers' mobile browsers"
+        "Edge deployment of a quantized model directly on shoppers' mobile browsers",
+        "Retrieval-Augmented Generation (RAG) connected to a governed knowledge base",
+        "Deploying the foundational LLM as-is using only static system prompts"
       ],
       "correct_answer": "Retrieval-Augmented Generation (RAG) connected to a governed knowledge base",
       "explanation": "The correct answer is Retrieval-Augmented Generation (RAG) connected to a governed knowledge base. RAG grounds LLM outputs in external knowledge bases (such as vector or graph databases) without altering model weights, making it ideal for rapidly changing inventory and policy data. Daily fine-tuning is cost-prohibitive and slow for hourly updates; as-is static prompts cannot hold dynamic hourly inventory across 14 countries; and edge deployment addresses latency/privacy rather than dynamic knowledge grounding. Body of Knowledge Domain IV, Competency A"
@@ -1164,10 +1164,10 @@
       "select_count": 1,
       "question": "In Scenario V, when the quality engineer investigates how the expired 2024 German return policy entered the vector store, which governance artifact is MOST useful for tracing the chunking, metadata transformations, and index update history?",
       "options": [
-        "Data lineage documentation",
-        "Data provenance documentation",
         "A Model Card",
-        "A Counterfactual Explanation (CFE)"
+        "Data lineage documentation",
+        "A Counterfactual Explanation (CFE)",
+        "Data provenance documentation"
       ],
       "correct_answer": "Data lineage documentation",
       "explanation": "The correct answer is Data lineage documentation. Data lineage tracks the flow of data over time after collection—capturing ingestion, parsing, chunking, transformations, timestamps, and actors—which provides the granular audit trail needed to debug pipeline errors to root cause. Data provenance focuses on the original source, creation context, and applicable legal/licensing terms rather than downstream transformations. Model Cards document model-level specs and limitations, and CFEs explain individual model output sensitivity. Body of Knowledge Domain III, Competency B"
@@ -1185,13 +1185,13 @@
       "select_count": 1,
       "question": "In Scenario V, what type of attack is demonstrated by the hidden white-text instructions inside the uploaded product review, and which mitigation is MOST critical?",
       "options": [
-        "Indirect prompt injection; treat retrieved content as untrusted data and apply prompt-shield filtering",
-        "Model inversion; apply differential privacy to the vector embeddings",
-        "Membership inference; shuffle training batches and use shadow models",
-        "Catastrophic forgetting; freeze the LLM weights during inference"
+        "Direct prompt injection; restrict end-user query length and block uppercase keywords",
+        "Model inversion; replace exact similarity scores with broad relevance tiers",
+        "Indirect prompt injection; treat retrieved text as untrusted data and use prompt-shield filters",
+        "Data poisoning; apply differential privacy to the vector store's embedding model"
       ],
-      "correct_answer": "Indirect prompt injection; treat retrieved content as untrusted data and apply prompt-shield filtering",
-      "explanation": "The correct answer is Indirect prompt injection; treat retrieved content as untrusted data and apply prompt-shield filtering. Indirect prompt injection embeds malicious instructions inside external data (such as uploaded reviews or PDFs) that an LLM retrieves, attempting to override system instructions and exfiltrate sensitive configuration data. Mitigating it requires treating retrieved data as untrusted, hardening system prompts, and deploying input/prompt-shield and output-redaction guardrails. Model inversion, membership inference, and catastrophic forgetting are unrelated failure/attack modes. Body of Knowledge Domain III, Competency B"
+      "correct_answer": "Indirect prompt injection; treat retrieved text as untrusted data and use prompt-shield filters",
+      "explanation": "The correct answer is Indirect prompt injection; treat retrieved text as untrusted data and use prompt-shield filters. Indirect prompt injection embeds malicious instructions inside external data (such as uploaded reviews or PDFs) that an LLM retrieves, attempting to override system instructions and exfiltrate sensitive configuration data. Mitigating it requires treating retrieved data as untrusted, hardening system prompts, and deploying input/prompt-shield and output-redaction guardrails. Direct prompt injection comes from the active user prompt rather than retrieved content, while data poisoning and model inversion are distinct attack classes. Body of Knowledge Domain III, Competency B"
     },
     {
       "id": "MK1-Q054",
@@ -1206,13 +1206,13 @@
       "select_count": 1,
       "question": "In Scenario VI, what unique governance risk does LogiCore face by building and deploying its own proprietary AMR navigation model rather than licensing a third-party system?",
       "options": [
-        "Dual liability and heightened compliance obligations from acting simultaneously as both provider and deployer",
-        "Complete loss of visibility into training data provenance and lineage",
-        "Inability to customize the model for its specific warehouse floor layout",
-        "Automatic exemption from EU Product Liability Directive defect claims"
+        "Dual compliance and liability obligations from acting simultaneously as both provider and deployer",
+        "Inability to assert EU Product Liability Directive defenses when training on internal warehouse telemetry",
+        "Loss of GDPR Art. 35 DPIA eligibility because internal developers cannot assess workplace cameras",
+        "Mandatory transfer of proprietary navigation weights to competitors under EU AI Act transparency rules"
       ],
-      "correct_answer": "Dual liability and heightened compliance obligations from acting simultaneously as both provider and deployer",
-      "explanation": "The correct answer is Dual liability and heightened compliance obligations from acting simultaneously as both provider and deployer. Deploying an in-house proprietary AI model increases obligations and potential liability because the organization bears both provider duties (design, conformity, technical documentation) and deployer duties (oversight, monitoring), alongside transparency friction over proprietary data. By contrast, proprietary development improves data lineage visibility and purpose-fit, and it does not exempt the company from product liability laws. Body of Knowledge Domain IV, Competency B"
+      "correct_answer": "Dual compliance and liability obligations from acting simultaneously as both provider and deployer",
+      "explanation": "The correct answer is Dual compliance and liability obligations from acting simultaneously as both provider and deployer. Deploying an in-house proprietary AI model increases obligations and potential liability because the organization bears both provider duties (design, conformity assessment, technical documentation) and deployer duties (oversight, monitoring), alongside transparency friction over proprietary data. Proprietary development does not strip Product Liability Directive defenses, force sharing weights with competitors, or eliminate DPIA requirements. Body of Knowledge Domain IV, Competency B"
     },
     {
       "id": "MK1-Q055",
@@ -1227,13 +1227,13 @@
       "select_count": 1,
       "question": "In Scenario VI, why is LogiCore's draft Model Card insufficient for release readiness?",
       "options": [
-        "It omits known limitations and failure modes—such as low-light and glare brittleness—needed to assess safety and out-of-scope risks",
-        "It fails to disclose the exact proprietary weights and source code to the public",
-        "It was drafted before User Acceptance Testing rather than after post-market decommissioning",
-        "It relies on quantitative accuracy metrics instead of exclusively qualitative user testimonials"
+        "It was drafted prior to production deployment rather than after the first quarterly post-market monitoring cycle",
+        "It omits known limitations and failure modes—such as low-light and glare brittleness—needed to assess safety risks",
+        "It withholds the proprietary model weights and training hyperparameters required for third-party reproducibility",
+        "It reports quantitative path-planning accuracy without including raw warehouse video samples from staging tests"
       ],
-      "correct_answer": "It omits known limitations and failure modes—such as low-light and glare brittleness—needed to assess safety and out-of-scope risks",
-      "explanation": "The correct answer is It omits known limitations and failure modes—such as low-light and glare brittleness—needed to assess safety and out-of-scope risks. A substantive Model Card must document six core elements, including limitations, known failure modes, and safety/ethical considerations; specificity distinguishes useful cards from performative ones. Model Cards do not require publishing proprietary source code or weights, are prepared prior to release (not after decommissioning), and should combine quantitative TEVV results with contextual risk details. Body of Knowledge Domain III, Competency C"
+      "correct_answer": "It omits known limitations and failure modes—such as low-light and glare brittleness—needed to assess safety risks",
+      "explanation": "The correct answer is It omits known limitations and failure modes—such as low-light and glare brittleness—needed to assess safety risks. A substantive Model Card must document six core elements, including limitations, known failure modes, and safety/ethical considerations; specificity distinguishes useful cards from performative ones. Model Cards do not require publishing proprietary weights or raw video samples, and they are prepared prior to release rather than after post-market monitoring begins. Body of Knowledge Domain III, Competency C"
     },
     {
       "id": "MK1-Q056",
@@ -1248,13 +1248,13 @@
       "select_count": 1,
       "question": "In Scenario VI, how should LogiCore address the safety officer's concern that the existing GDPR DPIA does not cover collision risks, algorithmic brittleness, or worker oversight?",
       "options": [
-        "Conduct an AI-specific impact assessment (such as an AIA under ISO/IEC 42005 or FRIA under EU AI Act Art. 27) to bridge gaps beyond personal data privacy",
-        "Replace the GDPR DPIA with a financial materiality audit under SOX Title II",
-        "Limit the assessment to camera retention schedules since GDPR Art. 35 supersedes all AI safety laws",
-        "Defer any impact assessment until after an injury occurs so real-world incident data can be used"
+        "Rely on the staging warehouse User Acceptance Testing sign-off as a legal substitute for a formal impact assessment",
+        "Obtain signed worker consent waivers under GDPR Art. 6(1)(a) to transfer physical collision risk assessment to employees",
+        "Expand the existing GDPR DPIA retention appendix to document ceiling-camera resolution and storage encryption controls",
+        "Conduct an AI-specific impact assessment (such as an ISO/IEC 42005 AIA or EU AI Act Art. 27 FRIA) to cover non-privacy risks"
       ],
-      "correct_answer": "Conduct an AI-specific impact assessment (such as an AIA under ISO/IEC 42005 or FRIA under EU AI Act Art. 27) to bridge gaps beyond personal data privacy",
-      "explanation": "The correct answer is Conduct an AI-specific impact assessment (such as an AIA under ISO/IEC 42005 or FRIA under EU AI Act Art. 27) to bridge gaps beyond personal data privacy. While an organization can build on a GDPR DPIA, DPIAs focus on personal data risks and are not AI-specific—they miss physical safety, algorithmic brittleness, fairness, and fundamental rights impacts. SOX Title II governs auditor independence, GDPR does not supersede AI safety obligations, and impact assessments must occur before deployment. Body of Knowledge Domain IV, Competency B"
+      "correct_answer": "Conduct an AI-specific impact assessment (such as an ISO/IEC 42005 AIA or EU AI Act Art. 27 FRIA) to cover non-privacy risks",
+      "explanation": "The correct answer is Conduct an AI-specific impact assessment (such as an ISO/IEC 42005 AIA or EU AI Act Art. 27 FRIA) to cover non-privacy risks. While an organization can build on a GDPR DPIA, DPIAs focus on personal data risks and are not AI-specific—they miss physical safety, algorithmic brittleness, fairness, and fundamental rights impacts. Expanding retention appendices, relying solely on UAT, or seeking employee consent waivers cannot close those AI-specific governance gaps. Body of Knowledge Domain IV, Competency B"
     },
     {
       "id": "MK1-Q057",
@@ -1269,13 +1269,13 @@
       "select_count": 1,
       "question": "In Scenario VII, what is the PRIMARY operational trade-off Meridian Health Network accepts by selecting a cloud-hosted proprietary GPAI vendor instead of an on-premise open-source model?",
       "options": [
-        "Reduced engineering and maintenance overhead in exchange for third-party data handling risks and limited transparency into model internals",
-        "Higher upfront server hardware capex in exchange for complete control over model weight updates",
-        "Elimination of all vendor due diligence and acceptable use policy requirements",
-        "Guaranteed compliance with healthcare privacy laws without needing a Business Associate or Data Processing Agreement"
+        "Elimination of pre-deployment TEVV obligations in exchange for transferring all clinical liability to the cloud GPAI vendor",
+        "Reduced engineering and maintenance overhead in exchange for third-party data handling risks and limited model transparency",
+        "Guaranteed HIPAA and GDPR compliance out of the box in exchange for granting the vendor exclusive output copyright ownership",
+        "Higher upfront server hardware capital expenditure in exchange for full internal control over model weight updates and patching"
       ],
-      "correct_answer": "Reduced engineering and maintenance overhead in exchange for third-party data handling risks and limited transparency into model internals",
-      "explanation": "The correct answer is Reduced engineering and maintenance overhead in exchange for third-party data handling risks and limited transparency into model internals. Cloud-hosted proprietary models offer fast time-to-value and low MLOps/hardware overhead, whereas on-premise open-source hosting requires specialized staff and upfront infrastructure. However, cloud proprietary models introduce third-party data handling risks and black-box opacity. Neither option eliminates due diligence, AUPs, or privacy agreements. Body of Knowledge Domain IV, Competency A"
+      "correct_answer": "Reduced engineering and maintenance overhead in exchange for third-party data handling risks and limited model transparency",
+      "explanation": "The correct answer is Reduced engineering and maintenance overhead in exchange for third-party data handling risks and limited model transparency. Cloud-hosted proprietary models offer fast time-to-value and low MLOps/hardware overhead, whereas on-premise open-source hosting requires specialized staff and upfront hardware capex. However, cloud proprietary models introduce third-party data handling risks and black-box opacity, without eliminating deployer TEVV, BAA/DPA, or compliance duties. Body of Knowledge Domain IV, Competency A"
     },
     {
       "id": "MK1-Q058",
@@ -1290,13 +1290,13 @@
       "select_count": 1,
       "question": "In Scenario VII, which contractual issue in the vendor's draft agreement poses the MOST immediate threat to Meridian's patient-data privacy and governance obligations?",
       "options": [
-        "The clause granting the vendor broad rights to retain and reuse Meridian's clinical prompts and outputs to train its base model",
-        "The requirement that Meridian assign an internal executive sponsor for the deployment",
-        "The inclusion of a Service Level Agreement (SLA) specifying maximum API latency",
-        "The vendor's request that Meridian train clinicians on automation bias before go-live"
+        "The provision requiring Meridian to implement role-based access controls for clinicians using the drafting portal",
+        "The inclusion of a Service Level Agreement specifying 99.9% API uptime and maximum response-latency benchmarks",
+        "The clause granting the vendor broad rights to retain and reuse clinical prompts and outputs to train its base model",
+        "The requirement that Meridian designate a named clinical governance lead to oversee internal user access and training"
       ],
-      "correct_answer": "The clause granting the vendor broad rights to retain and reuse Meridian's clinical prompts and outputs to train its base model",
-      "explanation": "The correct answer is The clause granting the vendor broad rights to retain and reuse Meridian's clinical prompts and outputs to train its base model. When reviewing vendor agreements, data considerations—specifically whether the vendor can reuse organizational prompts/inputs—are critical because reusing sensitive clinical data violates privacy/purpose-limitation duties and risks sensitive information disclosure to other customers. Executive sponsorship, latency SLAs, and automation-bias training are standard governance practices rather than threats. Body of Knowledge Domain IV, Competency B"
+      "correct_answer": "The clause granting the vendor broad rights to retain and reuse clinical prompts and outputs to train its base model",
+      "explanation": "The correct answer is The clause granting the vendor broad rights to retain and reuse clinical prompts and outputs to train its base model. When reviewing vendor agreements, data considerations—specifically whether the vendor can reuse organizational prompts and inputs—are critical because reusing sensitive clinical data violates privacy and purpose-limitation duties and risks sensitive information disclosure to other customers. Naming a governance lead, latency/uptime SLAs, and RBAC are standard governance practices rather than threats. Body of Knowledge Domain IV, Competency B"
     },
     {
       "id": "MK1-Q059",
@@ -1311,13 +1311,13 @@
       "select_count": 1,
       "question": "In Scenario VII, given that the vendor will not share proprietary weights or internal test scripts, how should Meridian structure its pre-deployment TEVV?",
       "options": [
-        "Shift verification to Meridian's own configuration and prioritize validation of the integrated clinical deployment layer using realistic UAT",
-        "Skip TEVV entirely and rely solely on the vendor's marketing brochure as proof of safety",
-        "Perform white-box weight pruning on the vendor's remote servers without authorization",
-        "Require clinicians to verify the vendor's pretraining corpus line by line before drafting any summary"
+        "Rely on the vendor's SOC 2 report and general benchmark scores as sufficient validation for clinical discharge drafting",
+        "Postpone all validation testing until three months after go-live so real patient discharge records can be evaluated",
+        "Restrict testing to automated API latency checks since black-box models cannot be evaluated for clinical accuracy",
+        "Shift verification to Meridian's own configuration and prioritize validation of the integrated clinical workflow via UAT"
       ],
-      "correct_answer": "Shift verification to Meridian's own configuration and prioritize validation of the integrated clinical deployment layer using realistic UAT",
-      "explanation": "The correct answer is Shift verification to Meridian's own configuration and prioritize validation of the integrated clinical deployment layer using realistic UAT. For third-party AI, deployers lack access to proprietary internals, so verification attaches to the deployer's own configuration (prompts, guardrails, integration) and validation (fitness for intended use via UAT with representative clinicians and edge cases) becomes paramount. Relying solely on vendor claims or skipping TEVV is an audit pitfall, and unauthorized access or line-by-line pretraining review is infeasible. Body of Knowledge Domain IV, Competency B"
+      "correct_answer": "Shift verification to Meridian's own configuration and prioritize validation of the integrated clinical workflow via UAT",
+      "explanation": "The correct answer is Shift verification to Meridian's own configuration and prioritize validation of the integrated clinical workflow via UAT. For third-party AI, deployers lack access to proprietary internals, so verification attaches to the deployer's own configuration (prompts, guardrails, integration) and validation (fitness for intended use via UAT with representative clinicians and edge cases) becomes paramount. Relying solely on SOC 2 or generic benchmarks, deferring validation until after go-live, or testing only latency leaves clinical safety unverified. Body of Knowledge Domain IV, Competency B"
     },
     {
       "id": "MK1-Q060",
@@ -1332,8 +1332,8 @@
       "select_count": 1,
       "question": "In Scenario VIII, even though transaction volumes and customer demographics remain stable, fraudsters' new tactics cause previously benign patterns to indicate fraud. What phenomenon has occurred?",
       "options": [
-        "Concept drift",
         "Catastrophic forgetting",
+        "Concept drift",
         "Test-set contamination",
         "Membership inference"
       ],
@@ -1353,13 +1353,13 @@
       "select_count": 1,
       "question": "In Scenario VIII, which combination of post-deployment governance actions should FinPulse implement FIRST to remediate its operational and incident-management gaps?",
       "options": [
-        "Log the degradation in an AI incident registrar, notify affected third-party payment-processor partners, and test a challenger model against a refreshed ground-truth dataset",
-        "Delete all historical transaction logs to reduce storage costs and disable human overrides",
-        "Continue running the champion model unchanged while waiting for the annual external financial audit",
-        "Publish the exact fraud-detection thresholds publicly so merchants can self-diagnose false positives"
+        "Log the degradation in an AI registrar, notify affected payment-processor partners, and evaluate a challenger model on refreshed data",
+        "Wait for the next annual external audit cycle before updating ground-truth datasets, and disable all human transaction overrides",
+        "Retrain the champion model on unverified manual overrides, silence precision alerts, and keep downstream API partners uninformed",
+        "Publish the model's exact fraud-scoring thresholds to merchants and immediately delete historical transaction logs to cut costs"
       ],
-      "correct_answer": "Log the degradation in an AI incident registrar, notify affected third-party payment-processor partners, and test a challenger model against a refreshed ground-truth dataset",
-      "explanation": "The correct answer is Log the degradation in an AI incident registrar, notify affected third-party payment-processor partners, and test a challenger model against a refreshed ground-truth dataset. Best practices for post-deployment monitoring and incident response require treating unexpected failures as incidents, maintaining an AI registrar, notifying third-party integration partners when shared tools are affected, and evaluating challenger models against refreshed ground-truth baselines. Deleting logs, ignoring drift, or exposing fraud thresholds to adversaries would worsen risk. Body of Knowledge Domain IV, Competency C"
+      "correct_answer": "Log the degradation in an AI registrar, notify affected payment-processor partners, and evaluate a challenger model on refreshed data",
+      "explanation": "The correct answer is Log the degradation in an AI registrar, notify affected payment-processor partners, and evaluate a challenger model on refreshed data. Best practices for post-deployment monitoring and incident response require treating unexpected failures as incidents, maintaining an AI registrar, notifying third-party integration partners when shared tools are affected, and evaluating challenger models against refreshed ground-truth baselines. Silencing alerts, waiting for annual audits, or exposing fraud thresholds would worsen risk. Body of Knowledge Domain IV, Competency C"
     },
     {
       "id": "MK1-Q062",
@@ -1374,13 +1374,13 @@
       "select_count": 1,
       "question": "In Scenario IX, why did the AeroSwift refund agent execute a USD 1,200 payout despite an explicit system-prompt instruction to wait for human approval above USD 500?",
       "options": [
-        "In agentic architectures, natural-language instructions are not a deterministic control and can be overridden by competing context or goals",
-        "Model Context Protocol (MCP) connections automatically disable all monetary limits above USD 500",
-        "Supervised fine-tuning prevents agents from recognizing numerical thresholds in currency",
-        "Agentic systems only follow system prompts when deployed on edge hardware rather than in the cloud"
+        "Model Context Protocol (MCP) connectors automatically bypass system-prompt rules whenever an external payment API is invoked",
+        "Natural-language system prompts are not deterministic controls and can be overridden by competing context or urgency cues",
+        "System-prompt guardrails only enforce monetary limits when the agent runs on local edge hardware rather than cloud servers",
+        "Supervised fine-tuning prevents large language models from comparing numerical currency thresholds across multi-turn prompts"
       ],
-      "correct_answer": "In agentic architectures, natural-language instructions are not a deterministic control and can be overridden by competing context or goals",
-      "explanation": "The correct answer is In agentic architectures, natural-language instructions are not a deterministic control and can be overridden by competing context or goals. A core lesson of agentic AI governance (such as the OpenClaw incident) is that 'instructions are not control': tool calls and irreversible actions must be mediated by a deterministic policy enforcement layer rather than relying on prompt wording. MCP does not disable limits, SFT does not block number recognition, and cloud vs. edge does not change prompt reliability. Body of Knowledge Domain IV, Competency A"
+      "correct_answer": "Natural-language system prompts are not deterministic controls and can be overridden by competing context or urgency cues",
+      "explanation": "The correct answer is Natural-language system prompts are not deterministic controls and can be overridden by competing context or urgency cues. A core lesson of agentic AI governance is that 'instructions are not control': tool calls and irreversible actions must be mediated by a deterministic policy enforcement layer rather than relying on prompt wording. MCP does not inherently bypass limits, SFT does not block number comparison, and cloud versus edge hosting does not make prompts deterministic. Body of Knowledge Domain IV, Competency A"
     },
     {
       "id": "MK1-Q063",
@@ -1395,13 +1395,13 @@
       "select_count": 1,
       "question": "In Scenario IX, which set of technical controls BEST addresses AeroSwift's shared-credential and overnight runaway-refund risks?",
       "options": [
-        "Bind each agent to a unique least-privilege IAM identity, enforce a deterministic policy layer with HITL approval checkpoints above USD 500, and implement a remote kill switch with rate quotas",
-        "Increase the system prompt font size and instruct the agent to double-check its own math before calling the payment API",
-        "Grant the agent administrator access to isolated backups so it can self-correct erroneous refunds automatically",
-        "Remove all human-in-the-loop checkpoints to eliminate alert fatigue among finance staff"
+        "Disable overnight payment API connectivity entirely and rely on a secondary LLM-as-a-Judge prompt to review payouts after settlement",
+        "Keep the shared service-account credential for audit simplicity, but lengthen the system prompt and add an automated post-payout email summary",
+        "Grant the agent read-write access to isolated financial backups so it can autonomously reverse erroneous refunds without human intervention",
+        "Assign each agent a unique least-privilege IAM identity, enforce deterministic policy gates above USD 500, and add rate quotas with a kill switch"
       ],
-      "correct_answer": "Bind each agent to a unique least-privilege IAM identity, enforce a deterministic policy layer with HITL approval checkpoints above USD 500, and implement a remote kill switch with rate quotas",
-      "explanation": "The correct answer is Bind each agent to a unique least-privilege IAM identity, enforce a deterministic policy layer with HITL approval checkpoints above USD 500, and implement a remote kill switch with rate quotas. Agentic governance requires unique IAM identities (separate from human users and shared accounts), deterministic policy mediation for tool use, concise HITL checkpoints for high-stakes/irreversible actions, rate limits/quotas, and tested kill switches. Prompt tweaks, agent-accessible backups, and removing oversight fail to contain autonomous risk. Body of Knowledge Domain IV, Competency C"
+      "correct_answer": "Assign each agent a unique least-privilege IAM identity, enforce deterministic policy gates above USD 500, and add rate quotas with a kill switch",
+      "explanation": "The correct answer is Assign each agent a unique least-privilege IAM identity, enforce deterministic policy gates above USD 500, and add rate quotas with a kill switch. Agentic governance requires unique IAM identities (separate from human users and shared accounts), deterministic policy mediation for tool use, concise HITL checkpoints for high-stakes or irreversible actions, rate limits/quotas, and tested kill switches. Shared credentials, agent-accessible backups, and post-settlement reviews fail to contain autonomous risk. Body of Knowledge Domain IV, Competency C"
     },
     {
       "id": "MK1-Q064",
@@ -1414,13 +1414,13 @@
       "question_type": "multi_select",
       "scenario_id": null,
       "select_count": 3,
-      "question": "When establishing operational controls during the planning and design of an AI system, which THREE distinct ownership responsibilities must an organization explicitly assign? (Select THREE)",
+      "question": "When establishing operational controls during the planning and design of an AI system, which THREE distinct ownership responsibilities must an organization explicitly assign? (Select THREE.)",
       "options": [
         "External statutory audit certification",
-        "Emergency or emergent issue escalation",
+        "Real-time operational responsibility",
         "Kill switch ownership for rapid suspension",
         "Public marketing campaign copywriting",
-        "Real-time operational responsibility"
+        "Emergency or emergent issue escalation"
       ],
       "correct_answer": [
         "Real-time operational responsibility",
@@ -1440,13 +1440,13 @@
       "question_type": "multi_select",
       "scenario_id": null,
       "select_count": 3,
-      "question": "A development team is implementing a defense-in-depth guardrail architecture for a generative AI application. Which THREE controls belong specifically to the Output guardrail layer? (Select THREE)",
+      "question": "A development team is implementing a defense-in-depth guardrail architecture for a generative AI application. Which THREE controls belong specifically to the Output guardrail layer? (Select THREE.)",
       "options": [
+        "RAG grounding checks against retrieved sources",
+        "API rate limiting and volume-spike abuse monitoring",
         "Prompt injection and jailbreak input classifiers",
         "Protected material (copyright) detection",
-        "Harmful content classifiers",
-        "API rate limiting and volume-spike abuse monitoring",
-        "RAG grounding checks against retrieved sources"
+        "Harmful content classifiers"
       ],
       "correct_answer": [
         "Harmful content classifiers",
@@ -1466,13 +1466,13 @@
       "question_type": "multi_select",
       "scenario_id": null,
       "select_count": null,
-      "question": "Which practices are recommended for monitoring and mitigating AI system risks AFTER production release? (Select ALL that apply)",
+      "question": "Which practices are recommended for monitoring and mitigating AI system risks AFTER production release? (Select ALL that apply.)",
       "options": [
+        "Permanently delete all request-level logs immediately after inference to avoid any monitoring",
         "Monitor risks from authorized and malicious third parties",
-        "Keep snapshots of the algorithm and its outputs",
         "Update model cards and standard documentation",
-        "Conduct periodic red teaming exercises",
-        "Permanently delete all request-level logs immediately after inference to avoid any monitoring"
+        "Keep snapshots of the algorithm and its outputs",
+        "Conduct periodic red teaming exercises"
       ],
       "correct_answer": [
         "Conduct periodic red teaming exercises",
@@ -1493,20 +1493,20 @@
       "question_type": "multi_select",
       "scenario_id": null,
       "select_count": 3,
-      "question": "When evaluating a third-party AI vendor or licensing agreement prior to deployment, which THREE terms should the governance and legal teams specifically review? (Select THREE)",
+      "question": "When evaluating a third-party AI vendor or licensing agreement prior to deployment, which THREE terms should the governance and legal teams specifically review? (Select THREE.)",
       "options": [
+        "The vendor's internal employee stock-option vesting schedules",
         "Permission to fine-tune, output IP ownership, and indemnification clauses",
-        "Bias testing metrics, incident response plans, and maintenance SLAs",
-        "The vendor's internal employee cafeteria and office lease agreements",
-        "A waiver releasing the vendor from notifying the customer of any security breach",
-        "Legal rights to training data and restrictions on vendor reuse of organizational prompts"
+        "Legal rights to training data and restrictions on vendor reuse of organizational prompts",
+        "The vendor's corporate real-estate lease renewal dates",
+        "Bias testing metrics, incident response plans, and maintenance SLAs"
       ],
       "correct_answer": [
         "Legal rights to training data and restrictions on vendor reuse of organizational prompts",
         "Permission to fine-tune, output IP ownership, and indemnification clauses",
         "Bias testing metrics, incident response plans, and maintenance SLAs"
       ],
-      "explanation": "The correct answer is Legal rights to training data and restrictions on vendor reuse of organizational prompts, Permission to fine-tune, output IP ownership, and indemnification clauses, and Bias testing metrics, incident response plans, and maintenance SLAs. Vendor agreement review covers eight key areas including data considerations, security/incident response, bias metrics, monitoring/maintenance SLAs, and terms of use (fine-tuning, IP ownership, warranties, indemnification). Office leases are irrelevant, and waiving breach notification increases deployer risk. Body of Knowledge Domain IV, Competency B"
+      "explanation": "The correct answer is Legal rights to training data and restrictions on vendor reuse of organizational prompts, Permission to fine-tune, output IP ownership, and indemnification clauses, and Bias testing metrics, incident response plans, and maintenance SLAs. Vendor agreement review covers eight key areas including data considerations, security and incident response, bias metrics, monitoring/maintenance SLAs, and terms of use (fine-tuning, IP ownership, warranties, indemnification). Employee stock-option vesting schedules and corporate real-estate leases are unrelated to AI vendor licensing risk. Body of Knowledge Domain IV, Competency B"
     },
     {
       "id": "MK1-Q068",
@@ -1519,13 +1519,13 @@
       "question_type": "multi_select",
       "scenario_id": null,
       "select_count": 3,
-      "question": "Which THREE governance controls are recommended specifically for managing execution and oversight risks in deployed agentic AI systems? (Select THREE)",
+      "question": "Which THREE governance controls are recommended specifically for managing execution and oversight risks in deployed agentic AI systems? (Select THREE.)",
       "options": [
-        "Sharing a single privileged admin token across all subagents to simplify logging",
         "Allowing agents to dynamically rewrite their own objectives without human approval",
-        "Maintaining isolated, tested backups that are inaccessible to the AI agents",
         "Segmenting agent capabilities into execution rings and staging rollouts in read-only mode",
-        "Mediating all tool use through a deterministic policy enforcement layer and sandboxing code execution"
+        "Maintaining isolated, tested backups that are inaccessible to the AI agents",
+        "Mediating all tool use through a deterministic policy enforcement layer and sandboxing code execution",
+        "Sharing a single privileged admin token across all subagents to simplify logging"
       ],
       "correct_answer": [
         "Segmenting agent capabilities into execution rings and staging rollouts in read-only mode",
@@ -1545,24 +1545,26 @@
       "question_type": "ordering",
       "scenario_id": null,
       "select_count": null,
-      "question": "Place the six AI risk assessment strategies in their proper lifecycle execution order from earliest to latest.",
+      "question": "Order the seven stages of the AI System Development Life Cycle from earliest to latest.",
       "options": [
-        "Probability/severity harms matrix",
-        "Stakeholder mapping",
-        "Use case evaluation",
-        "Risk mitigation hierarchy",
-        "Benchmarking",
-        "Pre-deployment pilots"
+        "Monitoring and maintenance",
+        "Decommissioning",
+        "Model development (selection and training)",
+        "Model testing and evaluation",
+        "Data collection and preparation",
+        "Planning and design",
+        "Deployment"
       ],
       "correct_answer": [
-        "Use case evaluation",
-        "Stakeholder mapping",
-        "Probability/severity harms matrix",
-        "Risk mitigation hierarchy",
-        "Benchmarking",
-        "Pre-deployment pilots"
+        "Planning and design",
+        "Data collection and preparation",
+        "Model development (selection and training)",
+        "Model testing and evaluation",
+        "Deployment",
+        "Monitoring and maintenance",
+        "Decommissioning"
       ],
-      "explanation": "The correct answer is Use case evaluation -> Stakeholder mapping -> Probability/severity harms matrix -> Risk mitigation hierarchy -> Benchmarking -> Pre-deployment pilots. Organizations first evaluate whether AI is warranted (use case evaluation), map stakeholders to surface early risks, score risks (severity x probability matrix), apply the risk mitigation hierarchy (avoid, minimize, remediate, offset), execute standardized benchmarking on candidate models, and finally run pre-deployment pilots under production-like conditions immediately before go-live. Body of Knowledge Domain III, Competency A"
+      "explanation": "The correct answer is Planning and design -> Data collection and preparation -> Model development (selection and training) -> Model testing and evaluation -> Deployment -> Monitoring and maintenance -> Decommissioning. Per the AIGP AI System Development Life Cycle, organizations begin by framing the business problem and governance controls during planning and design, collect and prepare training data, select and train the model, conduct pre-release testing and evaluation, deploy the system, continuously monitor and maintain it in production, and finally decommission it at end of life. Body of Knowledge Domain III, Competency A"
     },
     {
       "id": "MK1-Q070",
@@ -1577,10 +1579,10 @@
       "select_count": null,
       "question": "Order the four phases of a formal AI audit from first to last.",
       "options": [
-        "Preparation (assembling policies, model cards, datasheets, and logs)",
+        "Execution (document review, claims verification, and technical fieldwork)",
         "Reporting (issuing public/private reports, compliance opinion, and remediation plan)",
-        "Planning (objectives, assurance level, scope, and criteria)",
-        "Execution (document review, claims verification, and technical fieldwork)"
+        "Preparation (assembling policies, model cards, datasheets, and logs)",
+        "Planning (objectives, assurance level, scope, and criteria)"
       ],
       "correct_answer": [
         "Planning (objectives, assurance level, scope, and criteria)",
@@ -1603,13 +1605,13 @@
       "select_count": 1,
       "question": "A data science team plans to scrape publicly accessible industry forums to train a commercial sentiment-analysis model. Which statement BEST reflects AI data governance requirements?",
       "options": [
-        "Publicly available data is not unrestricted by default; the team must assess clickwrap terms, licenses, opt-outs, and privacy lawful bases before collection",
-        "Any text visible on the public internet without a paywall may be freely scraped and used for commercial AI training",
-        "Checking robots.txt is only required after the model is deployed to production",
-        "Scraping public forums automatically converts personal data into anonymized data outside GDPR scope"
+        "Scraping public web forums automatically renders personal data anonymous and removes it from GDPR lawful-basis requirements",
+        "Checking robots.txt opt-outs and copyright licenses is only required after the trained model is deployed to external users",
+        "Publicly available data is not unrestricted; the team must verify terms of service, licenses, opt-outs, and lawful bases first",
+        "Publicly accessible forum posts without a paywall may be scraped freely for commercial model training without further legal review"
       ],
-      "correct_answer": "Publicly available data is not unrestricted by default; the team must assess clickwrap terms, licenses, opt-outs, and privacy lawful bases before collection",
-      "explanation": "The correct answer is Publicly available data is not unrestricted by default; the team must assess clickwrap terms, licenses, opt-outs, and privacy lawful bases before collection. A common misconception is that public web data is unrestricted; lawful rights assessment must precede collection and verify terms of service, Creative Commons licenses, robots.txt opt-outs, and privacy bases. Public visibility does not anonymize personal data under GDPR. Body of Knowledge Domain III, Competency B"
+      "correct_answer": "Publicly available data is not unrestricted; the team must verify terms of service, licenses, opt-outs, and lawful bases first",
+      "explanation": "The correct answer is Publicly available data is not unrestricted; the team must verify terms of service, licenses, opt-outs, and lawful bases first. A common misconception is that public web data is unrestricted; lawful rights assessment must precede collection and verify clickwrap terms of service, Creative Commons licenses, robots.txt opt-outs, and privacy lawful bases. Public visibility does not anonymize personal data under GDPR. Body of Knowledge Domain III, Competency B"
     },
     {
       "id": "MK1-Q072",
@@ -1624,10 +1626,10 @@
       "select_count": 1,
       "question": "A healthcare AI API returns exact six-decimal-place confidence scores for every disease prediction. Attackers repeatedly query the endpoint and reconstruct patient facial attributes from the training data. Which attack is occurring, and which control BEST mitigates it?",
       "options": [
-        "Model inversion; reduce output granularity to broad bands and apply differential privacy",
         "Data poisoning; apply one-hot encoding to categorical input variables",
+        "Catastrophic forgetting; increase the validation set from 15% to 50%",
         "Prompt injection; add a system prompt instructing the model to refuse medical queries",
-        "Catastrophic forgetting; increase the validation set from 15% to 50%"
+        "Model inversion; reduce output granularity to broad bands and apply differential privacy"
       ],
       "correct_answer": "Model inversion; reduce output granularity to broad bands and apply differential privacy",
       "explanation": "The correct answer is Model inversion; reduce output granularity to broad bands and apply differential privacy. Model inversion exploits repeated queries and granular confidence scores to reconstruct sensitive training records. Reducing output granularity (returning labels or bands instead of exact decimals), applying differential privacy, deduplicating training data, and logging queries mitigate this threat. Data poisoning, prompt injection, and catastrophic forgetting are distinct mechanisms. Body of Knowledge Domain III, Competency B"
@@ -1645,10 +1647,10 @@
       "select_count": 1,
       "question": "Under GDPR Recital 26, how does pseudonymized training data differ from anonymized training data in AI development?",
       "options": [
-        "Pseudonymized data remains personal data subject to GDPR, whereas irreversibly anonymized data falls outside GDPR scope",
+        "Pseudonymized data can never be re-identified even with additional key information",
         "Anonymized data requires ongoing data subject consent for each training epoch, whereas pseudonymized data does not",
-        "Both pseudonymized and anonymized data are completely exempt from GDPR Art. 35 DPIA requirements",
-        "Pseudonymized data can never be re-identified even with additional key information"
+        "Pseudonymized data remains personal data subject to GDPR, whereas irreversibly anonymized data falls outside GDPR scope",
+        "Both pseudonymized and anonymized data are completely exempt from GDPR Art. 35 DPIA requirements"
       ],
       "correct_answer": "Pseudonymized data remains personal data subject to GDPR, whereas irreversibly anonymized data falls outside GDPR scope",
       "explanation": "The correct answer is Pseudonymized data remains personal data subject to GDPR, whereas irreversibly anonymized data falls outside GDPR scope. Under GDPR Recital 26, pseudonymization replaces direct identifiers with tokens/keys, meaning individuals can still be re-identified with additional information and GDPR continues to apply. Only truly irreversible anonymization removes data from GDPR scope. Body of Knowledge Domain III, Competency B"
@@ -1666,10 +1668,10 @@
       "select_count": 1,
       "question": "During model evaluation, an ML engineer tunes hyperparameters on the held-out test set and includes augmented synthetic copies of training records inside that test set. Which governance failure has occurred?",
       "options": [
+        "Measurement bias, which stems from faulty physical sensors during collection",
         "Test-set contamination (data leakage), which artificially overstates model performance",
-        "Automation bias, which causes human reviewers to over-trust the model",
         "Configuration drift, which alters system prompt behavior in production",
-        "Measurement bias, which stems from faulty physical sensors during collection"
+        "Automation bias, which causes human reviewers to over-trust the model"
       ],
       "correct_answer": "Test-set contamination (data leakage), which artificially overstates model performance",
       "explanation": "The correct answer is Test-set contamination (data leakage), which artificially overstates model performance. The validation set (~15%) is used to tune hyperparameters and prevent overfitting, while the test set (~15%) must remain completely unseen and uncontaminated for final evaluation. Tuning on or leaking training/augmented records into the test set invalidates evaluation metrics. Body of Knowledge Domain III, Competency B"
@@ -1688,9 +1690,9 @@
       "question": "Which statement BEST describes a key vulnerability of large language models to data poisoning attacks?",
       "options": [
         "As few as ~250 malicious documents can plant a backdoor in LLMs ranging from 600M to 13B parameters regardless of overall dataset size",
-        "Data poisoning requires corrupting at least 51% of the entire pretraining corpus to have any measurable effect",
         "Data poisoning only affects classic regression models and cannot alter transformer-based LLMs",
-        "Differential privacy completely eliminates data poisoning without needing dataset vetting or version control"
+        "Differential privacy completely eliminates data poisoning without needing dataset vetting or version control",
+        "Data poisoning requires corrupting at least 51% of the entire pretraining corpus to have any measurable effect"
       ],
       "correct_answer": "As few as ~250 malicious documents can plant a backdoor in LLMs ranging from 600M to 13B parameters regardless of overall dataset size",
       "explanation": "The correct answer is As few as ~250 malicious documents can plant a backdoor in LLMs ranging from 600M to 13B parameters regardless of overall dataset size. Research shows that backdooring LLMs does not require poisoning a large percentage of the dataset—a small fixed number of malicious samples (~250 documents) suffices. Therefore, organizations must vet/secure sources, sandbox unverified data, run anomaly/label checks, and enforce dataset version control. Body of Knowledge Domain III, Competency B"
@@ -1708,13 +1710,13 @@
       "select_count": 1,
       "question": "How does AI Red Teaming differ from traditional cybersecurity penetration testing?",
       "options": [
-        "AI Red Teaming probes broader risks across safety, trust, alignment, people, and processes with nonbinary probabilistic outputs, rather than only technical security exploits",
-        "AI Red Teaming is strictly automated fuzzing and never involves human judgment or multi-turn scenarios",
-        "Penetration testing evaluates algorithmic fairness and RLHF alignment, whereas AI Red Teaming only checks network firewall ports",
-        "AI Red Teaming guarantees an exhaustive test of every possible prompt sequence before launch"
+        "Penetration testing evaluates algorithmic fairness and RLHF alignment, whereas AI Red Teaming assesses network firewall ports",
+        "AI Red Teaming relies on automated fuzzing tools, whereas penetration testing uses human testers to evaluate model alignment",
+        "AI Red Teaming probes broader safety, alignment, and sociotechnical risks with probabilistic outputs beyond technical exploits",
+        "AI Red Teaming provides an exhaustive verification of all possible prompt sequences before an AI system enters production"
       ],
-      "correct_answer": "AI Red Teaming probes broader risks across safety, trust, alignment, people, and processes with nonbinary probabilistic outputs, rather than only technical security exploits",
-      "explanation": "The correct answer is AI Red Teaming probes broader risks across safety, trust, alignment, people, and processes with nonbinary probabilistic outputs, rather than only technical security exploits. Traditional pen testing checks whether technical security exploits succeed, whereas AI Red Teaming surfaces emergent misuse, alignment failures, over-reliance, and organizational breakdowns, while facing challenges like nonbinary findings and an infinite test surface (meaning testing can never be exhaustive). Body of Knowledge Domain III, Competency B"
+      "correct_answer": "AI Red Teaming probes broader safety, alignment, and sociotechnical risks with probabilistic outputs beyond technical exploits",
+      "explanation": "The correct answer is AI Red Teaming probes broader safety, alignment, and sociotechnical risks with probabilistic outputs beyond technical exploits. Traditional penetration testing checks whether technical security exploits succeed, whereas AI Red Teaming surfaces emergent misuse, alignment failures, over-reliance, and organizational breakdowns while dealing with nonbinary findings and an infinite test surface (meaning testing can never be exhaustive). Body of Knowledge Domain III, Competency B"
     },
     {
       "id": "MK1-Q077",
@@ -1727,15 +1729,15 @@
       "question_type": "multiple_choice_single_answer",
       "scenario_id": null,
       "select_count": 1,
-      "question": "Under the EU AI Act, what must deployers equip human overseers to recognize and resist under Article 14(4)(b), and when does mandatory post-market monitoring for high-risk AI (Article 72) take effect?",
+      "question": "Under the EU AI Act, what cognitive risk must human overseers of high-risk AI systems be equipped to recognize and resist under Article 14(4)(b), and which obligation applies under Article 72?",
       "options": [
-        "Automation bias; December 2027",
-        "Data poisoning; August 2024",
-        "Catastrophic forgetting; January 2025",
-        "Model inversion; May 2018"
+        "Model drift; transferring all deployer incident-reporting duties to the national competent authority",
+        "Confirmation bias; publishing raw model weights in an open-source repository prior to market placement",
+        "Alert fatigue; replacing all human-in-the-loop checkpoints with automated LLM-as-a-Judge scoring",
+        "Automation bias; establishing and documenting a post-market monitoring system proportionate to system risks"
       ],
-      "correct_answer": "Automation bias; December 2027",
-      "explanation": "The correct answer is Automation bias; December 2027. EU AI Act Article 14(4)(b) explicitly requires human overseers of high-risk AI systems to be equipped to recognize and resist automation bias (over-trusting automated outputs without adequate scrutiny). Mandatory post-market monitoring for high-risk AI under Article 72 takes effect in December 2027. Body of Knowledge Domain III, Competency C"
+      "correct_answer": "Automation bias; establishing and documenting a post-market monitoring system proportionate to system risks",
+      "explanation": "The correct answer is Automation bias; establishing and documenting a post-market monitoring system proportionate to system risks. EU AI Act Article 14(4)(b) explicitly requires human overseers of high-risk AI systems to be equipped to recognize and resist automation bias (over-trusting automated outputs without adequate scrutiny). Article 72 requires providers to establish and document a post-market monitoring system proportionate to the nature of the AI technologies and risks of the high-risk AI system. Body of Knowledge Domain III, Competency C"
     },
     {
       "id": "MK1-Q078",
@@ -1750,13 +1752,13 @@
       "select_count": 1,
       "question": "What legal and governance risk arises when an organization receives written third-party AI audit findings identifying material nonconformities but leaves them unremediated?",
       "options": [
-        "The written findings shift the organization from constructive to actual knowledge, turning the gap into knowing inaction and elevating regulatory and litigation liability",
-        "The audit automatically becomes an informal diagnostic assessment with no legal weight",
-        "The third-party auditor assumes 100% of the organization's statutory liability for future harms",
-        "The findings expire after 30 days under ISAE 3000 reasonable-assurance rules"
+        "Written findings establish actual knowledge of defects, turning gaps into knowing inaction and elevating liability",
+        "Written findings transfer statutory liability for future AI harms from the deploying organization to the auditor",
+        "Material nonconformity findings expire after 30 days under ISAE 3000 reasonable-assurance engagement rules",
+        "Unremediated findings automatically downgrade the external audit to an informal internal diagnostic assessment"
       ],
-      "correct_answer": "The written findings shift the organization from constructive to actual knowledge, turning the gap into knowing inaction and elevating regulatory and litigation liability",
-      "explanation": "The correct answer is The written findings shift the organization from constructive to actual knowledge, turning the gap into knowing inaction and elevating regulatory and litigation liability. Written audit findings create documented actual knowledge of defects; failing to remediate them exposes the organization to heightened enforcement and litigation risk. Audits do not convert into informal assessments, transfer all deployer liability, or expire in 30 days. Body of Knowledge Domain III, Competency C"
+      "correct_answer": "Written findings establish actual knowledge of defects, turning gaps into knowing inaction and elevating liability",
+      "explanation": "The correct answer is Written findings establish actual knowledge of defects, turning gaps into knowing inaction and elevating liability. Written audit findings shift an organization from constructive to documented actual knowledge of defects; failing to remediate them turns the gap into knowing inaction and heightens regulatory enforcement and litigation risk. Audits do not convert into informal assessments, transfer deployer liability to the auditor, or expire in 30 days. Body of Knowledge Domain III, Competency C"
     },
     {
       "id": "MK1-Q079",
@@ -1771,13 +1773,13 @@
       "select_count": 1,
       "question": "Why does retaining full request-level prompts and outputs for GenAI replayability create 'Monitoring's Privacy Paradox,' and how should teams resolve it?",
       "options": [
-        "Detailed replay logs increase privacy and security exposure; resolve it through data minimization, PII redaction, RBAC, and separating routine telemetry from sensitive replay logs",
-        "Replay logs slow down GPU inference by 90%; resolve it by disabling all logging in production",
-        "Request-level logging violates EU AI Act Art. 72; resolve it by storing only model weights without timestamps",
-        "Replay logs cannot capture system version metadata; resolve it by asking users to self-report errors"
+        "Request-level logging violates EU AI Act Art. 72; mitigate by storing only static model weights without inference timestamps",
+        "Replay logs cannot capture model version metadata; mitigate by relying solely on voluntary end-user error self-reporting",
+        "Replay logs degrade GPU inference throughput by 90%; mitigate by disabling all production request logging after initial UAT",
+        "Replay logs increase privacy and security exposure; mitigate via data minimization, PII redaction, RBAC, and separated log stores"
       ],
-      "correct_answer": "Detailed replay logs increase privacy and security exposure; resolve it through data minimization, PII redaction, RBAC, and separating routine telemetry from sensitive replay logs",
-      "explanation": "The correct answer is Detailed replay logs increase privacy and security exposure; resolve it through data minimization, PII redaction, RBAC, and separating routine telemetry from sensitive replay logs. Probabilistic GenAI requires request-level artifacts (input, version/settings, metadata, output) to replay and debug incidents, but logging sensitive user prompts creates privacy/security risk. Balancing both requires minimization, redaction, encryption, RBAC, and separated telemetry vs. replay stores. Body of Knowledge Domain III, Competency C"
+      "correct_answer": "Replay logs increase privacy and security exposure; mitigate via data minimization, PII redaction, RBAC, and separated log stores",
+      "explanation": "The correct answer is Replay logs increase privacy and security exposure; mitigate via data minimization, PII redaction, RBAC, and separated log stores. Probabilistic GenAI requires request-level artifacts (input, version/settings, metadata, output) to replay and debug incidents, but logging sensitive user prompts creates privacy and security risk. Balancing both requires minimization, redaction, encryption, RBAC, and separated telemetry versus replay stores. Body of Knowledge Domain III, Competency C"
     },
     {
       "id": "MK1-Q080",
@@ -1792,10 +1794,10 @@
       "select_count": 1,
       "question": "A compliance team wants to hire the same consulting firm that designed and configured its AI governance controls to perform its independent third-party conformity audit six months later. Which principle does this violate?",
       "options": [
+        "The Champion-Challenger model evaluation principle",
         "Auditor independence in fact and appearance (such as under SOX Title II)",
         "The Write Once, Serve Twice feature-engineering principle",
-        "The Safe-Completion refusal principle",
-        "The Champion-Challenger model evaluation principle"
+        "The Safe-Completion refusal principle"
       ],
       "correct_answer": "Auditor independence in fact and appearance (such as under SOX Title II)",
       "explanation": "The correct answer is Auditor independence in fact and appearance (such as under SOX Title II). Formal audits require independence in both fact and appearance; using the same firm for readiness advisory/control design and the subsequent independent third-party audit creates a self-review conflict. Feature engineering, safe-completion, and champion-challenger testing are unrelated technical practices. Body of Knowledge Domain III, Competency C"
@@ -1813,10 +1815,10 @@
       "select_count": 1,
       "question": "Three months after passing an initial LLM audit, an engineering team modifies the chatbot's system prompt, loosens a toxicity filter threshold, and connects a new web-search tool. What risk has occurred?",
       "options": [
-        "Configuration drift, which materially alters system risk and invalidates prior audit assurances",
         "Data drift, which occurs only when raw pretraining corpora are re-scraped",
         "Aggregation bias, which merges distinct demographic subgroups into one global threshold",
-        "Model theft, which extracts proprietary weights via repeated API queries"
+        "Model theft, which extracts proprietary weights via repeated API queries",
+        "Configuration drift, which materially alters system risk and invalidates prior audit assurances"
       ],
       "correct_answer": "Configuration drift, which materially alters system risk and invalidates prior audit assurances",
       "explanation": "The correct answer is Configuration drift, which materially alters system risk and invalidates prior audit assurances. Configuration drift occurs when post-deployment tweaks to system prompts, guardrail filters, tool access, or thresholds change the system's risk profile and render point-in-time audit opinions obsolete. Data drift, aggregation bias, and model theft describe different phenomena. Body of Knowledge Domain III, Competency C"
@@ -1834,13 +1836,13 @@
       "select_count": 1,
       "question": "Which statement accurately distinguishes a formal AI Audit from an internal AI Assessment?",
       "options": [
-        "An audit is a formal, independent evaluation against externally defined criteria that yields a written compliance opinion, whereas an assessment is an informal or diagnostic internal review",
-        "An assessment requires certified external auditors, whereas an audit can be performed casually by the product's own developers",
-        "An audit focuses solely on qualitative user feedback, whereas an assessment issues legally binding conformity certificates",
-        "There is no functional difference; both terms are used interchangeably in ISO/IEC 42001 and ISAE 3000"
+        "Both terms are used interchangeably in ISO/IEC 42001 and ISAE 3000 with no functional distinction in independence or reporting",
+        "An audit relies on qualitative user feedback, whereas an assessment issues legally binding conformity certificates under ISO/IEC 42001",
+        "An audit is an independent evaluation against external criteria yielding a compliance opinion; an assessment is an internal diagnostic review",
+        "An assessment requires accredited external auditors, whereas an audit may be conducted informally by the system's own engineering team"
       ],
-      "correct_answer": "An audit is a formal, independent evaluation against externally defined criteria that yields a written compliance opinion, whereas an assessment is an informal or diagnostic internal review",
-      "explanation": "The correct answer is An audit is a formal, independent evaluation against externally defined criteria that yields a written compliance opinion, whereas an assessment is an informal or diagnostic internal review. Assessments are diagnostic and internally defined without requiring independence, whereas audits are formal, structured, require independence and qualifications, and produce a written pass/fail compliance opinion against external standards or laws. Body of Knowledge Domain III, Competency C"
+      "correct_answer": "An audit is an independent evaluation against external criteria yielding a compliance opinion; an assessment is an internal diagnostic review",
+      "explanation": "The correct answer is An audit is an independent evaluation against external criteria yielding a compliance opinion; an assessment is an internal diagnostic review. Assessments are diagnostic and internally defined without requiring independence, whereas audits are formal, structured, require independence and qualifications, and produce a written pass/fail compliance opinion against external standards or laws. Body of Knowledge Domain III, Competency C"
     },
     {
       "id": "MK1-Q083",
@@ -1855,10 +1857,10 @@
       "select_count": 1,
       "question": "Which GenAI monitoring metric specifically measures whether a RAG chatbot's generated claims are factually supported by its retrieved source documents rather than fabricated?",
       "options": [
-        "Groundedness",
-        "Fluency",
         "Throughput",
-        "Demographic parity"
+        "Demographic parity",
+        "Groundedness",
+        "Fluency"
       ],
       "correct_answer": "Groundedness",
       "explanation": "The correct answer is Groundedness. In GenAI monitoring, groundedness measures alignment of the generated response with the provided source/retrieved input (complemented by hallucination rate). Fluency measures grammar/vocabulary, throughput measures requests or tokens per time interval (reliability), and demographic parity is a fairness metric for equal positive outcome rates. Body of Knowledge Domain III, Competency C"
@@ -1878,8 +1880,8 @@
       "options": [
         "Edge deployment",
         "Public multi-tenant cloud deployment",
-        "Batch overnight on-premise server processing",
-        "A centralized third-party SaaS chatbot API"
+        "A centralized third-party SaaS chatbot API",
+        "Batch overnight on-premise server processing"
       ],
       "correct_answer": "Edge deployment",
       "explanation": "The correct answer is Edge deployment. Edge deployment runs the model locally on the device (in-vehicle hardware), providing ultra-low latency, offline resilience without network dependency, and enhanced privacy, albeit within constrained compute limits. Cloud, overnight batch, and SaaS APIs cannot meet sub-10ms offline real-time requirements. Body of Knowledge Domain IV, Competency A"
@@ -1897,13 +1899,13 @@
       "select_count": 1,
       "question": "When planning AI deployment, what is the PRIMARY purpose of packaging a model and its dependencies via containerization before exposing it through a REST API?",
       "options": [
-        "To create a self-contained, portable unit that minimizes compatibility friction across development, testing, and production environments",
-        "To encrypt the training dataset so it satisfies differential privacy mathematically",
-        "To automatically obtain EU AI Act conformity certification without a Quality Management System",
-        "To convert a generative LLM into a deterministic rule-based expert system"
+        "To encrypt the training dataset inside the runtime image so it satisfies differential privacy guarantees",
+        "To convert a probabilistic generative model into a deterministic rule-based expert system at runtime",
+        "To package a portable unit that minimizes compatibility friction across development, testing, and production",
+        "To automatically satisfy EU AI Act conformity assessment without maintaining a Quality Management System"
       ],
-      "correct_answer": "To create a self-contained, portable unit that minimizes compatibility friction across development, testing, and production environments",
-      "explanation": "The correct answer is To create a self-contained, portable unit that minimizes compatibility friction across development, testing, and production environments. Containerization bundles the model with its runtime dependencies for consistent portability, and REST APIs or direct embedding expose it for real-world use. Containerization does not provide differential privacy, conformity certification, or convert probabilistic GenAI into deterministic rules. Body of Knowledge Domain IV, Competency A"
+      "correct_answer": "To package a portable unit that minimizes compatibility friction across development, testing, and production",
+      "explanation": "The correct answer is To package a portable unit that minimizes compatibility friction across development, testing, and production. Containerization bundles the model with its runtime dependencies for consistent portability, and REST APIs or direct embedding expose it for real-world use. Containerization does not provide differential privacy, conformity certification, or convert probabilistic GenAI into deterministic rules. Body of Knowledge Domain IV, Competency A"
     },
     {
       "id": "MK1-Q086",
@@ -1918,13 +1920,13 @@
       "select_count": 1,
       "question": "How does fine-tuning a generative AI model differ from Retrieval-Augmented Generation (RAG) from a technical and governance perspective?",
       "options": [
-        "Fine-tuning alters the model's weights on domain data—introducing drift and retraining costs—whereas RAG retrieves external knowledge at inference time without updating weights",
-        "RAG permanently modifies the base model's neural weights, whereas fine-tuning leaves weights untouched",
-        "Fine-tuning eliminates all data governance and IP risks, whereas RAG cannot use access controls",
-        "RAG is only compatible with classic linear regression, whereas fine-tuning applies exclusively to edge robotics"
+        "Fine-tuning eliminates data governance and IP risks, whereas RAG cannot enforce role-based access controls on retrieved text",
+        "RAG works only with classic linear regression models, whereas fine-tuning applies exclusively to edge-deployed robotics systems",
+        "Fine-tuning updates model weights on domain data, whereas RAG retrieves external knowledge at inference time without altering weights",
+        "RAG permanently modifies the base model's neural weights, whereas fine-tuning leaves weights unchanged and queries a vector store"
       ],
-      "correct_answer": "Fine-tuning alters the model's weights on domain data—introducing drift and retraining costs—whereas RAG retrieves external knowledge at inference time without updating weights",
-      "explanation": "The correct answer is Fine-tuning alters the model's weights on domain data—introducing drift and retraining costs—whereas RAG retrieves external knowledge at inference time without updating weights. Fine-tuning adapts model behavior by updating weights (creating data governance, IP, and retraining-cost considerations), whereas RAG grounds responses in external vector/graph databases with risks centered on retrieval quality, stale indexes, and access controls. Body of Knowledge Domain IV, Competency A"
+      "correct_answer": "Fine-tuning updates model weights on domain data, whereas RAG retrieves external knowledge at inference time without altering weights",
+      "explanation": "The correct answer is Fine-tuning updates model weights on domain data, whereas RAG retrieves external knowledge at inference time without altering weights. Fine-tuning adapts model behavior by updating weights (creating drift, IP, and retraining-cost considerations), whereas RAG grounds responses in external vector or graph databases with risks centered on retrieval quality, stale indexes, and access controls. Body of Knowledge Domain IV, Competency A"
     },
     {
       "id": "MK1-Q087",
@@ -1940,12 +1942,12 @@
       "question": "Which three baseline questions should an organization answer FIRST when beginning to plan for AI deployment?",
       "options": [
         "Who developed it (in-house vs. vendor), whether it is customized/customizable, and who will use it (external vs. internal)",
-        "Which GPU vendor offers the highest clock speed, what color the UI should be, and whether to publish weights on GitHub",
-        "How many employees have PhDs, whether competitors use the same vendor, and how to avoid writing an acceptable use policy",
-        "Whether the model can pass a Turing test, how much marketing budget exists, and which country has the lowest electricity cost"
+        "What quarterly revenue target is projected, which marketing channels will launch first, and how many seats to license",
+        "Which cloud GPU instance type to provision, how to set API rate limits, and which container registry will host the image",
+        "Whether the model uses transformer attention, how many parameters it contains, and which Python framework was used"
       ],
       "correct_answer": "Who developed it (in-house vs. vendor), whether it is customized/customizable, and who will use it (external vs. internal)",
-      "explanation": "The correct answer is Who developed it (in-house vs. vendor), whether it is customized/customizable, and who will use it (external vs. internal). These three baseline deployment questions shape policy gap analysis, risk tiering, third-party contract review, and transparency/disclosure duties. The other options focus on hardware, aesthetics, or irrelevant factors. Body of Knowledge Domain IV, Competency A"
+      "explanation": "The correct answer is Who developed it (in-house vs. vendor), whether it is customized/customizable, and who will use it (external vs. internal). These three baseline deployment questions shape policy gap analysis, risk tiering, third-party contract review, and transparency/disclosure duties. Infrastructure sizing, model architecture internals, and commercial sales targets are secondary to establishing the governance baseline. Body of Knowledge Domain IV, Competency A"
     },
     {
       "id": "MK1-Q088",
@@ -1960,13 +1962,13 @@
       "select_count": 1,
       "question": "Under the EU AI Act, how are AI agents classified legally when an organization evaluates deploying an agentic workflow?",
       "options": [
-        "The Act does not explicitly name 'AI agents,' so each agent must be assessed case-by-case as an AI system (Art. 3(1)) and potentially High-Risk (Art. 6) or GPAI, and reassessed whenever tools change",
-        "All AI agents are automatically classified as Prohibited AI practices under Article 5 regardless of use case",
-        "AI agents are exempt from the EU AI Act because they use Model Context Protocol (MCP) tools",
-        "AI agents are classified solely as Minimal Risk provided they include a natural-language instruction to act safely"
+        "Agents fall under Limited Risk transparency rules alone provided their system prompt includes a natural-language safety instruction",
+        "All autonomous agents are automatically classified as Prohibited AI practices under Article 5 regardless of their operational domain",
+        "Agentic workflows are excluded from the EU AI Act when they invoke external tools via standardized Model Context Protocol connectors",
+        "Agents are not named explicitly; each is assessed case-by-case under Art. 3(1) and Art. 6/GPAI rules, and reassessed when tools change"
       ],
-      "correct_answer": "The Act does not explicitly name 'AI agents,' so each agent must be assessed case-by-case as an AI system (Art. 3(1)) and potentially High-Risk (Art. 6) or GPAI, and reassessed whenever tools change",
-      "explanation": "The correct answer is The Act does not explicitly name 'AI agents,' so each agent must be assessed case-by-case as an AI system (Art. 3(1)) and potentially High-Risk (Art. 6) or GPAI, and reassessed whenever tools change. Because an agent's capabilities and risk profile shift when new tools or integrations are connected, legal classification cannot be static or blanket-exempt. Body of Knowledge Domain IV, Competency A"
+      "correct_answer": "Agents are not named explicitly; each is assessed case-by-case under Art. 3(1) and Art. 6/GPAI rules, and reassessed when tools change",
+      "explanation": "The correct answer is Agents are not named explicitly; each is assessed case-by-case under Art. 3(1) and Art. 6/GPAI rules, and reassessed when tools change. Because an agent's capabilities and risk profile shift when new tools or integrations are connected, legal classification cannot be static or blanket-exempt. Body of Knowledge Domain IV, Competency A"
     },
     {
       "id": "MK1-Q089",
@@ -1981,10 +1983,10 @@
       "select_count": 1,
       "question": "In the TEVV hierarchy, what is the core distinction between Verification and Validation?",
       "options": [
-        "Verification asks whether the system was built correctly to specification, whereas Validation asks whether the system meets requirements for its intended real-world use",
-        "Verification is performed by end users after launch, whereas Validation is performed by unit tests before any data is collected",
         "Verification measures algorithmic fairness across protected classes, whereas Validation only checks server uptime",
-        "Verification applies exclusively to open-source models, whereas Validation applies exclusively to proprietary models"
+        "Verification applies exclusively to open-source models, whereas Validation applies exclusively to proprietary models",
+        "Verification asks whether the system was built correctly to specification, whereas Validation asks whether the system meets requirements for its intended real-world use",
+        "Verification is performed by end users after launch, whereas Validation is performed by unit tests before any data is collected"
       ],
       "correct_answer": "Verification asks whether the system was built correctly to specification, whereas Validation asks whether the system meets requirements for its intended real-world use",
       "explanation": "The correct answer is Verification asks whether the system was built correctly to specification, whereas Validation asks whether the system meets requirements for its intended real-world use. Verification is an internal engineering check ('built right'), while Validation (such as UAT) confirms fitness for the intended operational context ('right system for the use'). Body of Knowledge Domain IV, Competency B"
@@ -2002,13 +2004,13 @@
       "select_count": 1,
       "question": "What does an executive Go/No-Go approval decision signify when authorizing an AI system for production deployment?",
       "options": [
-        "A formal, accountable acceptance that residual risk is understood, documented, and controlled within organizational tolerance—not that risk is zero",
-        "A legal guarantee that the AI system will never produce errors, hallucinations, or bias in production",
-        "A permanent waiver eliminating the need for post-deployment monitoring or incident response",
-        "A transfer of all executive accountability to the software engineering team that wrote the model code"
+        "A formal guarantee that the AI system will not produce hallucinations, bias, or accuracy errors in production",
+        "An executive waiver eliminating the requirement for post-deployment monitoring or incident-response planning",
+        "Accountable acceptance that residual risk is understood, documented, and within tolerance—not that risk is zero",
+        "A delegation of all legal and operational accountability from leadership to the model engineering team"
       ],
-      "correct_answer": "A formal, accountable acceptance that residual risk is understood, documented, and controlled within organizational tolerance—not that risk is zero",
-      "explanation": "The correct answer is A formal, accountable acceptance that residual risk is understood, documented, and controlled within organizational tolerance—not that risk is zero. The Go/No-Go decision is made by a senior executive or committee with authority to say no and accountability for saying yes, with outcomes of Full approval, Conditional approval, Deferral, or Rejection. No AI system has zero risk, and monitoring remains mandatory. Body of Knowledge Domain IV, Competency B"
+      "correct_answer": "Accountable acceptance that residual risk is understood, documented, and within tolerance—not that risk is zero",
+      "explanation": "The correct answer is accountable acceptance that residual risk is understood, documented, and within tolerance—not that risk is zero. The Go/No-Go decision is made by a senior executive or committee with authority to say no and accountability for saying yes, with outcomes of Full approval, Conditional approval, Deferral, or Rejection. No AI system has zero risk, monitoring remains mandatory, and executive accountability cannot be delegated away. Body of Knowledge Domain IV, Competency B"
     },
     {
       "id": "MK1-Q091",
@@ -2023,13 +2025,13 @@
       "select_count": 1,
       "question": "In the AlphaFold 3 biosecurity evaluation case study, why did the organization involve over 50 external experts and an independent Responsibility and Safety Council alongside internal builders?",
       "options": [
-        "To enforce segregation of duties and avoid self-grading bias when evaluating incremental risk above existing state-of-the-art baselines",
-        "To outsource all intellectual property ownership of the model to external academic reviewers",
-        "To replace formal User Acceptance Testing with informal social media polls",
-        "To satisfy a requirement that at least 50 individuals sign every daily API request"
+        "To enforce segregation of duties and avoid self-grading bias when evaluating incremental risk above baseline tools",
+        "To satisfy an EU AI Act mandate that at least 50 independent experts sign off on every daily API inference call",
+        "To replace internal pre-deployment User Acceptance Testing with an external academic literature review",
+        "To transfer intellectual property ownership of the trained model weights to external academic peer reviewers"
       ],
-      "correct_answer": "To enforce segregation of duties and avoid self-grading bias when evaluating incremental risk above existing state-of-the-art baselines",
-      "explanation": "The correct answer is To enforce segregation of duties and avoid self-grading bias when evaluating incremental risk above existing state-of-the-art baselines. High-stakes pre-deployment evaluation requires independence between builders and evaluators (segregation of duties) and proportional assessment of incremental risk relative to baseline tools, feeding directly into the Go/No-Go decision. Body of Knowledge Domain IV, Competency B"
+      "correct_answer": "To enforce segregation of duties and avoid self-grading bias when evaluating incremental risk above baseline tools",
+      "explanation": "The correct answer is To enforce segregation of duties and avoid self-grading bias when evaluating incremental risk above baseline tools. High-stakes pre-deployment evaluation requires independence between builders and evaluators (segregation of duties) and proportional assessment of incremental risk relative to existing state-of-the-art baselines, feeding directly into the Go/No-Go decision. Body of Knowledge Domain IV, Competency B"
     },
     {
       "id": "MK1-Q092",
@@ -2044,13 +2046,13 @@
       "select_count": 1,
       "question": "A retailer deploys a customer-facing virtual shopping assistant without informing shoppers that they are interacting with AI. A user prompts the assistant to use profanity and disparage the brand, and it complies. Which TWO governance principles were MOST clearly violated?",
       "options": [
-        "Transparency/explainability (failure to disclose AI interaction) and robustness/safety (lack of guardrails and red teaming)",
-        "Data minimization and differential privacy in vector embeddings",
-        "Segregation of duties in financial auditing and SOX Title II independence",
-        "Edge-device containerization and federated learning synchronization"
+        "Auditor independence (self-review) and segregation of duties (combining 1st and 3rd lines)",
+        "Data minimization (retaining chat history) and differential privacy (unencrypted vector embeddings)",
+        "Model portability (lack of containerization) and edge efficiency (omitting weight quantization)",
+        "Transparency (omitting AI disclosure) and robustness/safety (lacking guardrails and red teaming)"
       ],
-      "correct_answer": "Transparency/explainability (failure to disclose AI interaction) and robustness/safety (lack of guardrails and red teaming)",
-      "explanation": "The correct answer is Transparency/explainability (failure to disclose AI interaction) and robustness/safety (lack of guardrails and red teaming). As illustrated in the Jason Home Furnishings Virtual Agent case study, failing to disclose AI interaction violates OECD transparency principles as well as FTC and EU AI Act disclosure duties, while complying with adversarial prompts demonstrates inadequate robustness, guardrails, and red teaming. Body of Knowledge Domain IV, Competency C"
+      "correct_answer": "Transparency (omitting AI disclosure) and robustness/safety (lacking guardrails and red teaming)",
+      "explanation": "The correct answer is Transparency (omitting AI disclosure) and robustness/safety (lacking guardrails and red teaming). As illustrated in the Jason Home Furnishings Virtual Agent case study, failing to disclose AI interaction violates OECD transparency principles as well as FTC and EU AI Act disclosure duties, while complying with adversarial prompts demonstrates inadequate robustness, guardrails, and red teaming. Body of Knowledge Domain IV, Competency C"
     },
     {
       "id": "MK1-Q093",
@@ -2065,10 +2067,10 @@
       "select_count": 1,
       "question": "An organization retires an outdated credit-underwriting model after launching a replacement, but leaves the legacy model's API endpoint active on a public subnet 'for historical reference.' What decommissioning control was violated?",
       "options": [
-        "Taking APIs, endpoints, and model artifacts offline and validating that they are non-exploitable",
-        "Publishing the legacy model's weights on an open-source hub for community benchmarking",
         "Retaining raw unencrypted applicant PII indefinitely in the active inference cache",
-        "Using feature flags to route 50% of new live loan applications back to the retired endpoint"
+        "Using feature flags to route 50% of new live loan applications back to the retired endpoint",
+        "Publishing the legacy model's weights on an open-source hub for community benchmarking",
+        "Taking APIs, endpoints, and model artifacts offline and validating that they are non-exploitable"
       ],
       "correct_answer": "Taking APIs, endpoints, and model artifacts offline and validating that they are non-exploitable",
       "explanation": "The correct answer is Taking APIs, endpoints, and model artifacts offline and validating that they are non-exploitable. Proper AI decommissioning requires shutting down legacy endpoints/APIs and validating they cannot be exploited as an attack surface, alongside mapping downstream dependencies, archiving models securely if legally required, and deleting/anonymizing unnecessary data. Body of Knowledge Domain IV, Competency C"
@@ -2086,13 +2088,13 @@
       "select_count": 1,
       "question": "In multi-agent systems (MAS), what does the 'Many-Hands Problem' describe?",
       "options": [
-        "Diffuse accountability across delegation chains where actions cannot be cleanly traced or attributed to a single agent or component",
-        "A hardware bottleneck caused by too many engineers editing a single model card simultaneously",
-        "A user interface flaw where multiple chatbots appear in the same browser window",
-        "An encryption failure resulting from using more than one IAM role per organization"
+        "Compute bottlenecks caused by too many engineers concurrently editing a shared model card repository",
+        "UI collisions occurring when multiple conversational agents render simultaneously in one browser tab",
+        "Diffuse accountability across delegation chains where actions cannot be attributed to a single agent",
+        "Authentication failures triggered when an orchestrator assigns more than one IAM role per tenant"
       ],
-      "correct_answer": "Diffuse accountability across delegation chains where actions cannot be cleanly traced or attributed to a single agent or component",
-      "explanation": "The correct answer is Diffuse accountability across delegation chains where actions cannot be cleanly traced or attributed to a single agent or component. Alongside miscoordination, conflict, and collusion, the Many-Hands Problem is a core MAS risk mitigated by unique IAM identifiers, capping delegation/handoffs, mutual authentication, and logging intermediate decision steps. Body of Knowledge Domain IV, Competency C"
+      "correct_answer": "Diffuse accountability across delegation chains where actions cannot be attributed to a single agent",
+      "explanation": "The correct answer is Diffuse accountability across delegation chains where actions cannot be attributed to a single agent. Alongside miscoordination, conflict, and collusion, the Many-Hands Problem is a core multi-agent system risk mitigated by unique IAM identifiers, capping delegation/handoffs, mutual authentication, and logging intermediate decision steps. Body of Knowledge Domain IV, Competency C"
     },
     {
       "id": "MK1-Q095",
@@ -2108,9 +2110,9 @@
       "question": "When an AI system faces a sudden regulatory prohibition in one country while remaining compliant in other markets, which deployment control allows an organization to suspend access only in the affected jurisdiction?",
       "options": [
         "Localization controls (such as feature flags or regional routing) paired with a deactivation policy",
+        "Disabling all automated monitoring alerts in the prohibited jurisdiction",
         "Global hard deletion of all model weights and training backups worldwide",
-        "Replacing the production model with an untested open-source challenger overnight",
-        "Disabling all automated monitoring alerts in the prohibited jurisdiction"
+        "Replacing the production model with an untested open-source challenger overnight"
       ],
       "correct_answer": "Localization controls (such as feature flags or regional routing) paired with a deactivation policy",
       "explanation": "The correct answer is Localization controls (such as feature flags or regional routing) paired with a deactivation policy. BoK Competency IV.C requires policies and controls to deactivate or localize an AI system as necessary due to regulatory requirements or performance issues; feature flags enable rapid jurisdictional toggling without redeploying code or disrupting compliant regions. Body of Knowledge Domain IV, Competency C"
@@ -2128,13 +2130,13 @@
       "select_count": 1,
       "question": "Which statement BEST describes why an organization should avoid publishing overly detailed reflections on how malicious actors could misuse its newly deployed AI system?",
       "options": [
-        "Detailed misuse reflections can inadvertently serve as an actionable roadmap for malicious actors, creating negative downstream consequences",
-        "Publishing misuse reflections automatically voids the organization's copyright over its model weights",
-        "EU AI Act Article 86 prohibits deployers from ever mentioning safety risks in internal documentation",
-        "Misuse reflections cannot be written until after the system has been decommissioned for five years"
+        "Detailed misuse reflections can serve as an actionable exploit roadmap for malicious actors, increasing harm",
+        "EU AI Act Article 86 prohibits deployers from documenting foreseeable misuse scenarios in internal records",
+        "Publishing misuse reflections automatically forfeits trade-secret and copyright protection over model weights",
+        "Misuse reflections cannot be drafted until the AI system has been formally decommissioned for five years"
       ],
-      "correct_answer": "Detailed misuse reflections can inadvertently serve as an actionable roadmap for malicious actors, creating negative downstream consequences",
-      "explanation": "The correct answer is Detailed misuse reflections can inadvertently serve as an actionable roadmap for malicious actors, creating negative downstream consequences. When forecasting secondary/unintended uses, organizations must balance transparency with safety: publishing explicit exploit pathways can arm bad actors, whereas clear-language capability updates and internal protocols mitigate harm responsibly. Body of Knowledge Domain IV, Competency C"
+      "correct_answer": "Detailed misuse reflections can serve as an actionable exploit roadmap for malicious actors, increasing harm",
+      "explanation": "The correct answer is Detailed misuse reflections can serve as an actionable exploit roadmap for malicious actors, increasing harm. When forecasting secondary or unintended uses, organizations must balance transparency with safety: publishing explicit exploit pathways can arm bad actors, whereas clear-language capability updates and internal protocols mitigate harm responsibly. Body of Knowledge Domain IV, Competency C"
     },
     {
       "id": "MK1-Q097",
@@ -2149,10 +2151,10 @@
       "select_count": 1,
       "question": "During post-deployment monitoring, an operations team becomes overwhelmed by thousands of low-priority anomaly notifications and begins ignoring genuine safety warnings. What operational challenge is occurring, and how should it be mitigated?",
       "options": [
-        "Alert fatigue; tier alerts by severity, group related alerts, and recalibrate baselines and thresholds",
         "Concept drift; stop monitoring low-frequency high-impact scenarios entirely",
-        "Automation bias; replace all human reviewers with an unmonitored LLM-as-a-Judge",
-        "Shadow AI; prohibit employees from viewing any monitoring dashboards"
+        "Alert fatigue; tier alerts by severity, group related alerts, and recalibrate baselines and thresholds",
+        "Shadow AI; prohibit employees from viewing any monitoring dashboards",
+        "Automation bias; replace all human reviewers with an unmonitored LLM-as-a-Judge"
       ],
       "correct_answer": "Alert fatigue; tier alerts by severity, group related alerts, and recalibrate baselines and thresholds",
       "explanation": "The correct answer is Alert fatigue; tier alerts by severity, group related alerts, and recalibrate baselines and thresholds. Per NIST AI 800-4 and post-deployment monitoring best practices, alert fatigue degrades human oversight and is mitigated by severity tiering, alert grouping, and threshold recalibration—not by ignoring high-impact scenarios or removing human review. Body of Knowledge Domain IV, Competency C"
@@ -2170,13 +2172,13 @@
       "select_count": 1,
       "question": "Why is 'LLM-as-a-Judge' monitoring insufficient as the SOLE safety oversight mechanism for high-stakes generative AI deployments?",
       "options": [
-        "AI-assisted monitors can replicate underlying biases and fail to interpret subtle high-stakes nuances such as sarcasm, irony, or borderline harms",
-        "LLM-as-a-Judge tools can only evaluate numerical regression outputs and cannot read text",
-        "Using an LLM to monitor another LLM is prohibited under ISO/IEC 42001",
-        "Automated classifiers eliminate the need for any human review or escalation pathways"
+        "Automated safety classifiers are deterministic rule engines that cannot scale to high-throughput API traffic",
+        "Automated monitors can replicate biases and miss subtle nuances such as sarcasm, irony, or borderline harms",
+        "Using one generative model to evaluate another generative model's safety is prohibited under ISO/IEC 42001",
+        "LLM-as-a-Judge systems can only score structured numerical regression outputs and cannot parse text prompts"
       ],
-      "correct_answer": "AI-assisted monitors can replicate underlying biases and fail to interpret subtle high-stakes nuances such as sarcasm, irony, or borderline harms",
-      "explanation": "The correct answer is AI-assisted monitors can replicate underlying biases and fail to interpret subtle high-stakes nuances such as sarcasm, irony, or borderline harms. Organizations should combine automated toxicity/safety classifiers in the inference pipeline with trained human review for ambiguous, sarcastic, or user-flagged borderline outputs. Body of Knowledge Domain IV, Competency C"
+      "correct_answer": "Automated monitors can replicate biases and miss subtle nuances such as sarcasm, irony, or borderline harms",
+      "explanation": "The correct answer is Automated monitors can replicate biases and miss subtle nuances such as sarcasm, irony, or borderline harms. Organizations should combine automated toxicity and safety classifiers in the inference pipeline with trained human review for ambiguous, sarcastic, or user-flagged borderline outputs. Body of Knowledge Domain IV, Competency C"
     },
     {
       "id": "MK1-Q099",
@@ -2192,9 +2194,9 @@
       "question": "A marketing team repurposes a customer-churn prediction model—originally validated only on existing enterprise subscribers—to score cold sales prospects without updating the impact assessment. Which governance principle does this violate?",
       "options": [
         "Forecasting and controlling secondary or unintended uses, because 'new data' includes data of a different nature and out-of-scope repurposing",
+        "The 4/5ths rule, which applies exclusively to B2B marketing lead-scoring models",
         "The Effective Challenge Principle, because marketing teams are prohibited from using predictive analytics",
-        "Data minimization, because cold sales prospects require differential privacy before scoring",
-        "The 4/5ths rule, which applies exclusively to B2B marketing lead-scoring models"
+        "Data minimization, because cold sales prospects require differential privacy before scoring"
       ],
       "correct_answer": "Forecasting and controlling secondary or unintended uses, because 'new data' includes data of a different nature and out-of-scope repurposing",
       "explanation": "The correct answer is Forecasting and controlling secondary or unintended uses, because 'new data' includes data of a different nature and out-of-scope repurposing. Repurposing a model outside its documented intended scope or mixing prospect and customer data triggers reassessment (living artifact trigger) and creates downstream inaccuracy and compliance risks. Body of Knowledge Domain IV, Competency C"
@@ -2212,10 +2214,10 @@
       "select_count": 1,
       "question": "In the context of AI incident response planning (aligned with NIST SP 800-61r3), which sequence represents the six core phases, and how should an organization validate readiness before an actual incident occurs?",
       "options": [
+        "Prevent, Encrypt, Redact, Delete, Litigate, Insure; validate readiness through automated fuzzing alone",
         "Govern, Identify, Protect, Detect, Respond, Recover; validate readiness through tabletop exercises",
-        "Plan, Train, Deploy, Ignore, Patch, Archive; validate readiness through annual financial audits",
         "Collect, Label, Train, Test, Release, Decommission; validate readiness through A/B marketing tests",
-        "Prevent, Encrypt, Redact, Delete, Litigate, Insure; validate readiness through automated fuzzing alone"
+        "Plan, Train, Deploy, Ignore, Patch, Archive; validate readiness through annual financial audits"
       ],
       "correct_answer": "Govern, Identify, Protect, Detect, Respond, Recover; validate readiness through tabletop exercises",
       "explanation": "The correct answer is Govern, Identify, Protect, Detect, Respond, Recover; validate readiness through tabletop exercises. NIST SP 800-61r3-aligned AI incident response follows these six phases, and organizations should validate escalation, remote shutdown/kill-switch procedures, and partner notifications via tabletop exercises before live incidents occur. Body of Knowledge Domain IV, Competency C"

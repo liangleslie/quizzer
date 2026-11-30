@@ -322,6 +322,11 @@ if "selected_set" not in st.session_state:
 # --- Sidebar: Bank, Mode, Filters & Navigation ---
 with st.sidebar:
     st.markdown("## 📝 AIGP Quizzer")
+    st.link_button(
+        "✈️ Open Offline iPad / Flight PWA",
+        "https://liangleslie.github.io/quizzer/",
+        use_container_width=True,
+    )
     selected_set = st.selectbox(
         "Question Bank",
         list(QUESTION_SETS.keys()),

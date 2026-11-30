@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#0f172a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="AIGP Quiz">
+  <title>AIGP Governance Quizzer (Offline PWA)</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">📝</span>
+        <div>
+          <h1>AIGP Governance Quizzer</h1>
+          <p id="bankMetaLine" class="subtle">Loading banks…</p>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <span id="networkBadge" class="badge badge-neutral">Checking network…</span>
+        <span id="offlineReadyBadge" class="badge badge-warn">Checking offline cache…</span>
+        <button id="preloadBtn" type="button" class="btn btn-primary">✈️ Download for Offline</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-shell">
+    <section class="controls-bar" aria-label="Quiz controls">
+      <div class="controls-grid">
+        <label class="field">
+          <span>Question Bank</span>
+          <select id="bankSelect"></select>
+        </label>
+
+        <label class="field">
+          <span>Mode</span>
+          <select id="modeSelect">
+            <option value="practice">Practice Mode</option>
+            <option value="exam">Exam Simulation (165 min)</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>Jump to Question</span>
+          <select id="jumpSelect"></select>
+        </label>
+
+        <div class="field-actions">
+          <button id="shuffleBtn" type="button" class="btn">🔀 Shuffle</button>
+          <button id="restartBtn" type="button" class="btn">🔄 Restart</button>
+        </div>
+      </div>
+
+      <div class="status-strip">
+        <div id="scoreOrTimer" class="metric-pill">Score: 0 / 0 (0%)</div>
+        <button id="finishExamBtn" type="button" class="btn btn-primary hidden">🏁 Finish &amp; Grade Exam</button>
+
+        <details id="filtersDrawer" class="inline-details">
+          <summary>🎯 Filters</summary>
+          <div class="filters-panel">
+            <label class="field">
+              <span>BoK Domain</span>
+              <select id="filterDomain"></select>
+            </label>
+            <label class="field">
+              <span>Module</span>
+              <select id="filterModule"></select>
+            </label>
+            <label class="field">
+              <span>Question Type</span>
+              <select id="filterKind">
+                <option value="All">All</option>
+                <option value="Case Studies Only">Case Studies Only</option>
+                <option value="Standalone Only">Standalone Only</option>
+                <option value="Multi-Select Only">Multi-Select Only</option>
+                <option value="Ordering Only">Ordering Only</option>
+              </select>
+            </label>
+            <label class="checkbox-inline">
+              <input id="filterMissed" type="checkbox">
+              <span id="missedCountLabel">Missed Only (0)</span>
+            </label>
+            <div class="filter-btns">
+              <button id="applyFiltersBtn" type="button" class="btn btn-primary">Apply Filters</button>
+              <button id="clearFiltersBtn" type="button" class="btn">Reset Filters</button>
+            </div>
+          </div>
+        </details>
+
+        <details class="inline-details">
+          <summary>📱 iPad Flight Setup</summary>
+          <div class="ipad-tip">
+            <ol>
+              <li>Tap <strong>✈️ Download for Offline</strong> above while on Wi-Fi until badge turns green (<strong>6/6 banks • 712 Qs</strong>).</li>
+              <li>In Safari, tap <strong>Share</strong> → <strong>Add to Home Screen</strong> so it opens full-screen without Safari tabs.</li>
+              <li>All 6 banks (Cache API + <code>localStorage</code>) and your progress stay saved on-device with Airplane Mode on.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="mainContent" class="quiz-stage" aria-live="polite"></section>
+  </main>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
